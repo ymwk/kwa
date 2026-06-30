@@ -1,0 +1,18 @@
+:root {
+  --primary: #a147ff;
+  --secondary: #c9a6ff;
+  --third: #FAF7FE;
+  --fc-primary: #121212;
+  --fc-second: #666;
+  --fc-gray: #A8A6AE;
+  --pd-side: 40px;
+  --header-h: 123px;
+  --width: 1500px;
+
+  // etc
+  --ease: cubic-bezier(0, 0.75, 0, 1);
+
+  @include tablet {
+    --header-h: 60px
+  }
+}

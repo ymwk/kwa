@@ -1,0 +1,43 @@
+body {
+  overflow-x: hidden;
+}
+
+.root {
+  display: flex;
+  flex-direction: column;
+  min-width: 1860px;
+  min-height: 100%;
+  color: var(--fc-primary);
+}
+
+.portal-header {
+  flex-shrink: 0;
+  height: var(--header-h);
+}
+
+.portal-container {
+  position: relative;
+  flex-grow: 1;
+}
+
+.portal-contarea {
+  width: var(--width);
+  margin: 0 auto;
+}
+
+@include desktop {
+  .portal-header {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@include tablet {
+  .root {
+    min-width: 360px;
+  }
+
+  .portal-contarea {
+    width: calc(100% - 30px);
+  }
+}

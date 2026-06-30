@@ -1,0 +1,136 @@
+.sub-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 460px;
+  background: url(../image/background/bg_banner_sub.png) no-repeat center top / cover;
+  font-size: 96px;
+  font-weight: 600;
+  color: #fff;
+
+  h2 {
+    font: inherit;
+  }
+}
+
+.sub-section {
+  padding: 135px 0;
+}
+
+.sub-header {
+  display: flex;
+  margin-top: 45px;
+  align-items: flex-start;
+}
+
+.sub-header-title {
+  font-size: 40px;
+  font-weight: 600;
+  padding-right: 50px;
+  margin-bottom: 60px;
+}
+
+.sub-header-breadcrumbs {
+  flex-grow: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-bottom: 1px solid rgba(192, 186, 200, 0.6);
+  padding-bottom: 7px;
+  margin-top: -5px;
+  color: var(--fc-gray);
+  font-size: 16px;
+  font-weight: 600;
+
+  & > * {
+    display: flex;
+    align-items: center;
+
+    &:not(:last-child)::after {
+      content: '';
+      display: block;
+      width: 8px;
+      height: 8px;
+      margin: 0 7px 0 5px;
+      border-right: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+      transform: rotate(-45deg);
+    }
+  }
+}
+
+.title-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 80px;
+  word-break: keep-all;
+
+  .subtext {
+    font-size: 60px;
+    font-weight: 600;
+    color: var(--fc-primary);
+    line-height: 1.3em;
+  }
+}
+
+.section-title {
+  margin-bottom: 15px;
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.hr-comm {
+  border: 0;
+  border-top: 1px solid #d9d9d9;
+}
+
+@include tablet {
+  .sub-banner {
+    font-size: 32px;
+    padding: 0 2em;
+    text-align: center;
+    height: 4em;
+    word-break: keep-all;
+  }
+
+  .sub-section {
+    padding: 30px 0;
+  }
+
+  .sub-header {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    margin-top: 20px;
+  }
+
+  .sub-header-breadcrumbs {
+    border-bottom: 0;
+    font-size: 12px;
+  }
+
+  .sub-header-breadcrumbs > *:not(:last-child)::after {
+    scale: 0.8;
+  }
+
+  .sub-header-title {
+    font-size: 20px;
+    font-weight: 600;
+    padding-right: 50px;
+    margin: 20px 0;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 0;
+  }
+
+  .title-container {
+    margin-bottom: 20px;
+
+    .subtext {
+      font-size: 30px;
+    }
+  }
+}

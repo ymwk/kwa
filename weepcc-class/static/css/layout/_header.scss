@@ -1,0 +1,242 @@
+.header-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 40px;
+  background-color: #fff;
+}
+
+.header-logo {
+  position: relative;
+  width: 300px;
+  height: var(--header-h);
+  background: url(../image/logo/logo_header.png) no-repeat center center / 90%;
+}
+
+.header-nav {
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-start;
+}
+
+.header-menu {
+  --pl: 38px;
+
+  display: flex;
+  margin-top: 26px;
+  font-size: 24px;
+  color: #000;
+
+  & > .header-item > .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 20px var(--pl);
+    font-weight: 600;
+  }
+
+  & > .header-item.active > .btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: var(--pl);
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: var(--primary);
+  }
+}
+
+@include desktop {
+  // 전체메뉴보기 이벤트
+  .header-menu {
+    max-height: 70px;
+    overflow: hidden;
+    transition: max-height 0.2s ease-in-out;
+    white-space: nowrap;
+
+    &:hover,
+    &:has(.header-item .btn:focus) {
+      max-height: 500px;
+    }
+  }
+
+  .header-menu-sub .btn:hover {
+    border-bottom-color: var(--secondary);
+  }
+}
+
+.header-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-menu-sub {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: calc(100% - (var(--pl) - 8px) * 2);
+  min-width: calc(100% - var(--pl) * 2);
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--fc-second);
+
+  .header-item:last-child {
+    margin-bottom: 60px;
+  }
+
+  .active .btn {
+    border-bottom-color: var(--secondary);
+  }
+
+  .btn {
+    padding: 4px 0;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+}
+
+.header-global {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: var(--header-h);
+  margin-left: auto;
+
+  button {
+    min-width: 76px;
+  }
+}
+
+@include tablet {
+  .portal-header.sticky {
+    .header-wrap {
+      top: -60px;
+    }
+  }
+
+  .header-wrap {
+    z-index: 999;
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 60px;
+    padding: 0 15px;
+    transition: top 0.3s;
+  }
+  .header-logo {
+    width: 200px;
+    background: url(../image/logo/logo_header_m.png) no-repeat left center / 99%;
+  }
+
+  .header-nav {
+    z-index: 999;
+    position: fixed;
+    inset: var(--header-h) 0 0;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    background-color: #fff;
+    transform: translateX(100%);
+    transition: transform 0.3s;
+
+    &.open {
+      transform: translateX(0);
+    }
+  }
+
+  .header-menu {
+    flex-direction: column;
+    margin-top: 0;
+    overflow-y: scroll;
+    padding-top: 20px;
+    border-top: 1px solid #d9d9d9;
+    border-bottom: 1px solid #d9d9d9;
+
+    & > .header-item:first-child {
+      border-top: 0;
+    }
+  }
+
+  .header-item {
+    align-items: stretch;
+    border-top: 1px solid #e2e1e6;
+
+    .header-item {
+      border-top: 0;
+
+      .btn {
+        padding: 5px var(--pl);
+      }
+    }
+
+    br {
+      display: none;
+    }
+  }
+
+  .header-menu > .header-item.active > .btn::before {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .header-menu-sub .active .btn {
+    border: 0;
+    color: var(--primary);
+  }
+
+  .header-menu-sub .header-item:last-child {
+    margin-bottom: 30px;
+  }
+
+  .header-menu-sub {
+    margin-top: 0;
+    width: 100%;
+    max-width: unset;
+    min-width: unset;
+    align-items: stretch;
+  }
+
+  .header-global {
+    margin-top: auto;
+    margin-left: 0;
+    gap: 10px;
+    height: unset;
+    padding: 15px;
+
+    button {
+      flex-grow: 1;
+      height: 40px;
+    }
+  }
+}
+
+.btn-hamburger {
+  position: absolute;
+  top: 50%;
+  margin-top: -20px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+
+  &.open {
+    .icon-hamburger {
+      background-color: transparent;
+      &::before {
+        transform: translateX(-50%) rotate(45deg);
+      }
+      &::after {
+        transform: translateX(-50%) rotate(-45deg);
+      }
+    }
+  }
+}
+
+@include desktop {
+  .btn-hamburger {
+    display: none;
+  }
+}

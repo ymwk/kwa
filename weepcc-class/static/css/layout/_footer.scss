@@ -1,0 +1,261 @@
+// banner
+.portal-banner {
+  background: linear-gradient(90deg, #624fff 8.03%, #a94afe 100%);
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+
+  .portal-contarea {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 70px 0 76px;
+    background: url(../image/background/bg_footer_banner.png) no-repeat right 160px center;
+  }
+}
+
+.banner-title {
+  font-size: 30px;
+}
+
+.banner-sns {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.banner-contact {
+  font-size: 72px;
+  font-weight: 800;
+}
+
+.banner-online {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  margin-top: 30px;
+}
+
+// footer
+.portal-footer {
+  padding: 50px 0 100px;
+  background-color: #000;
+  color: #525252;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.footer-content {
+  display: flex;
+}
+
+.footer-sns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-left: auto;
+
+  .item {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+    overflow: hidden;
+  }
+}
+
+.footer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+
+  .tit {
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+.footer-logo {
+  width: 95px;
+  opacity: 0.4;
+}
+
+.footer-copyrights {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 21px;
+  padding-top: 21px;
+  padding-left: 95px;
+  border-top: 1px solid rgba(255,255,255,.15);
+}
+
+.footer-menu {
+  display: flex;
+  gap: 12px;
+  margin-left: auto;
+  font-weight: 500;
+
+  .item {
+    padding: 0 6px;
+  }
+}
+
+// shortcut banner
+.portal-shortcut {
+  z-index: 999;
+  position: sticky;
+  bottom: 0;
+}
+
+.shortcut-list {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 170px;
+  background: #fffafa;
+  border-radius: 12px;
+  box-shadow: 0px 0px 12px 0px #a147ff40;
+
+  .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    height: 127px;
+    border-radius: 16px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+  }
+}
+
+.shortcut-contact {
+  background: linear-gradient(180deg, #f0def8 0%, #dfcefa 100%);
+
+  &::before {
+    content: '';
+    width: 38px;
+    height: 40px;
+    margin-bottom: 10px;
+    background: url(../image/sns/shortcut_tel.png) no-repeat center center / contain;
+  }
+}
+.shortcut-kakao {
+  background-color: #fae100;
+
+  &::before {
+    content: '';
+    width: 41px;
+    height: 37px;
+    margin-bottom: 10px;
+    background: url(../image/sns/shortcut_kakao.png) no-repeat center center / contain;
+  }
+}
+.shortcut-youtube {
+  background-color: #ff0403;
+
+  &::before {
+    content: '';
+    width: 58px;
+    height: 60px;
+    background: url(../image/sns/shortcut_youtube.png) no-repeat center center / contain;
+  }
+}
+
+@include tablet {
+  .portal-shortcut {
+    display: none;
+  }
+}
+
+@include tablet {
+  .portal-banner {
+    font-size: 18px;
+
+    .portal-contarea {
+      padding: 30px 0;
+      background-position: right 10px center;
+      background-size: auto 70%;
+    }
+  }
+
+  .banner-title {
+    font-size: 14px;
+  }
+
+  .banner-contact {
+    font-size: 40px;
+  }
+
+  .banner-online {
+    margin-top: 20px;
+  }
+
+  .btn-chat {
+    font-size: 16px;
+    height: 3em;
+    border-width: 2px;
+    text-align: center;
+
+    img {
+      width: 22px;
+    }
+  }
+
+  .portal-footer {
+    padding: 20px 0 40px;
+    font-size: 12px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-sns {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .footer-copyrights {
+    flex-direction: column;
+    padding: 20px 0 0;
+  }
+
+  .footer-menu {
+    flex-wrap: wrap;
+    gap: 3px 12px;
+    margin-left: -6px;
+    margin-top: 10px;
+    word-break: keep-all;
+  }
+}
+
+@include mobile {
+  .portal-banner {
+    .portal-contarea {
+      background: none;
+    }
+  }
+
+  .banner-online {
+    gap: 15px;
+  }
+
+  .btn-chat {
+    padding: 0 10px;
+    font-size: 14px;
+    border-width: 1px
+  }
+
+  .banner-sns {
+    justify-content: center;
+  }
+}

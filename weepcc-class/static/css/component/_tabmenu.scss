@@ -1,0 +1,79 @@
+.tabmenu-root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 78px 0;
+}
+
+.tabmenu-swiper {
+  width: 100%;
+  display: flex;
+  overflow: visible;
+}
+
+.tabmenu-menu {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-start;
+  height: 76px;
+
+  &::after {
+    content: '';
+    flex-grow: 1;
+    border-bottom: 1px solid rgba(192, 186, 200, 0.6);
+  }
+}
+
+.tabmenu-btn {
+  flex-shrink: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 280px;
+  padding: 0 25px;
+  border: 1px solid rgba(192, 186, 200, 0.6);
+  color: var(--fc-second);
+  font-weight: 600;
+  font-size: 24px;
+  white-space: nowrap;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+
+  &:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+  }
+
+  &.active {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: #fff;
+    font-weight: 500;
+  }
+
+  &:not(:last-child) {
+    margin-right: 4px;
+  }
+}
+
+.tabmenu-container {
+  padding: 30px 0 0;
+}
+
+@include tablet {
+  .tabmenu-root {
+    padding: 50px 0;
+  }
+
+  .tabmenu-menu {
+    // flex-wrap: wrap;
+    height: auto;
+  }
+
+  .tabmenu-btn {
+    height: 2.4em;
+    min-width: unset;
+    font-size: 16px;
+    padding: 0 1em;
+  }
+}
