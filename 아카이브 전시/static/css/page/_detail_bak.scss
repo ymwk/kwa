@@ -1,0 +1,287 @@
+.item-detail {
+  padding-top: 120px; /* 고정 헤더 겹침 방지 */
+}
+
+/* ===== 상단 영역 ===== */
+.item-detail__head {
+  .title-areas{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+  }
+}
+
+/* 중앙 정렬: 유형 + 제목 */
+.item-detail__kind,
+.item-detail__title,
+.item-detail__year {
+  text-align: center;
+}
+
+.item-detail__kind {
+  font-size: 20px;
+  color: #9e9e9e;
+  font-weight: 500;
+}
+
+.item-detail__title {
+  margin: 8px 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.item-detail__year {
+  font-size: 24px;
+  color: #666666;
+  font-weight: 500;
+}
+
+/* 좌측 뒤로가기 */
+.prev-btns {
+  .ic-gt--l{
+    height: 48px;
+    width: 28px;
+    &::after{
+      width: 48px;
+      height: 28px;
+      border-right: 3px solid currentColor;
+      border-bottom: 3px solid currentColor;
+      border-radius: 2px;
+    }
+  }
+}
+
+/* 우측 툴바 */
+.item-detail__toolbar {
+  display: flex;
+  gap: 24px;
+}
+
+.item-detail__toolbar .tool-btn {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+/* ===== 브레드크럼 ===== */
+.item-detail__breadcrumb {
+  background: #f8f9fa;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #dadbdc;
+  padding: 40px 0;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #7a8197;
+}
+
+.breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  &:first-child{
+    margin-right: 32px;
+  }
+  .tit{
+    font-size: 20px;
+    font-weight: 700;
+    color:#9e9e9e ;
+  }
+  .txt{
+    font-size: 20px;
+    font-weight: 500;
+    color:#000 ;
+  }
+  & + li:not(:last-child)::after {
+    content: "›";
+    font-size: 20px;
+    color: #000;
+  }
+}
+
+
+.breadcrumb a {
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+  text-decoration: underline;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* ===== 메타 + 뷰어 ===== */
+.item-detail__meta {
+  padding: 40px 0;
+  margin-bottom: 40px;
+  border-bottom:1px solid #000;
+  .grid-2col{
+    display: grid;
+    grid-template-columns: 1fr 640px;
+  }
+}
+
+.meta__list {
+  display: grid;
+  gap: 40px;
+}
+
+.meta__list .row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 40px;
+}
+
+.meta__list dt {
+  color: #9e9e9e;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.meta__list dd {
+  color: #000;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.meta__list .link {
+  color: #000;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* ===== 이미지 뷰어 ===== */
+.viewer {
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: currentColor;
+
+    &::after {
+      font-size: 16px;
+      font-weight: bold;
+    }
+  }
+  /* fraction pagination 커스텀 */
+  .viewer__count {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    padding: 0 16px;
+    z-index: 10;
+  }
+
+  .viewer__count span {
+    display: inline-block;
+  }
+
+
+  /* 총 페이지 */
+  .swiper-pagination-total {
+    opacity: 0.6;
+  }
+}
+
+
+
+/* ===== 아코디언 ===== */
+.item-detail__accordions {
+  padding: 8px 0 40px;
+}
+
+.acc {
+  border: 1px solid #000;
+  background: #fff;
+  margin: 40px 0;
+  overflow: hidden;
+}
+
+.acc[open] .acc__sum .chev {
+  transform: rotate(180deg);
+}
+
+.acc__sum {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.acc__sum .chev {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.2s ease;
+  fill: currentColor;
+}
+
+.acc__panel {
+  padding: 40px;
+  border-top: 1px solid #000;
+}
+
+.acc__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.acc__chips li {
+  padding: 8px 16px;
+  font-size: 16px;
+  background: #000;
+  color: #fff;
+  border-radius: 3px;
+}
+
+.acc__table {
+  display: grid;
+  gap: 40px;
+}
+
+.acc__table .r {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+}
+
+.acc__table .th {
+  color: #9e9e9e;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.acc__table .td {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #000;
+}
+

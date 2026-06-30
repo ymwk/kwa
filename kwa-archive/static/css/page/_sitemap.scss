@@ -1,0 +1,98 @@
+/* =========================
+   사이트맵
+========================= */
+.sitemap {
+    padding: 120px 0;
+  
+    &-title {
+      font-size: var(--font48);
+      font-weight: 700;
+      margin-top: var(--spc40);
+      margin-bottom: var(--spc80);
+    }
+  }
+  
+  .sitemap-box {
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+  }
+  
+  .sitemap-row {
+    display: flex;
+    padding: var(--spc40) 0;
+    border-bottom: 1px solid #e5e5e5;
+  
+    &--single {
+      .sitemap-depth1 {
+        font-size: var(--font32);
+        font-weight: 700;
+      }
+    }
+  }
+  
+  .sitemap-depth1 {
+    width: 406px;
+    font-size: var(--font32);
+    font-weight: 700;
+  }
+  
+  .sitemap-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spc40);
+    width: calc(100% - 406px);
+  }
+  
+  .sitemap-col {
+    strong {
+      display: block;
+      font-size: var(--font24);
+      font-weight: 700;
+      
+    }
+  
+    ul {
+        margin-top: var(--spc40);
+      li {
+        margin-bottom: var(--spc24);
+  
+        a {
+          font-size: var(--font20);
+          font-weight: 500;
+          color: #555;
+  
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+  
+  /* =========================
+     반응형
+  ========================= */
+  @media (max-width: 1024px) {
+    .sitemap-cols {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .sitemap-row {
+      flex-direction: column;
+      gap: 24px;
+    }
+  
+    .sitemap-depth1 {
+      width: 100%;
+    }
+  
+    .sitemap-cols {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      width: auto;
+    }
+  }
+  

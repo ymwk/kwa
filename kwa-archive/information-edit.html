@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+      <div class="find-page find-page--id-result">
+        <section class="page-head page-head--center">
+          <div class="portal-area">
+            <div class="page-head__inner">
+              <h2 class="page-head__title">회원정보 수정</h2>
+            </div>
+          </div>
+        </section>
+      
+        <section class="signup edit">
+          <div class="portal-area">
+            <section class="signup-step" aria-label="회원정보 수정" >
+              <form id="memberForm" class="signup-form__form" novalidate>
+                <!-- 아이디 -->
+                <div class="form-row-group">
+
+                  <div class="form-row signup-form__row">
+                    <label for="memberId" class="form-label">아이디 <span class="req">*</span></label>
+                    <div class="form-field-group">
+
+                      <div class="signup-form__field signup-form__field--inline">
+                        <input
+                          type="text"
+                          id="memberId"
+                          name="memberId"
+                          class="form-input"
+                          autocomplete="off"
+                          required
+                          aria-describedby="memberIdHelp"
+                          readonly
+                        >
+                      </div>
+                      <p class="form-error" data-error-for="memberId"></p>
+                    </div>
+                  </div>
+
+                  <!-- 비밀번호 -->
+                  <div class="form-row signup-form__row">
+                    <label for="memberPw" class="form-label">비밀번호 <span class="req">*</span></label>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--password">
+                        <input
+                          type="password"
+                          id="memberPw"
+                          name="memberPw"
+                          class="form-input"
+                          required
+                          aria-describedby="memberPwHelp"
+                          placeholder="비밀번호"
+                        >
+                      </div>
+                      <p id="memberPwHelp" class="form-help">※ 9~12자의 영문, 숫자, 특수문자를 조합하여 입력해주세요.</p>
+                      <p class="form-error" data-error-for="memberPw"></p>
+                    </div>
+                  </div>
+
+                  <!-- 비밀번호 확인 -->
+                  <div class="form-row signup-form__row">
+                    <label for="memberPwConfirm" class="form-label">비밀번호 확인 <span class="req">*</span></label>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--password">
+                        <input
+                          type="password"
+                          id="memberPwConfirm"
+                          name="memberPwConfirm"
+                          class="form-input"
+                          required
+                          placeholder="비밀번호 확인"
+                        >
+                      </div>
+                      <p class="form-error" data-error-for="memberPwConfirm"></p>
+                    </div>
+                  </div>
+
+                  <!-- 이름 -->
+                  <div class="form-row signup-form__row">
+                    <label for="memberName" class="form-label">이름 <span class="req">*</span></label>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--name">
+                        <input type="text" id="memberName" name="memberName" class="form-input" required readonly>
+                      </div>
+                      <p class="form-error" data-error-for="memberName"></p>
+                    </div>
+                  </div>
+
+                  <!-- 휴대폰번호 -->
+                  <div class="form-row signup-form__row">
+                    <span class="form-label">휴대폰번호 <span class="req">*</span></span>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--tel">
+                        <select name="mobile1" id="mobile1" class="form-input form-input--select" required>
+                          <option value="010">010</option>
+                          <option value="011">011</option>
+                        </select>
+                        <span class="signup-form__dash">-</span>
+                        <input type="text" name="mobile2" id="mobile2" class="form-input" maxlength="4" required>
+                        <span class="signup-form__dash">-</span>
+                        <input type="text" name="mobile3" id="mobile3" class="form-input" maxlength="4" required>
+                        <button type="button" class="btn-formbk">인증하기</button>
+                      </div>
+                      <p class="form-error" data-error-for="mobile"></p>
+                    </div>
+                  </div>
+
+                  <!-- 생년월일 -->
+                  <div class="form-row signup-form__row">
+                    <span class="form-label">생년월일</span>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--tel">
+                        <select name="mobile1" id="mobile1" class="form-input form-input--select" required>
+                          <option value="">0000</option>
+                          <option value="">1900</option>
+                        </select>
+                        <span class="signup-form__dash">년</span>
+                        <select name="mobile1" id="mobile1" class="form-input form-input--select" required>
+                          <option value="">00</option>
+                          <option value="">01</option>
+                          <option value="">02</option>
+                        </select>
+                        <span class="signup-form__dash">월</span>
+                        <select name="mobile1" id="mobile1" class="form-input form-input--select" required>
+                          <option value="">00</option>
+                          <option value="">01</option>
+                          <option value="">02</option>
+                        </select>
+                        <span class="signup-form__dash">일</span>
+                        
+                      </div>
+                      <p class="form-error" data-error-for="mobile"></p>
+                    </div>
+                  </div>
+
+                  <!-- 주소 -->
+                  <div class="form-row signup-form__row">
+                    <span class="form-label">주소<span class="req">*</span></span>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--address">
+                        <div class="signup-form__address-top">
+                          <!-- <input type="text" id="memberPostcode" class="form-input form-input--sm" placeholder="우편번호" readonly> -->
+                          <input type="text" id="memberAddress" class="form-input" placeholder="주소" readonly>
+                          <button type="button" class="btn-formbk" id="btnSearchPostcode">주소찾기</button>
+                        </div>
+                        <div class="signup-form__address-bottom">
+                          <input type="text" id="memberAddressDetail" class="form-input" placeholder="상세주소">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 이메일 -->
+                  <div class="form-row signup-form__row">
+                    <label for="emailId" class="form-label">이메일 주소 <span class="req">*</span></label>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--email">
+                        <input type="text" id="emailId" class="form-input" required>
+                        <span class="signup-form__at">@</span>
+                        <input type="text" id="emailDomain" class="form-input">
+                        <select id="emailSelect" class="form-input form-input--select">
+                          <option value="">직접입력</option>
+                          <option value="naver.com">naver.com</option>
+                          <option value="gmail.com">gmail.com</option>
+                          <option value="daum.net">daum.net</option>
+                        </select>
+                      </div>
+                      <p class="form-error" data-error-for="email"></p>
+                    </div>
+                  </div>
+
+                  <!-- 수신여부 -->
+                  <div class="form-row signup-form__row">
+                    <span class="form-label">수신여부</span>
+                    <div class="form-field-group">
+                      <div class="signup-form__field signup-form__field--checks">
+                        <label class="form-check">
+                          <input type="checkbox" name="smsAgree" checked>
+                          <span>SMS 수신</span>
+                        </label>
+                        <label class="form-check">
+                          <input type="checkbox" name="emailAgree">
+                          <span>이메일 수신</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="signup-form__actions">
+                  <!-- <button type="button" class="btn-outline js-prev-step" data-target-step="2">취소</button> -->
+                  <button type="button" class="btn-primary js-submit-member">저장</button>
+                </div>
+              </form>
+            </section>
+          </div>
+        </section>
+      </div>
+      <!-- content end -->
+
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script>
+      
+    </script>
+  </body>
+</html>

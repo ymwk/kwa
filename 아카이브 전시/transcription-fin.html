@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+        <div class="transcribe-page">
+          <!-- 상단 타이틀 -->
+          <section class="page-head">
+            <div class="portal-area">
+              <div class="page-head__inner">
+                <h2 class="page-head__title">필사</h2>
+              </div>
+            </div>
+          </section>
+
+          <!-- 제목 / 뒤로가기 / 작성가이드 -->
+          <section class="transcribe-head">
+            <div class="portal-area">
+              <div class="transcribe-head__inner">
+                <div class="prev-btns">
+                  <button type="button" class="btn-icon">
+                    <i class="ic-comm ic-gt--l"></i>
+                    <span class="blind">이전</span>
+                  </button>
+                </div>
+                <h3 class="transcribe-head__title">
+                  1998년 「다시 항해의 바다로-(항해 미술제)｣에 대한 단상 원고
+                </h3>
+              </div>
+            </div>
+          </section>
+
+          <!-- 진행 정보 -->
+          <section class="transcribe-meta">
+            <div class="portal-area">
+              <dl class="transcribe-meta__list">
+                <div class="transcribe-meta__item">
+                  <dt>진행</dt>
+                  <dd>
+                    <!-- <span class="badge not">미진행</span> -->
+                    <!-- <span class="badge ing">진행중</span> -->
+                    <span class="badge fin">완료</span>
+                    <span class="transcribe-meta__text">진행률 100%</span>
+                  </dd>
+                </div>
+                <div class="transcribe-meta__item">
+                  <dt>난이도</dt>
+                  <dd>★ ★ ☆</dd>
+                </div>
+                <div class="transcribe-meta__item">
+                  <dt>참여인원</dt>
+                  <dd>7</dd>
+                </div>
+                <div class="transcribe-meta__item">
+                  <dt>참여기간</dt>
+                  <dd>2025-10-15 ~ 2025-10-31</dd>
+                </div>
+              </dl>
+            </div>
+          </section>
+
+          <!-- 본문 영역 -->
+          <section class="transcribe-body fin">
+              <div class="transcribe-body__inner">
+                <div class="portal-area transcribe-viewer-wrap">
+
+                  <!-- 좌측: 이미지 스와이퍼 -->
+                  <section class="transcribe-viewer" aria-label="원고 이미지">
+                    <!-- 메인 이미지 스와이퍼 -->
+                    <div class="swiper transcribe-main">
+                      <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                          <figure class="transcribe-viewer__image">
+                            <img
+                              src="static/image/sample/trans01.png"                   
+                              alt="필사 원고 이미지 1"
+                              loading="lazy"
+                            >
+                          </figure>
+                        </div>
+                        <div class="swiper-slide">
+                          <figure class="transcribe-viewer__image">
+                            <img
+                              src="static/image/sample/trans01.png"
+                              alt="필사 원고 이미지 2"
+                              loading="lazy"
+                            >
+                          </figure>
+                        </div>
+                        <div class="swiper-slide">
+                          <figure class="transcribe-viewer__image">
+                            <img
+                              src="static/image/sample/trans01.png"
+                              alt="필사 원고 이미지 3"
+                              loading="lazy"
+                            >
+                          </figure>
+                        </div>
+                        <!-- 필요만큼 추가 -->
+                      </div>
+  
+                      <!-- 좌우 화살표 -->
+                      <button
+                        type="button"
+                        class="transcribe-viewer__nav transcribe-viewer__nav--prev swiper-button-prev"
+                        aria-label="이전 이미지"
+                      >
+                      </button>
+                      <button
+                        type="button"
+                        class="transcribe-viewer__nav transcribe-viewer__nav--next swiper-button-next"
+                        aria-label="다음 이미지"
+                      >
+                      </button>
+                    </div>
+  
+                    <!-- 확대/축소 도구 -->
+                    <div class="transcribe-viewer__tools" aria-label="이미지 확대 도구">
+                      <button type="button" class="btn-icon minus" aria-label="이미지 축소"></button>
+                      <button type="button" class="btn-icon plus" aria-label="이미지 확대"></button>
+                    </div>
+                    
+                  </section>
+                  <!-- 우측: 에디터 -->
+                  <section class="transcribe-view" aria-label="필사내용">
+                    <div class="transcribe-view-area">
+                      회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? <br><br><br>
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+<br><br>
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? <br>
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? <br>
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? <br>
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?   회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요?
+
+회원가입은 어떻게 해야하나요? 회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요? 
+회원가입은 어떻게 해야하나요?  
+                    </div>
+                  </section>
+                </div>
+
+                <!-- 썸네일 스와이퍼 -->
+                <div class="transcribe-thumbs-wrap">
+
+                  <div class="swiper transcribe-thumbs-swiper" aria-label="원고 이미지 목록">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <button type="button" class="transcribe-thumb">
+                          <img src="static/image/sample/trans01.png" alt="원고 1번 페이지">
+                        </button>
+                      </div>
+                      <div class="swiper-slide">
+                        <button type="button" class="transcribe-thumb">
+                          <img src="static/image/sample/trans01.png" alt="원고 2번 페이지">
+                        </button>
+                      </div>
+                      <div class="swiper-slide">
+                        <button type="button" class="transcribe-thumb">
+                          <img src="static/image/sample/trans01.png" alt="원고 3번 페이지">
+                        </button>
+                      </div>
+                      <div class="swiper-slide">
+                        <button type="button" class="transcribe-thumb">
+                          <img src="static/image/sample/trans01.png" alt="원고 3번 페이지">
+                        </button>
+                      </div>
+                      <div class="swiper-slide">
+                        <button type="button" class="transcribe-thumb">
+                          <img src="static/image/sample/trans01.png" alt="원고 3번 페이지">
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </section>
+
+          <!-- 하단 버튼 -->
+          <section class="transcribe-actions">
+            <div class="portal-area">
+              <div class="transcribe-actions__inner">
+                <button type="button" class="btn-outline">목록</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      <!-- content end -->
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+    <div id="popupContainer"></div>
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script src="static/js/popup.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        // 썸네일용
+        var thumbsSwiper = new Swiper('.transcribe-thumbs-swiper', {
+          spaceBetween: 24,
+          slidesPerView: 5,
+          freeMode: true,
+          watchSlidesProgress: true,
+          loop: true,
+          breakpoints: {
+            0: { slidesPerView: 3 },  
+            480: { slidesPerView: 3 },
+            768: { slidesPerView: 5 } 
+          }
+        });
+
+        // 메인 이미지용
+        var mainSwiper = new Swiper('.transcribe-main', {
+          loop: true,
+          spaceBetween: 0,
+          navigation: {
+            nextEl: '.transcribe-viewer__nav--next',
+            prevEl: '.transcribe-viewer__nav--prev'
+          },
+          thumbs: {
+            swiper: thumbsSwiper
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,170 @@
+.board-root {
+  border-top: 2px solid #333;
+
+  .btns-footer {
+    margin: 50px 0;
+  }
+}
+
+.board-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  padding: 36px 30px;
+  border-bottom: 1px solid #ddd;
+
+  .board-title {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .board-info {
+    display: flex;
+    gap: 50px;
+    margin-top: 8px;
+    color: #666;
+
+    .item.file {
+      margin-right: auto;
+
+      a {
+        text-decoration: underline;
+      }
+    }
+
+    .label {
+      padding-right: 10px;
+      font-weight: 700;
+    }
+  }
+}
+
+.board-file {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 1.5em;
+  gap: 0.7em 1em;
+  font-size: 13px;
+}
+
+.board-file-item {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-width: calc(50% - 1em);
+  overflow: hidden;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    min-width: 0;
+    color: inherit;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  small {
+    flex-shrink: 0;
+    color: #999;
+    text-transform: uppercase;
+  }
+}
+
+.board-body {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 40px 24px 80px;
+  border-bottom: 1px solid #ddd;
+  line-height: 1.5;
+
+  img {
+    display: block;
+    max-width: 100%;
+    // margin: 10px auto;
+  }
+}
+
+.board-navi {
+  margin-top: 30px;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.board-navi-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-top: 1px solid #ddd;
+  color: #999;
+  line-height: 1.6;
+  color: #999;
+
+  .navi-prev,
+  .navi-next {
+    flex-shrink: 0;
+    position: relative;
+    padding-right: 2em;
+    font-weight: 700;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: 0;
+      transform: translateY(-50%);
+      margin-top: -3px;
+      border-style: solid;
+      border-color: transparent transparent #000 transparent;
+      border-width: 7px 5px;
+      border-radius: 2px;
+    }
+  }
+
+  .navi-next::after {
+    transform: scaleY(-1);
+  }
+
+  .title {
+    flex: 1;
+    max-width: 500px;
+    padding-left: 1em;
+  }
+
+  .date {
+    flex-shrink: 0;
+    margin-left: auto;
+    color: #999;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    color: #666;
+  }
+}
+
+.btn-title {
+  display: block;
+  max-width: 500px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.form-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  & > li {
+    display: flex;
+    gap: 8px;
+  }
+}

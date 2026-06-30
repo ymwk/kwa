@@ -1,0 +1,154 @@
+@mixin backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.5s;
+
+  &.t--blur {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-root {
+  z-index: 999;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  animation: fadeIn 0.4s;
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  &.s-xl .modal-box {
+    width: 1200px;
+  }
+  &.s-lg .modal-box {
+    width: 800px;
+  }
+  &.s-md .modal-box {
+    width: 600px;
+  }
+
+  &.alert {
+    .modal-box {
+      width: auto;
+      min-width: 280px;
+      min-height: 132px;
+      padding: 8px;
+      border-radius: 12px;
+      box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-action .btn-comm {
+      flex: 1 0 0;
+      border-radius: 8px;
+    }
+  }
+}
+
+.modal-backdrop {
+  @include backdrop;
+}
+
+.modal-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 480px;
+  max-height: calc(100vh - 80px);
+  background-color: #fff;
+  box-shadow: inset 0 0 0 1px #000;
+}
+
+.modal-container {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 30px;
+  overflow-y: auto;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  display: flex;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  color: currentColor;
+  font-size: 25px
+}
+
+.modal-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 75px;
+  padding-left: 24px;
+  font-size: 24px;
+  background-color: #000;
+  color: #fff;
+
+  .title {
+    font-weight: 500;
+  }
+}
+
+.modal-contents {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: scroll;
+  margin-right: -18px;
+  padding-right: 12px;
+
+  &.t--visible {
+    overflow: visible;
+  }
+}
+
+.modal-action {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.alert-icons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: auto;
+}
+
+.alert-msg {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 40px 0 20px;
+}

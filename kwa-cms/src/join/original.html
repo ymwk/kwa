@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>6·25전쟁 아카이브 서비스</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../static/css/index.css" />
+  </head>
+  <body>
+    <div class="root">
+      <header class="portal-header">
+        <h1 class="header-logo">
+          <a href="/">6·25전쟁 아카이브 서비스</a>
+        </h1>
+        <div class="header-global">
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-bell on"></i><span class="blind">알림</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-logout"></i><span class="blind">로그아웃</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="portal-container">
+        <nav class="portal-sidebar">
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="../main/index.html" class="sidebar-btn">메인 관리</a>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">회원 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../member/index.html" class="btn">CMS 회원관리</a>
+                </li>
+                <li class="item">
+                  <a href="../member/archive.html" class="btn">6·25 아카이브 회원 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">게시판 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../board/index.html" class="btn">공지사항 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/qna.html" class="btn">Q&A 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/donation.html" class="btn">기증 문의</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item active">
+              <button type="button" class="sidebar-btn">참여</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../join/index.html" class="btn">나의 아카이브</a>
+                </li>
+                <li class="item active">
+                  <a href="../join/original.html" class="btn">필사 원본 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/active.html" class="btn">필사 활동 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/ban.html" class="btn">필사 금지어 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">검색</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../search/index.html" class="btn">상세검색</a>
+                </li>
+                <li class="item">
+                  <a href="../search/combat.html" class="btn">전투정보검색</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">연구</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../study/index.html" class="btn">컬렉션</a>
+                </li>
+                <li class="item">
+                  <a href="../study/archive.html" class="btn">아카이브</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <a href="../media/index.html" class="sidebar-btn">미디어 아카이브</a>
+            </li>
+            <li class="sidebar-item">
+              <a href="/technical/index.html" class="sidebar-btn">전문 자료실</a>
+            </li>
+          </ul>
+          <!--//sidebar-menu-->
+        </nav>
+        <!-- //portal-sidebar -->
+
+        <div class="portal-content">
+          <div class="portal-content-inner">
+            <div class="breadcrumbs-wrap">
+              <h2 class="title">필사 원본 관리</h2>
+              <div class="links">
+                <a href="/"><i class="icon-comm i-home"></i></a>
+                <a href="../join">참여</a>
+                <a href="../join/original.html">필사 원본 관리</a>
+              </div>
+            </div>
+
+            <div class="filter-wrap">
+              <div class="filter-table">
+                <div class="filter-row">
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">그룹</span>
+                      <div class="select-comm">
+                        <select name="">
+                          <option>전체</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">상태</span>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" checked />
+                        <span>전체</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>미진행</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>진행중</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>진행완료</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <!-- filter-row -->
+
+                <div class="filter-row">
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">기간</span>
+                      <input type="date" name="" class="textfield-comm" />
+                      <span>~</span>
+                      <input type="date" name="" class="textfield-comm" />
+                    </div>
+                  </div>
+
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">검색어</span>
+                      <input type="text" class="textfield-comm" style="width: 400px" />
+                    </div>
+                  </div>
+                </div>
+                <!-- filter-row -->
+              </div>
+              <div class="filter-btns">
+                <button type="submit" class="btn-comm contained">
+                  <i class="icon-comm i-search"></i>
+                  <span>검색</span>
+                </button>
+                <button type="submit" class="btn-comm secondary">
+                  <i class="icon-comm i-refresh"></i>
+                  <span>초기화</span>
+                </button>
+              </div>
+            </div>
+            <!-- //filter-wrap -->
+
+            <div class="table-header">
+              <div><em>116</em> 건</div>
+              <div class="utils">
+                <a href="original-write.html" class="btn-comm">등록</a>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="table-datagrid">
+                <colgroup>
+                  <col style="width: 70px" />
+                  <col />
+                  <col />
+                  <col style="width: 120px"/>
+                  <col style="width: 120px"/>
+                  <col style="width: 200px" />
+                  <col style="width: 120px" />
+                  <col style="width: 120px" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th>번호</th>
+                    <th>그룹명</th>
+                    <th>제목</th>
+                    <th>인원</th>
+                    <th>난이도</th>
+                    <th>참여기간</th>
+                    <th>작성자</th>
+                    <th>활동여부</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>그룹 1</td>
+                    <td>
+                      <a href="original-read.html">필사 제목</a>
+                    </td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>2023-12-30 ~ 2024-12-30</td>
+                    <td>홍길동</td>
+                    <td>Y</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>그룹 2</td>
+                    <td>
+                      <a href="original-read.html">필사 제목</a>
+                    </td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>2023-12-30 ~ 2024-12-30</td>
+                    <td>홍길동</td>
+                    <td>-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <!-- table-wrap -->
+
+            <div class="pagination-wrap">
+              <a href="#first" class="btn">
+                <i class="icon-comm i-first"></i>
+                <span class="blind">Go First</span>
+              </a>
+              <a href="#prev" class="btn">
+                <i class="icon-comm i-prev"></i>
+                <span class="blind">Prev</span>
+              </a>
+              <a href="#" class="btn">1</a>
+              <a href="#" class="btn">2</a>
+              <a href="#" class="btn">3</a>
+              <a href="#" class="btn">4</a>
+              <a href="#" class="btn">5</a>
+              <a href="#" class="btn">6</a>
+              <a href="#" class="btn">7</a>
+              <a href="#" class="btn">8</a>
+              <a href="#" class="btn">9</a>
+              <a href="#" class="btn">10</a>
+              <a href="#next" class="btn">
+                <i class="icon-comm i-next"></i>
+                <span class="blind">Next</span>
+              </a>
+              <a href="#last" class="btn">
+                <i class="icon-comm i-last"></i>
+                <span class="blind">Go Last</span>
+              </a>
+            </div>
+          </div>
+          <!-- portal-content-inner -->
+        </div>
+        <!-- //portal-content -->
+      </div>
+      <!-- portal-container -->
+    </div>
+    <!-- root -->
+  </body>
+
+  <!-- component js -->
+  <script src="../../static/js/common.js"></script>
+</html>

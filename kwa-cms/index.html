@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>6·25전쟁 아카이브 서비스</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div class="root">
+      <div class="login-wrap">
+        <div class="login-container">
+          <h1 class="login-header">6·25전쟁 아카이브 CMS</h1>
+          <form>
+            <div class="login-inputs">
+              <input type="text" class="login-textfield" placeholder="* 아이디를 입력해주세요." />
+              <input type="text" class="login-textfield" placeholder="* 비밀번호를 입력해주세요." />
+            </div>
+            <label class="input-label">
+              <input type="checkbox" name="" class="chk-comm" />
+              <span>아이디 저장</span>
+            </label>
+            <div class="login-btns">
+              <button type="button" class="btn-login modal-open" data-target-id="alert1">로그인</button>
+            </div>
+          </form>
+        </div>
+
+        <p class="login-footer">Copyright ⓒ The War Memorial of Korea All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <div class="modal-root alert" style="display: none;" id="alert1">
+      <div class="modal-backdrop"></div>
+      <div class="modal-box">
+        <div class="modal-contents">
+          <div class="alert-msg">
+            <p>
+              아이디 또는 비밀번호를<br />
+              잘못 입력하셨습니다.
+            </p>
+          </div>
+        </div>
+        <div class="modal-action">
+          <button type="button" class="btn-comm contained modal-close">
+            <span>확인</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- //modl-root -->
+
+    <a href="src/main/index.html" style="position:absolute;inset:50px auto auto 50px">페이지 이동</a>
+  </body>
+
+  <!-- component js -->
+  <script src="static/js/common.js"></script>
+</html>

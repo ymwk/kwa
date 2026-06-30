@@ -1,0 +1,63 @@
+:root {
+  --primary: #E35A10;
+  --secondary: #c9a6ff;
+  --third: #faf7fe;
+  --fc-primary: #121212;
+  --fc-second: #666;
+  --fc-gray: #a8a6ae;
+  --border: #58616a;
+
+  // space
+  --spc8: 8px;
+  --spc16: 16px;
+  --spc24: 24px;
+  --spc40: 40px;
+  --spc64: 64px;
+  --spc80: 80px;
+  --spc120: 120px;
+
+  // font size
+  --font14: 14px;
+  --font16: 16px;
+  --font20: 20px;
+  --font24: 24px;
+  --font32: 32px;
+  --font40: 40px;
+  --font48: 48px;
+  --font64: 64px;
+
+  // icon size
+  --ic-lg: 40px;
+  --ic-md: 24px;
+
+  // etc
+  --ease: cubic-bezier(0, 0.75, 0, 1);
+  --header-h: 120px;
+
+  @include tablet {
+    --spc8: 4px;
+    --spc16: 8px;
+    --spc24: 12px;
+    --spc40: 24px;
+    --spc64: 24px;
+    --spc80: 48px;
+    --spc120: 64px;
+
+    --font14: 12px;
+    --font16: 14px;
+    --font20: 16px;
+    --font24: 16px;
+    --font32: 16px;
+    --font40: 24px;
+    --font48: 24px;
+    --font64: 40px;
+
+    --header-h: 72px;
+
+    --ic-lg: 32px;
+  }
+
+  @include mobile {
+    --ic-lg: 24px;
+  }
+}

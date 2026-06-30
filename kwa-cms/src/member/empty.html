@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>6·25전쟁 아카이브 서비스</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../static/css/index.css" />
+  </head>
+  <body>
+    <div class="root">
+      <header class="portal-header">
+        <h1 class="header-logo">
+          <a href="/">6·25전쟁 아카이브 서비스</a>
+        </h1>
+        <div class="header-global">
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-bell on"></i><span class="blind">알림</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-logout"></i><span class="blind">로그아웃</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="portal-container">
+        <nav class="portal-sidebar">
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="../main/index.html" class="sidebar-btn">메인 관리</a>
+            </li>
+            <li class="sidebar-item active">
+              <button type="button" class="sidebar-btn">회원 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item active">
+                  <a href="../member/index.html" class="btn">CMS 회원관리</a>
+                </li>
+                <li class="item">
+                  <a href="../member/archive.html" class="btn">6·25 아카이브 회원 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">게시판 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../board/index.html" class="btn">공지사항 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/qna.html" class="btn">Q&A 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/donation.html" class="btn">기증 문의</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">참여</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../join/index.html" class="btn">나의 아카이브</a>
+                </li>
+                <li class="item">
+                  <a href="../join/original.html" class="btn">필사 원본 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/active.html" class="btn">필사 활동 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/ban.html" class="btn">필사 금지어 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">검색</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../search/index.html" class="btn">상세검색</a>
+                </li>
+                <li class="item">
+                  <a href="../search/combat.html" class="btn">전투정보검색</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">연구</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../study/index.html" class="btn">컬렉션</a>
+                </li>
+                <li class="item">
+                  <a href="../study/archive.html" class="btn">아카이브</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <a href="../media/index.html" class="sidebar-btn">미디어 아카이브</a>
+            </li>
+            <li class="sidebar-item">
+              <a href="/technical/index.html" class="sidebar-btn">전문 자료실</a>
+            </li>
+          </ul>
+          <!--//sidebar-menu-->
+        </nav>
+        <!-- //portal-sidebar -->
+
+        <div class="portal-content">
+          <div class="portal-content-inner">
+            <div class="breadcrumbs-wrap">
+              <h2 class="title">CMS 회원 관리</h2>
+              <div class="links">
+                <a href="/"><i class="icon-comm i-home"></i></a>
+                <a href="/member">회원 관리</a>
+                <a href="/member">CMS 회원 관리</a>
+              </div>
+            </div>
+
+            <div class="filter-wrap">
+              <div class="filter-table">
+                <div class="filter-row">
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">상태</span>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" checked />
+                        <span>전체</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>활성</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>비활성</span>
+                      </label>
+                      <label class="input-label">
+                        <input type="radio" name="radioGroup" class="radio-comm" />
+                        <span>탈퇴</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="filter-item">
+                    <div class="item">
+                      <span class="filter-label">검색어</span>
+                      <input type="text" class="textfield-comm" style="width: 400px" />
+                    </div>
+                  </div>
+                </div>
+                <!-- filter-row -->
+              </div>
+              <div class="filter-btns">
+                <button type="submit" class="btn-comm contained">
+                  <i class="icon-comm i-search"></i>
+                  <span>검색</span>
+                </button>
+                <button type="submit" class="btn-comm secondary">
+                  <i class="icon-comm i-refresh"></i>
+                  <span>초기화</span>
+                </button>
+              </div>
+            </div>
+            <!-- //filter-wrap -->
+
+            <div class="table-header">
+              <div><em>0</em> 건</div>
+              <div class="utils">
+                <a href="register.html" class="btn-comm">등록</a>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="table-datagrid">
+                <thead>
+                  <tr>
+                    <th>번호</th>
+                    <th>이름</th>
+                    <th>직함</th>
+                    <th>부서</th>
+                    <th>이메일</th>
+                    <th>휴대폰</th>
+                    <th>아이디</th>
+                    <th>상태</th>
+                    <th style="width: 100px">수정</th>
+                  </tr>
+                </thead>
+              </table>
+            </div>
+            <!-- table-wrap -->
+
+            <div class="table-empty">
+              <i class="icon-comm i-doc"></i>
+              데이터가 없습니다.
+            </div>
+          </div>
+          <!-- portal-content-inner -->
+        </div>
+        <!-- //portal-content -->
+      </div>
+      <!-- portal-container -->
+    </div>
+    <!-- root -->
+  </body>
+
+  <!-- component js -->
+  <script src="../../static/js/common.js"></script>
+</html>

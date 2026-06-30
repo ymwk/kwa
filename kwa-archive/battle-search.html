@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>전쟁기념관 아카이브</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="static/css/index.css" />
+</head>
+
+<body>
+  <div id="root">
+    <header class="portal-header battle sub">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item menu-item--has-sub">
+              <a href="#">안내</a>
+              <div class="gnb-sub" aria-label="안내 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item gnb-sub__item--has-children">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">소개</a>
+                    <ul class="gnb-sub__depth3">
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">온라인 아카이브</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">오프라인 아카이브</a></li>
+                    </ul>
+                  </li>
+                  <li class="gnb-sub__item gnb-sub__item--has-children">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">이용가이드</a>
+            
+                    <ul class="gnb-sub__depth3">
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">검색도움말</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">자료구조</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">자료 열람 및 이용</a></li>
+                    </ul>
+                  </li>
+                  <li class="gnb-sub__item gnb-sub__item--has-children">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">알림</a>
+                    <ul class="gnb-sub__depth3">
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">공지사항</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">Q&amp;A</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="menu-item menu-item--has-sub">
+              <a href="#">검색</a>
+              <div class="gnb-sub" aria-label="검색 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">상세검색</a>
+                  </li>
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">전투정보 검색</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="menu-item menu-item--has-sub">
+              <a href="#">연구</a>
+              <div class="gnb-sub" aria-label="연구 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">6.25전쟁 타임라인</a>
+                  </li>
+                  <li class="gnb-sub__item gnb-sub__item--has-children">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">컬렉션</a>
+                    <ul class="gnb-sub__depth3">
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">6.25전쟁 컬렉션</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">주제 컬렉션</a></li>
+                    </ul>
+                  </li>
+                  <li class="gnb-sub__item gnb-sub__item--has-children">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">아카이브 전시</a>
+                    <ul class="gnb-sub__depth3">
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">아카이브 전시</a></li>
+                      <li><a href="#" class="gnb-sub__link gnb-sub__link--lv3">구글 아트 앤 컬처<span class="out">외부링크아이콘</span></a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="menu-item menu-item--has-sub">
+              <a href="#">참여</a>
+              <div class="gnb-sub" aria-label="참여 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">사용자 아카이브</a>
+                  </li>
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">필사</a>
+                  </li>
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">자료기증</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="menu-item menu-item--has-sub">
+              <a href="#">연계</a>
+              <div class="gnb-sub" aria-label="연계 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">OPEN API</a>
+                  </li>
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">연계기관 현황</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <!-- <li class="menu-item menu-item--has-sub">
+              <a href="#">미디어 아카이브</a>
+              <div class="gnb-sub" aria-label="미디어 하위메뉴">
+                <ul class="gnb-sub__list">
+                  <li class="gnb-sub__item">
+                    <a href="#" class="gnb-sub__link gnb-sub__link--lv2">미디어 아카이브</a>
+                  </li>
+                </ul>
+              </div>
+            </li> -->
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon btn-hamburger" aria-controls="headerNav" aria-expanded="false">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+      <!-- 전체메뉴 오버레이 -->
+      <nav class="header-nav" id="headerNav" aria-hidden="true">
+        <div class="header-nav__inner portal-area">
+          <div class="header-nav__top">
+            <h2 class="header-nav__logo">
+              <span class="blind">KOREAN WAR ARCHIVE CENTER</span>
+            </h2>
+
+            <button type="button" class="header-nav__close" aria-label="전체메뉴 닫기">
+              <i class="ic-comm ic-closepop"></i>
+              <span class="blind">닫기</span>
+            </button>
+          </div>
+
+          <!-- PC-->
+          <div class="allmenu allmenu--pc">
+            <ul class="allmenu__cols">
+              <li class="allmenu-col">
+                <p class="allmenu-col__title">안내</p>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">소개</a></li>
+                  <li><a href="#">온라인 아카이브</a></li>
+                  <li><a href="#">오프라인 아카이브</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">이용가이드</a></li>
+                  <li><a href="#">검색도움말</a></li>
+                  <li><a href="#">자료구조</a></li>
+                  <li><a href="#">자료 열람 및 이용</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">알림</a></li>
+                  <li><a href="#">공지사항</a></li>
+                  <li><a href="#">Q&amp;A</a></li>
+                </ul>
+              </li>
+
+              <li class="allmenu-col">
+                <p class="allmenu-col__title">검색</p>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">상세검색</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">전투정보 검색</a></li>
+                </ul>
+              </li>
+
+              <li class="allmenu-col">
+                <p class="allmenu-col__title">연구</p>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">6·25전쟁 타임라인</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">컬렉션</a></li>
+                  <li><a href="#">6.25전쟁 컬렉션</a></li>
+                  <li><a href="#">주제 컬렉션</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">아카이브 전시</a></li>
+                  <li><a href="#">아카이브 전시</a></li>
+                  <li><a href="#">구글 아트 앤 컬처<span class="out">외부링크아이콘</span></a></li>
+                </ul>
+              </li>
+
+              <li class="allmenu-col">
+                <p class="allmenu-col__title">참여</p>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">사용자 아카이브</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">필사</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">자료기증</a></li>
+                </ul>
+              </li>
+
+              <li class="allmenu-col">
+                <p class="allmenu-col__title">연계</p>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">OPEN API</a></li>
+                </ul>
+                <ul class="allmenu-col__list">
+                  <li class="is-strong"><a href="#">연계기관 현황</a></li>
+                </ul>
+              </li>
+
+              <!-- <li class="allmenu-col">
+                <p class="allmenu-col__title">미디어 아카이브</p>
+                <ul class="allmenu-col__list">
+                 
+                </ul>
+              </li> -->
+            </ul>
+          </div>
+
+          <!-- Mobile-->
+          <div class="allmenu allmenu--mo">
+            <details class="mo-acc" >
+              <summary class="mo-acc__head">안내</summary>
+              <div class="mo-acc__body">
+                <div class="mo-acc__grid">
+                  <div class="group">
+                    <a href="#" class="mo-acc__tit">소개</a>
+                    <div>
+
+                      <a href="#" class="mo-acc__link">온라인 아카이브</a>
+                      <a href="#" class="mo-acc__link">오프라인 아카이브</a>
+                    </div>
+                  </div>
+                  <div class="group">
+                    <a href="#" class="mo-acc__tit">이용가이드</a>
+                    <div>
+                    <a href="#" class="mo-acc__link">검색도움말</a>
+                    <a href="#" class="mo-acc__link">자료구조</a>
+                    <a href="#" class="mo-acc__link">자료 열람 및 이용</a>
+
+                    </div>
+                  </div>
+                  <div class="group">
+                    <a href="#"  class="mo-acc__tit">알림</a>
+                    <div>
+
+                      <a href="#" class="mo-acc__link">공지사항</a>
+                      <a href="#" class="mo-acc__link">Q&amp;A</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="mo-acc">
+              <summary class="mo-acc__head">검색</summary>
+              <div class="mo-acc__body">
+                <div class="mo-acc__grid">
+                  
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">상세검색</a>
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">전투정보 검색</a>
+                </div>
+              </div>
+            </details>
+
+            <details class="mo-acc">
+              <summary class="mo-acc__head">연구</summary>
+              <div class="mo-acc__body">
+                <div class="mo-acc__grid">
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">6·25전쟁 타임라인</a>
+                  <div class="group">
+                    <a href="#" class="mo-acc__tit">컬렉션</a>
+                    <div>
+                    <a href="#" class="mo-acc__link">6·25전쟁 컬렉션</a>
+                    <a href="#" class="mo-acc__link">주제 컬렉션</a>
+
+                    </div>
+                  </div>
+                  <div class="group">
+                    <a href="#" class="mo-acc__tit">아카이브 전시</a>
+                    <div>
+                    <a href="#" class="mo-acc__link">아카이브 전시</a>
+                    <a href="#" class="mo-acc__link">구글 아트 앤 컬처<span class="out">외부링크아이콘</span></a></a>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <details class="mo-acc">
+              <summary class="mo-acc__head">참여</summary>
+              <div class="mo-acc__body">
+                <div class="mo-acc__grid">
+
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">사용자 아카이브</a>
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">필사</a>
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">자료기증</a>
+                </div>
+              </div>
+            </details>
+
+            <details class="mo-acc">
+              <summary class="mo-acc__head">연계</summary>
+              <div class="mo-acc__body">
+                <div class="mo-acc__grid">
+
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">OPEN API</a>
+                  <a href="#" class="mo-acc__link mo-acc__link--strong">연계기관 현황</a>
+                </div>
+              </div>
+            </details>
+
+            <!-- <details class="mo-acc">
+              <summary class="mo-acc__head none">미디어 아카이브</summary>
+            </details> -->
+          </div>
+        </div>
+      </nav>
+
+    </header>
+
+    <!-- content start -->
+    <div class="battle-search">
+      <section class="battle-main-title">
+        <div class="portal-area">
+          <h1 class="battle-title">전투정보 검색</h1>
+        </div>
+      </section>
+      <!-- 히어로/타이틀 -->
+      <section class="battle-search__hero">
+        <div class="portal-area">
+          <div class="battle-title-group">
+            <h2 class="battle-search__title">
+              <span class="num" aria-label="검색 결과 수">125</span>건의
+              <strong>전투정보</strong>를 검색해보세요.
+            </h2>
+            <p class="battle-search__desc">전투정보는 지속적으로 보완·확대될 예정입니다.</p>
+          </div>
+
+          <!-- 필터 폼 -->
+          <form class="battle-search__filters" action="/battles/search" method="get">
+            <div class="filters-grid" role="group" aria-label="전투정보 필터">
+              <label class="select">
+                <span class="tit">전쟁</span>
+                <select name="war" aria-label="전쟁 구분">
+                  <option>6.25전쟁</option>
+                  <option>한국전쟁</option>
+                </select>
+              </label>
+              <label class="select">
+                <span class="tit">시계열</span>
+                <select name="period" aria-label="시계열">
+                  <option value="">시계열</option>
+                  <option>시계열</option>
+                </select>
+              </label>
+              <label class="select">
+                <span class="tit">공간계열</span>
+                <select name="area" aria-label="공간계열">
+                  <option value="">공간계열</option>
+                  <option>공간계열</option>
+                </select>
+              </label>
+              <label class="select">
+                <span class="tit">참전부대</span>
+                <select name="chronology" aria-label="참전부대">
+                  <option value="">38도선 돌파와 북진</option>
+                  <option>38도선 돌파와 북진</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- 검색바 -->
+            <div class="searchbar" role="search">
+              <label class="sr-only" for="q">검색어</label>
+              <input id="q" name="q" type="search" class="searchbar__input" placeholder="검색어를 입력하세요" />
+              <button type="button" class="btn-icon">
+                <i class="ic-comm ic-search"></i>
+                <span class="blind">검색</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 결과 영역 -->
+      <section class="battle-search__results">
+        <div class="portal-area">
+          <div class="results-head" role="navigation" aria-label="정렬 및 보기 옵션">
+            <ul class="sort-tabs" role="tablist">
+              <li role="presentation"><a role="tab" href="">시기순</a></li>
+              <li role="presentation"><a role="tab" aria-selected="true" href="">가나다순</a></li>
+              <li role="presentation"><a role="tab" href="">관련도순</a></li>
+            </ul>
+          </div>
+
+          <ol class="result-list" aria-label="전투정보 검색 결과">
+            <!-- 카드 1 -->
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-1">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle01.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r">
+                      <dt>구분</dt><dd>6.25전쟁</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투명</dt><dd id="bttl-1">인천상륙작전</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투시기</dt><dd>1950년 9월 15일</dd>
+                    </div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <!-- 카드 1 끝 반복 -->
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-2">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle02.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-2">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-3">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle03.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-3">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-1">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle01.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r">
+                      <dt>구분</dt><dd>6.25전쟁</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투명</dt><dd id="bttl-1">인천상륙작전</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투시기</dt><dd>1950년 9월 15일</dd>
+                    </div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-2">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle02.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-2">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-3">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle03.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-3">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-1">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle01.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r">
+                      <dt>구분</dt><dd>6.25전쟁</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투명</dt><dd id="bttl-1">인천상륙작전</dd>
+                    </div>
+                    <div class="r">
+                      <dt>전투시기</dt><dd>1950년 9월 15일</dd>
+                    </div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-2">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle02.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-2">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+            <li class="result-card">
+              <a href="/detail-battle.html" class="card" aria-labelledby="bttl-3">
+                <figure class="card__thumb">
+                  <img src="./static/image/sample/battle03.png" alt="인천상륙작전 이미지" loading="lazy">
+                </figure>
+                <div class="card__meta">
+                  <dl class="meta">
+                    <div class="r"><dt>구분</dt><dd>6.25전쟁</dd></div>
+                    <div class="r"><dt>전투명</dt><dd id="bttl-3">인천상륙작전</dd></div>
+                    <div class="r"><dt>전투시기</dt><dd>1950년 9월 15일</dd></div>
+                  </dl>
+                </div>
+              </a>
+            </li>
+
+          </ol>
+
+          <!-- 더보기 -->
+          <div class="line-group">
+            <div class="line"></div>
+            <form class="result-section__moreform">
+              <input type="hidden" name="" value="">
+              <button class="more-btn" type="submit">
+                <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+              </button>
+            </form>
+            <div class="line"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- content end -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk">
+              <span class="blind">전쟁기념관</span>
+            </span>
+            <span class="logo-open">
+              <span class="blind">공공누리 공공저작물 자유이용허락</span>
+            </span>
+          </div>
+        </div>
+        <!-- //footer-cont -->
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+            <a href="#이용약관">이용약관</a>
+            <a href="#찾아오시는길">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#" target="_blank">
+              <i class="ic-instagram"></i>
+              <span class="blind">instagram</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-facebook"></i>
+              <span class="blind">facebook</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-youtube"></i>
+              <span class="blind">youtube</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-blog"></i>
+              <span class="blind">blog</span>
+            </a>
+          </div>
+
+          <div class="footer-dropdown">
+            <button type="button" class="dropdown-btn">
+              관련 사이트
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <ul class="dropdown-list">
+              <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- footer-container -->
+    </footer>
+  </div>
+
+  <script src="static/js/custom.js"></script>
+  <script src="static/js/swiper-bundle.min.js"></script>
+  <script src="static/js/header.js"></script>
+  <script>
+
+  </script>
+</body>
+
+</html>

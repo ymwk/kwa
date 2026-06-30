@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+      <div class="find-page find-page--id">
+        <!-- 상단 타이틀 -->
+        <section class="page-head page-head--center">
+          <div class="portal-area">
+            <div class="page-head__inner">
+              <h2 class="page-head__title">아이디 찾기</h2>
+              <p class="page-head__desc">
+                이름과 휴대폰번호를 입력해주세요.
+              </p>
+            </div>
+          </div>
+        </section>
+      
+        <!-- 본문 -->
+        <section class="find-page__body">
+          <div class="portal-area">
+            <div class="find-page__inner">
+              <form class="find-form find-form--id" action="" method="post">
+                <!-- 이름 -->
+                <div class="find-form__row">
+                  <label for="idName" class="sr-only">이름</label>
+                  <input
+                    type="text"
+                    id="idName"
+                    name="name"
+                    class="form-input"
+                    placeholder="이름"
+                    required
+                  >
+                </div>
+      
+                <!-- 휴대폰 -->
+                <div class="find-form__row find-form__row--tel">
+                  <div class="find-form__tel">
+                    <label for="idMobile1" class="sr-only">휴대폰번호 앞자리</label>
+                    <select
+                      id="idMobile1"
+                      name="mobile1"
+                      class="form-input form-input--select"
+                      required
+                    >
+                      <option value="010">010</option>
+                      <option value="011">011</option>
+                      <option value="016">016</option>
+                    </select>
+                    <span class="find-form__dash">-</span>
+                    <label for="idMobile2" class="sr-only">휴대폰번호 가운데자리</label>
+                    <input
+                      type="text"
+                      id="idMobile2"
+                      name="mobile2"
+                      class="form-input"
+                      maxlength="4"
+                      required
+                    >
+                    <span class="find-form__dash">-</span>
+                    <label for="idMobile3" class="sr-only">휴대폰번호 뒷자리</label>
+                    <input
+                      type="text"
+                      id="idMobile3"
+                      name="mobile3"
+                      class="form-input"
+                      maxlength="4"
+                      required
+                    >
+                  </div>
+                </div>
+      
+                <!-- 버튼 -->
+                <div class="find-actions">
+                  <button
+                    type="button"
+                    class="btn-outline find-actions__back"
+                    aria-label="이전 페이지로"
+                  >
+                    ←
+                  </button>
+                  <button type="submit" class="btn-primary find-actions__submit">
+                    아이디 찾기
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- content end -->
+
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script>
+      
+    </script>
+  </body>
+</html>

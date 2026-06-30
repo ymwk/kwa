@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>전쟁기념관 아카이브</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="static/css/index.css" />
+      </head>
+
+<body>
+  <div id="root">
+
+    <!-- 공통 헤더 -->
+    <header class="portal-header">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item"><a href="#">안내</a></li>
+            <li class="menu-item"><a href="#">검색</a></li>
+            <li class="menu-item"><a href="#">연구</a></li>
+            <li class="menu-item"><a href="#">참여</a></li>
+            <li class="menu-item"><a href="#">연계</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- content -->
+    <div class="archive-detail-page">
+
+      <!-- 상단 타이틀 -->
+      <section class="page-head">
+        <div class="portal-area">
+          <div class="page-head__inner">
+            <h2 class="page-head__title">사용자 아카이브</h2>
+          </div>
+        </div>
+    </section>
+    <!-- 뒤로가기 + 제목 -->
+      <section class="item-detail__head">
+        <div class="portal-area">
+          <div class="title-areas">
+
+            <div class="prev-btns">
+              <button type="button" class="btn-icon">
+                <i class="ic-comm ic-gt--l"></i>
+                <span class="blind">이전</span>
+              </button>
+            </div>
+            <div class="title-area">
+              <h2 class="item-detail__title">
+                사용자 아카이브 제목
+              </h2>
+              <p class="item-detail__year">작성주제</p>
+            </div>
+            
+            <div class="item-detail__toolbar">
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="북마크">
+                    <i class="ic-comm ic-bookmark "></i>
+                    <span class="sr-only">북마크</span>
+                  </button>
+                </form>
+              <form action="/share" method="post">
+                <button type="submit" class="tool-btn" title="공유">
+                  <i class="ic-comm ic-share"></i>
+                  <span class="sr-only">공유</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 이미지 영역 (이전/다음 게시물 이동) -->
+      <section class="archive-detail-viewer">
+        <div class="portal-area">
+          <div class="archive-detail-viewer__inner">
+<!-- 
+            <button class="archive-detail-nav archive-detail-nav--prev" aria-label="이전 글">
+              <i class="ic-comm ic-gt--l"></i>
+            </button>
+
+            <figure class="archive-detail-image">
+              <img src="static/image/sample/archive02.png" alt="사용자 아카이브 이미지">
+            </figure>
+
+            <button class="archive-detail-nav archive-detail-nav--next" aria-label="다음 글">
+              <i class="ic-comm ic-gt--r"></i>
+            </button> -->
+            <!-- Swiper Container -->
+            <button type="button" class="archive-detail-nav archive-detail-nav--prev">
+              <i class="ic-comm ic-gt--l"></i>
+            </button>
+            <div class="swiper-display swiper">
+              <ul class="main-display-list swiper-wrapper">
+                <li class="collection-item swiper-slide">
+                  <div class="archive-detail-image">
+                    <img src="static/image/sample/archive02.png" alt="사용자 아카이브 이미지">
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <button type="button" class="archive-detail-nav archive-detail-nav--next">
+              <i class="ic-comm ic-gt--r"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 상세 정보 -->
+      <section class="archive-detail-info">
+        <div class="portal-area">
+      
+          <div class="info-box">
+      
+            <div class="info-row">
+              <div class="info-label">제목</div>
+              <div class="info-value title">
+                물자를 수송하는 한국인들 사진(1951)
+              </div>
+              <div class="info-label">작성자</div>
+              <div class="info-value">이상현</div>
+
+            </div>
+            <div class="info-row info-row--full">
+              <div class="info-label">소개글</div>
+              <div class="info-value">
+                물자를 수송하는 한국인들 사진에 대한 소개글<br>
+                물자를 수송하는 한국인들 사진에 대한 소개글
+              </div>
+              <div class="info-label">게시일자</div>
+              <div class="info-value">2025-10-15</div>
+            </div>
+      
+          </div>
+      
+        </div>
+      </section>
+
+      <!-- 관련 게시물 -->
+      <section class="archive-related">
+        <div class="portal-area">
+          <h4 class="archive-related__title">
+            담은 아카이브 <strong>5</strong>개 게시물이 있습니다
+          </h4>
+
+          <div class="archive-grid detail">
+            <div class="archive-card">
+              <figure class="archive-card__thumb">
+                <img src="static/image/sample/archive01.png" alt="">
+              </figure>
+              <strong class="archive-card__title">자료 대표 명칭</strong>
+              <dl class="archive-card__meta">
+                <div class="archive-card__meta-row"><dt>생산시기</dt><dd>1950</dd></div>
+                <div class="archive-card__meta-row"><dt>생산자/발행자</dt><dd>2025-10-15</dd></div>
+              </dl>
+            </div>
+            <div class="archive-card">
+              <figure class="archive-card__thumb">
+                <img src="static/image/sample/archive01.png" alt="">
+              </figure>
+              <strong class="archive-card__title">자료 대표 명칭</strong>
+              <dl class="archive-card__meta">
+                <div class="archive-card__meta-row"><dt>생산시기</dt><dd>1950</dd></div>
+                <div class="archive-card__meta-row"><dt>생산자/발행자</dt><dd>2025-10-15</dd></div>
+              </dl>
+            </div>
+            <div class="archive-card">
+              <figure class="archive-card__thumb">
+                <img src="static/image/sample/archive01.png" alt="">
+              </figure>
+              <strong class="archive-card__title">자료 대표 명칭</strong>
+              <dl class="archive-card__meta">
+                <div class="archive-card__meta-row"><dt>생산시기</dt><dd>1950</dd></div>
+                <div class="archive-card__meta-row"><dt>생산자/발행자</dt><dd>2025-10-15</dd></div>
+              </dl>
+            </div>
+            <div class="archive-card">
+              <figure class="archive-card__thumb">
+                <img src="static/image/sample/archive01.png" alt="">
+              </figure>
+              <strong class="archive-card__title">자료 대표 명칭</strong>
+              <dl class="archive-card__meta">
+                <div class="archive-card__meta-row"><dt>생산시기</dt><dd>1950</dd></div>
+                <div class="archive-card__meta-row"><dt>생산자/발행자</dt><dd>2025-10-15</dd></div>
+              </dl>
+            </div>
+            <div class="archive-card">
+              <figure class="archive-card__thumb">
+                <img src="static/image/sample/archive01.png" alt="">
+              </figure>
+              <strong class="archive-card__title">자료 대표 명칭</strong>
+              <dl class="archive-card__meta">
+                <div class="archive-card__meta-row"><dt>생산시기</dt><dd>1950</dd></div>
+                <div class="archive-card__meta-row"><dt>생산자/발행자</dt><dd>2025-10-15</dd></div>
+              </dl>
+            </div>
+
+          </div>
+
+          <div class="archive-detail-actions">
+            <button type="button" class="btn-outline">목록</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    <!-- content end -->
+
+    <!-- 공통 푸터 -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk"><span class="blind">전쟁기념관</span></span>
+            <span class="logo-open"><span class="blind">공공누리</span></span>
+          </div>
+        </div>
+
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#">개인정보처리방침</a>
+            <a href="#">이용약관</a>
+            <a href="#">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#"><i class="ic-instagram"></i><span class="blind">instagram</span></a>
+            <a href="#"><i class="ic-facebook"></i><span class="blind">facebook</span></a>
+            <a href="#"><i class="ic-youtube"></i><span class="blind">youtube</span></a>
+            <a href="#"><i class="ic-blog"></i><span class="blind">blog</span></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script>
+
+      const displaySwiper = new Swiper('.swiper-display.swiper', {
+        spaceBetween: 24,
+        speed: 500,
+        loop:true,
+        navigation: {
+          nextEl: '.archive-detail-nav--next',
+          prevEl: '.archive-detail-nav--prev',
+        },
+      });
+    </script>
+</body>
+</html>

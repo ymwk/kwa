@@ -1,0 +1,113 @@
+/* =========================
+   공통 모달
+   ========================= */
+
+   .modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    font-size: 14px;
+  
+    &.is-open {
+      display: block;
+    }
+  
+    &__backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+  
+    &__dialog {
+      position: relative;
+      z-index: 1;
+      max-width: 480px;
+      margin: 0 auto;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #fff;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      overflow: hidden;
+    }
+  
+    &__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--spc24);
+      background: #000;
+      color: #fff;
+    }
+  
+    &__title {
+      font-size: var(--font24);
+      font-weight: 700;
+    }
+  
+    &__close {
+      width: 32px;
+      height: 32px;
+      border: none;
+      background: none;
+      color: #fff;
+      cursor: pointer;
+    }
+  
+    &__body {
+      padding: var(--spc24);
+      font-size: var(--font20);
+
+    }
+  
+    &__footer {
+      padding: 12px 16px 16px;
+      text-align: right;
+      border-top: 1px solid #eee;
+    }
+  
+    &__footer:empty {
+      display: none;
+    }
+  
+    .modal-btn {
+      min-width: 80px;
+      height: 32px;
+      padding: 0 12px;
+      font-size: 13px;
+      border-radius: 4px;
+      border: 1px solid #222;
+      background: #fff;
+      cursor: pointer;
+  
+      & + & {
+        margin-left: 8px;
+      }
+  
+      &--primary {
+        background: #222;
+        color: #fff;
+      }
+    }
+  
+    /* 반응형 */
+    @media (max-width: 768px) {
+      &__dialog {
+        max-width: none;
+        width: calc(100% - 32px);
+        margin: 0 16px;
+      }
+    }
+  
+    @media (max-width: 480px) {
+      &__dialog {
+        width: calc(100% - 24px);
+        margin: 0 12px;
+      }
+  
+      &__body {
+        padding: 16px 12px;
+      }
+    }
+  }
+  

@@ -1,0 +1,56 @@
+@import './mixins';
+@import './vars';
+
+$color: #f2f1ff;
+$transparent-light: rgba(0, 8, 16, 0.08);
+$transparent-dark: rgba(0, 8, 16, 0.15);
+$transparent-darker: rgba(0, 8, 16, 0.2);
+
+.#{$namespace-prefix}-box[data-theme~='video'] {
+  color: #666;
+  box-shadow: none;
+  // background-color: $color;
+  // border: 3px solid #a147ff;
+  // border-radius: 12px;
+  background-color: transparent;
+
+  &[data-placement^='top'] > .#{$namespace-prefix}-arrow::before {
+    border-top-color: $color;
+  }
+
+  &[data-placement^='bottom'] > .#{$namespace-prefix}-arrow {
+    z-index: 1;
+    // left: -435px !important;
+    &::before {
+      // border-bottom-color: $color;
+      background-color: #f2f1ff;
+      border: 3px solid var(--primary);
+      border-width: 3px 0 0 3px;
+      width: 20px;
+      height: 20px;
+      rotate: 45deg;
+      z-index: 1;
+      margin-top: -5px;
+    }
+  }
+
+  &[data-placement^='left'] > .#{$namespace-prefix}-arrow::before {
+    border-left-color: $color;
+  }
+
+  &[data-placement^='right'] > .#{$namespace-prefix}-arrow::before {
+    border-right-color: $color;
+  }
+
+  > .#{$namespace-prefix}-backdrop {
+    background-color: $color;
+  }
+
+  > .#{$namespace-prefix}-svg-arrow {
+    fill: $color;
+  }
+
+  .#{$namespace-prefix}-content {
+    padding: 0;
+  }
+}

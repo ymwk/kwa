@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+      <div id="mypage" class="mypage">
+        <!-- 공통 타이틀: 버튼이 같이 있는 케이스 -->
+        <!-- page-head 는 공통 타이틀 래퍼 / page-head--has-action 만 새로 추가 -->
+        <section class="page-head page-head--has-action">
+          <div class="portal-area">
+            <div class="page-head__inner">
+              <h2 class="page-head__title">마이페이지</h2>
+              <button type="button" class="page-head__btn">회원정보 수정</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 마이페이지 콘텐츠 -->
+        <section class="mypage__body">
+          <div class="portal-area">
+            <div class="mypage-layout">
+              <!-- 나의 아카이브 -->
+              <section class="mypage-block">
+                <div class="mypage-block__label">
+                  <h3 class="mypage-block__title">나의 아카이브</h3>
+                  <button type="button" class="mypage-sidebar__btn">
+                    아카이브 만들기
+                  </button>
+                </div>
+            
+                <div class="mypage-block__content">
+                  <section class="mypage-section" aria-labelledby="mypageArchiveTitle">
+                    <!-- 오른쪽에도 제목은 접근성용으로만 숨겨서 유지 -->
+                    <h3 id="mypageArchiveTitle" class="sr-only">나의 아카이브</h3>
+            
+                    <div class="mypage-section__list mypage-notice">
+                      <!-- 1줄 -->
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">6·25전쟁 지도자실 관람 통제 안내</a>
+                        </div>
+                        <div class="mypage-row__meta">
+                          <p class="mypage-row__tit" >작성일</p>
+                          <time class="mypage-row__date" datetime="2025-01-15">2025.01.15</time>
+                        </div>
+                      </article>
+            
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">6·25전쟁 지도자실 관람 통제 안내</a>
+                        </div>
+                        <div class="mypage-row__meta">
+                          <p class="mypage-row__tit" >작성일</p>
+                          <time class="mypage-row__date" datetime="2025-01-15">2025.01.15</time>
+                        </div>
+                      </article>
+            
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">6·25전쟁 지도자실 관람 통제 안내</a>
+                        </div>
+                        <div class="mypage-row__meta">
+                          <p class="mypage-row__tit" >작성일</p>
+                          <time class="mypage-row__date" datetime="2025-01-15">2025.01.15</time>
+                        </div>
+                      </article>
+            
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">6·25전쟁 지도자실 관람 통제 안내</a>
+                        </div>
+                        <div class="mypage-row__meta">
+                          <p class="mypage-row__tit" >작성일</p>
+                          <time class="mypage-row__date" datetime="2025-01-15">2025.01.15</time>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">6·25전쟁 지도자실 관람 통제 안내</a>
+                        </div>
+                        <div class="mypage-row__meta">
+                          <p class="mypage-row__tit" >작성일</p>
+                          <time class="mypage-row__date" datetime="2025-01-15">2025.01.15</time>
+                        </div>
+                      </article>
+                    </div>
+            
+                    <!-- 더보기 -->
+                    <div class="line-group">
+                      <div class="line"></div>
+                      <form class="result-section__moreform">
+                        <input type="hidden" name="" value="">
+                        <button class="more-btn" type="submit">
+                          <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+                        </button>
+                      </form>
+                      <div class="line"></div>
+                    </div>
+                  </section>
+                </div>
+              </section>
+            
+              <!-- 필사 -->
+              <section class="mypage-block">
+                <div class="mypage-block__label">
+                  <h3 class="mypage-block__title">필사</h3>
+                </div>
+            
+                <div class="mypage-block__content">
+                  <section class="mypage-section" aria-labelledby="mypageWritingTitle">
+                    <h3 id="mypageWritingTitle" class="sr-only">필사</h3>
+            
+                    <div class="mypage-section__list mypage-writing">
+                      <!-- 승인 + 참여하기 -->
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--approve">승인</span>
+                        </div>
+                        <div class="mypage-row__action">
+                          <a href="#" class="chip-btn chip-btn--primary">참여하기</a>
+                        </div>
+                      </article>
+            
+                      <!-- 반려 + 자료보기 -->
+                      <article class="mypage-row mypage-row--rejected">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--reject">반려</span>
+                        </div>
+                        <div class="mypage-row__action">
+                          <button
+                            type="button"
+                            class="chip-btn chip-btn--ghost js-open-reason"
+                            data-title="사유"
+                            data-message="아래 사유로 인해 반려되었습니다.&lt;br&gt;보완하여 재등록 해주세요.&lt;br&gt;&lt;br&gt;사유 : 오탈자 체크가 안되어 있음"
+                          >
+                            자료보기
+                          </button>
+                        </div>
+                      </article>
+            
+                      <!-- 참여중 -->
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--ongoing">참여중</span>
+                        </div>
+                        <div class="mypage-row__action">
+                          <a href="#" class="chip-btn chip-btn--primary">참여하기</a>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--ongoing">참여중</span>
+                        </div>
+                        <div class="mypage-row__action">
+                          <a href="#" class="chip-btn chip-btn--primary">참여하기</a>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--ongoing">참여중</span>
+                        </div>
+                        <div class="mypage-row__action">
+                          <a href="#" class="chip-btn chip-btn--primary">참여하기</a>
+                        </div>
+                      </article>
+                    </div>
+            
+                    <!-- 더보기 -->
+                    <div class="line-group">
+                      <div class="line"></div>
+                      <form class="result-section__moreform">
+                        <input type="hidden" name="" value="">
+                        <button class="more-btn" type="submit">
+                          <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+                        </button>
+                      </form>
+                      <div class="line"></div>
+                    </div>
+                  </section>
+                </div>
+              </section>
+            
+              <!-- 즐겨찾기 -->
+              <section class="mypage-block">
+                <div class="mypage-block__label">
+                  <h3 class="mypage-block__title">즐겨찾기</h3>
+                </div>
+            
+                <div class="mypage-block__content">
+                  <section class="mypage-section" aria-labelledby="mypageFavoriteTitle">
+                    <h3 id="mypageFavoriteTitle" class="sr-only">즐겨찾기</h3>
+            
+                    <div class="mypage-section__list mypage-favorite">
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__icon">
+                          <button type="button" class="icon-bookmark">
+                            <i class="ic-comm ic-bookmark-fill"></i>
+                            <span class="blind">즐겨찾기 해제</span>
+                          </button>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__icon">
+                          <button type="button" class="icon-bookmark">
+                            <i class="ic-comm ic-bookmark-fill"></i>
+                            <span class="blind">즐겨찾기 해제</span>
+                          </button>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__icon">
+                          <button type="button" class="icon-bookmark">
+                            <i class="ic-comm ic-bookmark-fill"></i>
+                            <span class="blind">즐겨찾기 해제</span>
+                          </button>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__icon">
+                          <button type="button" class="icon-bookmark">
+                            <i class="ic-comm ic-bookmark-fill"></i>
+                            <span class="blind">즐겨찾기 해제</span>
+                          </button>
+                        </div>
+                      </article>
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <a href="#">
+                            1998년 “다시 함성의 바다로–6·25전쟁 미술작전에 대한 단상, 참고”
+                          </a>
+                        </div>
+                        <div class="mypage-row__icon">
+                          <button type="button" class="icon-bookmark">
+                            <i class="ic-comm ic-bookmark-fill"></i>
+                            <span class="blind">즐겨찾기 해제</span>
+                          </button>
+                        </div>
+                      </article>
+                    </div>
+            
+                    <!-- 더보기 -->
+                    <div class="line-group">
+                      <div class="line"></div>
+                      <form class="result-section__moreform">
+                        <input type="hidden" name="" value="">
+                        <button class="more-btn" type="submit">
+                          <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+                        </button>
+                      </form>
+                      <div class="line"></div>
+                    </div>
+                  </section>
+                </div>
+              </section>
+            
+              <!-- 기증신청현황 -->
+              <section class="mypage-block">
+                <div class="mypage-block__label">
+                  <h3 class="mypage-block__title">기증신청현황</h3>
+                </div>
+            
+                <div class="mypage-block__content">
+                  <section class="mypage-section" aria-labelledby="mypageDonateTitle">
+                    <h3 id="mypageDonateTitle" class="sr-only">기증신청현황</h3>
+                    <!-- 해당 내역 없을 시 사용(하단) -->
+                    <!-- <p class="mypage-empty">해당 내역이 없습니다.</p> -->
+                    <!-- 신규 추가 기능 신청 현황 내역 있을 시 (하단) -->
+                    <div class="mypage-section__list mypage-endowment">
+                      <!-- 내용, 처리현황 제목 -->
+                      <article class="mypage-row tit">
+                        <div class="mypage-row__title">
+                          <span>내용</span>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span>처리현황</span>
+                        </div>
+                      </article>
+            
+                      <!-- 신청완료 -->
+                      <article class="mypage-row ">
+                        <div class="mypage-row__title">
+                          <span>할아버지 전쟁유품을 기증합니다.</span>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--ongoing">신청완료</span>
+                        </div>
+                      </article>
+            
+                      <!-- 답변완료 -->
+                      <article class="mypage-row">
+                        <div class="mypage-row__title">
+                          <span 
+                            class="js-open-reason mypage-donate__open modal--lg"
+                            data-size="lg"
+                            data-title="기증 신청 상세정보"
+                            data-message='
+                              <div class="modal-detail">
+                                <dl class="modal-detail__dl">
+                                  <div class="modal-detail__row">
+                                    <dt>이름</dt><dd><strong>이상현</strong></dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>이메일주소</dt><dd>shl@jkds.kr</dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>휴대폰번호</dt><dd>010-1234-5678</dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>내용</dt><dd>할아버지 전쟁 유품을 기증합니다.</dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>파일첨부</dt>
+                                    <dd><a class="modal-detail__file" href="#" download>Suggest_12.png</a></dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>신청일</dt><dd>2025-12-03</dd>
+                                  </div>
+                                </dl>
+                          
+                                <div class="modal-detail__divider"></div>
+                          
+                                <dl class="modal-detail__dl">
+                                  <div class="modal-detail__row">
+                                    <dt>상태</dt><dd><strong>답변완료</strong></dd>
+                                  </div>
+                                  <div class="modal-detail__row">
+                                    <dt>답변내용</dt>
+                                    <dd>기증해주셔서 감사합니다. 보내주신 유품은 전시장에 보관하도록 하겠습니다.</dd>
+                                  </div>
+                                </dl>
+                              </div>
+                            '                          
+                          >할아버지 전쟁유품을 기증합니다.</span>
+                        </div>
+                        <div class="mypage-row__state">
+                          <span class="status status--ongoing">답변완료</span>
+                        </div>
+                      </article>
+                    </div>
+                  </section>
+                </div>
+              </section>
+            </div>
+            
+          </div>
+        </section>
+      </div>
+      <!-- content end -->
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+    <div id="popupContainer"></div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script src="static/js/popup.js"></script>
+    <script>
+      // popup include
+      fetch('popup.html')
+        .then(res => res.text())
+        .then(html => {
+          document.querySelector('#popupContainer').innerHTML = html;
+        });
+        document.addEventListener('click', function (e) {
+          const btn = e.target.closest('.js-open-reason');
+          if (!btn) return;
+
+          const title = btn.dataset.title || '알림';
+          const message = btn.dataset.message || '';
+
+          // 사이즈 클래스 토글
+          const modal = document.getElementById('commonModal');
+          if (modal) {
+            modal.classList.remove('modal--lg');
+            if (btn.dataset.size === 'lg') modal.classList.add('modal--lg');
+          }
+
+          openPopup(title, message, []);
+        });
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1190 @@
+/* =========================
+   로그인
+   ========================= */
+
+   .login {
+    margin-top: 120px;
+  
+    /* 상단 타이틀 */
+    .page-head {
+      padding: var(--spc40) 0 var(--spc80);
+      border-bottom: 0;
+    }
+  
+    .page-head__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .page-head__title {
+      font-size: var(--font48);
+      font-weight: 800;
+      margin-bottom: var(--spc16);
+    }
+  
+    .page-head__desc {
+      font-size: var(--font24);
+      font-weight: 400;
+      color: #666;
+      line-height: 32px;
+    }
+  
+    /* 폼 영역 */
+    &__body {
+      padding: 0 0 120px;
+      @include tablet {
+        padding: 0 0 var(--spc80);
+      }
+    }
+  
+    .login__inner {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+  
+    .login-form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spc16);
+    }
+  
+    .form-row {
+      display: flex;
+      flex-direction: column;
+  
+      &--options {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: var(--spc40);
+        font-size: var(--font16);
+        margin-bottom: var(--spc24);
+      }
+    }
+  
+    .form-input {
+      height: var(--spc80); 
+      padding: 0  var(--spc16);
+      border: 1px solid #000;
+      background: #fff;
+      font-size: var(--font16);
+  
+    }
+  
+    .form-check {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--spc8);
+      cursor: pointer;
+  
+      input[type='checkbox'] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: var(--spc24);
+        height: var(--spc24);
+        margin: 0;
+        border-radius: none;
+        border: 1px solid #000;
+        background-color: #fff;
+        display: inline-block;
+        position: relative;
+        cursor: pointer;    
+      }
+      input[type='checkbox']:checked {
+        background-color: #000; 
+        border-color: #000;
+  
+        /* 체크 이미지 경로만 너 프로젝트 경로에 맞게 바꿔주면 됨 */
+        background-image: url(/static/image/icon/ic_check.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: var(--spc16) var(--spc16);       // 아이콘 크기 조절
+      }
+  
+      span {
+        font-size: var(--font16);
+        color: #000;
+      }
+    }
+  
+    .login-btn {
+      width: 100%;
+      height: var(--spc80);
+      border: none;
+      background: #000;
+      color: #fff;
+      font-size: var(--font20);
+      font-weight: 700;
+      cursor: pointer;
+    }
+  
+    /* 하단 링크 */
+    .login-links {
+      margin-top: var(--spc24);
+      display: flex;
+      justify-content: flex-start;
+      gap: var(--spc40);
+      font-size: var(--font20);
+  
+      &__item {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--spc8);
+        text-decoration: none;
+        color: #000;
+        white-space: nowrap;
+      }
+    }
+  
+    /* SNS 로그인 */
+    .login-sns {
+      margin-top: var(--spc80);
+    }
+  
+    .login-sns__label {
+      display: flex;
+      align-items: center;
+      gap: var(--spc24);
+      margin-bottom: var(--spc40);
+      margin-top: 3px;
+      font-size: var(--font20);
+      font-weight: 700;
+      color: #000;
+  
+      &::before,
+      &::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: #000;
+      }
+    }
+  
+    .login-sns__text {
+      white-space: nowrap;
+    }
+  
+    .login-sns__buttons {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spc16);
+    }
+  
+    .btn-sns {
+      width: 100%;
+      height: var(--spc80);
+      border-radius: 0;
+      border: 1px solid #d4d4d4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--spc8);
+      font-size: var(--font20);
+      font-weight: 700;
+      cursor: pointer;
+      background: #fff;
+  
+      span {
+        display: inline-block;
+      }
+  
+      &--kakao {
+        background: #FEE500;
+        border-color: #FEE500;
+      }
+  
+      &--naver {
+        background: #03A95A;
+        border-color: #03A95A;
+        color: #fff;
+      }
+  
+      &--google {
+        background: #fff;
+        border-color: #000;
+      }
+    }
+  
+    /* 반응형 */
+    @include mobile {
+      .page-head {
+        padding: 40px 0 24px;
+      }
+  
+      .page-head__title {
+        font-size: 24px;
+      }
+  
+      .login__inner {
+        max-width: 100%;
+      }
+  
+      .form-row--options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+  
+      .login-links {
+        gap: 16px;
+        font-size: 12px;
+      }
+    }
+  }
+
+  /* =========================
+   회원가입
+   ========================= */
+.signup {
+    margin-top: 120px;
+  
+    /* 공통 레이아웃 */
+    &__body {
+      padding: 0 0 120px;
+    }
+  
+    .signup__inner {
+      max-width: 1600px;
+      margin: 0 auto;
+      .signup-step{
+        margin: 0 auto;
+        &:nth-child(1){
+            max-width: 640px;
+        }
+        &:nth-child(2){
+            max-width: 640px;
+        }
+        &:nth-child(3){
+            max-width: 100%;
+        }
+        &:nth-child(4){
+            max-width: 640px;
+        }
+      }
+    }
+  
+    /* 상단 타이틀 + 단계 표시 */
+    .page-head {
+      padding: var(--spc40) 0 var(--spc80);
+      border-bottom: 0;
+    }
+  
+    .page-head__inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .page-head__title {
+        font-size: var(--font48);
+        font-weight: 800;
+        margin-bottom: var(--spc16);
+    }
+  
+    .page-head__desc {
+        font-size: var(--font24);
+        font-weight: 400;
+        color: #666;
+        line-height: 32px;
+    }
+    
+    /* 단계 진행바 */
+    .signup-steps {
+        margin-top: var(--spc80);
+    }
+  
+    .signup-steps__list {
+      display: flex;
+      justify-content: center;
+      gap: var(--spc40);
+    }
+  
+    .signup-steps__item {
+        width: 120px;
+        position: relative;
+        text-align: center;
+        font-size: var(--font16);
+        font-weight: 500;
+        color: #000;
+    }
+  
+    .signup-steps__item + .signup-steps__item::before {
+      content: '';
+      position: absolute;
+      display: inline-block;
+      width: 32px;
+      height: 40px;
+      background: url(/static/image/icon/ic_signuparrow.svg) no-repeat center center;
+      left: -38px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 16px;
+      color: #999;
+    }
+  
+    .signup-steps__circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid #000;
+      margin: 0 auto var(--spc16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  
+    .signup-steps__num {
+      font-size: var(--font20);
+      font-weight: 400;
+    }
+  
+    .signup-steps__label {
+      white-space: nowrap;
+    }
+  
+    .signup-steps__item--current {
+      color: #000;
+      font-weight: 700;
+  
+      .signup-steps__circle {
+        background: #000;
+        border-color: #000;
+        color: #fff;
+      }
+    }
+  
+    .signup-steps__item--complete {
+      color: rgba(0, 0, 0, 38%);
+
+  
+      .signup-steps__circle {
+        background: #000;
+        border-color: #000;
+        color: #fff;
+      }
+  
+      .signup-steps__num {
+        display: none;
+      }
+  
+      .signup-steps__circle::before {
+        content: '✓';
+        font-size: var(--font20);
+        line-height: 1;
+      }
+    }
+  
+    /* 단계 공통 섹션 */
+    .signup-step {
+      margin-top: 40px;
+    }
+  
+    /* 구분 라인 타이틀 (일반 회원가입 / SNS 간편 회원가입 등) */
+    .line-group--section {
+        display: flex;
+        align-items: center;
+        gap: var(--spc24);
+        margin-bottom: var(--spc16);
+        margin-top: 3px;
+        font-size: var(--font20);
+        font-weight: 700;
+        color: #000;
+  
+      .line {
+        flex: 1;
+        height: 1px;
+        background: #000;
+      }
+  
+      .section-title {
+        font-size: var(--font20);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+    }
+  
+    /* 공통 패널 */
+    .signup-panel {
+      & + .signup-panel {
+        margin-top: var(--spc80);
+      }
+    }
+  
+    .signup-panel__head {
+      text-align: center;
+      margin-bottom: var(--spc40);
+    }
+  
+    .signup-panel__desc {
+      font-size: var(--font16);
+      color: #000;
+    }
+    .login-sns {
+        margin-top: 40px;
+      }
+    
+      .login-sns__label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        font-size: 13px;
+        color: #666;
+    
+        &::before,
+        &::after {
+          content: '';
+          flex: 1;
+          height: 1px;
+          background: #d4d4d4;
+        }
+      }
+    
+      .login-sns__buttons {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spc16);
+      }
+    
+      .btn-sns {
+        width: 100%;
+        height: var(--spc80);
+        border-radius: 0;
+        border: 1px solid #d4d4d4;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--spc8);
+        font-size: var(--font20);
+        font-weight: 700;
+        cursor: pointer;
+        background: #fff;
+        text-decoration: none; // 혹시 a 태그일 때 대비
+    
+        span {
+          display: inline-block;
+        }
+    
+        &--kakao {
+          background: #ffe812;
+          border-color: #ffe812;
+        }
+    
+        &--naver {
+          background: #00c73c;
+          border-color: #00c73c;
+          color: #fff;
+        }
+    
+        &--google {
+          background: #fff;
+          border-color: #d4d4d4;
+        }
+      }
+    /* 1단계: 유형 선택 */
+    .signup-type__buttons {
+      display: flex;
+      justify-content: center;
+      gap: var(--spc16);
+    }
+  
+    .signup-type__btn {
+      flex: 1;
+      max-width: 312px;
+      height: var(--spc80);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--font20);
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+  
+      &--black {
+        background: #000;
+        color: #fff;
+      }
+    }
+  
+  
+    /* 2단계: 약관 동의 */
+    .signup-terms__form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spc40);
+        .form-check{
+                display: inline-flex;
+                align-items: center;
+                gap: var(--spc8);
+                cursor: pointer;
+            input[type='checkbox'] {
+                -webkit-appearance: none;
+                appearance: none;
+                width: var(--spc16);
+                height: var(--spc16);
+                margin: 0;
+                border-radius: none;
+                border: 1px solid #000;
+                background-color: #fff;
+                display: inline-block;
+                position: relative;
+                cursor: pointer;    
+            }
+            input[type='checkbox']:checked {
+                background-color: #000; 
+                border-color: #000;
+                
+                /* 체크 이미지 경로만 너 프로젝트 경로에 맞게 바꿔주면 됨 */
+                background-image: url(/static/image/icon/ic_check.svg);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: 12px 12px;       // 아이콘 크기 조절
+            }
+
+            span{
+                font-size: 12px;
+                font-weight: 400;
+            }
+        }
+      
+    }
+  
+    .signup-terms__all {
+      padding-bottom: var(--spc40);
+      border-bottom: 1px solid #000;
+      
+      font-weight: 400;
+      .form-check{
+
+          input[type='checkbox']{
+              width: var(--spc24);
+              height: var(--spc24);
+            }
+            input[type='checkbox']:checked {
+                background-size: var(--spc16) var(--spc16);       // 아이콘 크기 조절
+            }
+            span{
+                font-size: var(--font20);
+            }
+        }
+    }
+  
+    .terms-box {
+        height: 195px;
+    }
+    
+    .terms-box--required .terms-required {
+        color: #E35A10;
+    }
+    
+    .terms-optional {
+        color: rgba(0, 0, 0, 60%);
+    }
+    
+    .terms-box__head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: var(--spc16);
+        font-size: var(--font16);
+        font-weight: 700;
+    }
+    
+    .terms-box__label {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--spc8);
+    }
+    
+    .terms-box__body {
+      height: 160px;
+      border: 1px solid #e0e0e0;  
+      padding: var(--spc24) var(--spc24) 0;
+      font-size: 12px;
+      color: #666;
+      
+    }
+  
+    .terms-box__scroll {
+        height: 100%;
+        line-height: 1.6;
+        overflow-y: scroll;
+        &::-webkit-scrollbar{
+            width: 8px;
+        }
+        &::-webkit-scrollbar-thumb{
+            background: #e5e5e5;
+            border-radius: 4px;
+        }
+    }
+  
+    .signup-terms__actions {
+      margin-top: var(--spc40);
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+  
+    /* 3단계: 회원정보 등록 */
+    .signup-form__form {
+      display: flex;
+      flex-direction: column;
+      gap:var(--spc80);
+      .form-row-group{
+          border-top: 2px solid #000;
+          border-bottom: 2px solid #000;
+      }
+    }
+    
+    .signup-form__row {
+        display: grid;
+        grid-template-columns: 287px minmax(0, 1fr);
+        align-items: center;
+        padding: var(--spc16) 0;
+        border-bottom: 1px solid #eee;
+        align-items: center;
+    }
+    
+  
+    .signup-form__row > .form-label,
+    .signup-form__row > span.form-label {
+      grid-column: 1;
+      font-size: var(--font24);
+      font-weight: 700;
+      .req{
+        color: #E35A10;
+      }
+    }
+  
+    .signup-form__field {
+      grid-column: 2;
+      display: flex;
+      gap: var(--spc16);
+      align-items: center;
+      input, select{
+        height: 48px;
+        border: 1px solid #000;
+        border-radius: 0;
+        padding: 0 var(--spc16);
+        font-size: var(--font16);
+      }
+      select{
+        appearance: none;   
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        background-image: url(/static/image/icon/ic_select.svg);
+        background-repeat: no-repeat;
+        background-size: 16px;           
+        background-position: right var(--spc16) center; 
+      }
+      &--inline {
+        align-items: stretch;
+        input{
+            width: 356px;
+        }
+      }
+      &--password{
+        input{
+            width: 356px;
+        }
+      }
+      &--name{
+        input{
+            width: 356px;
+        }
+      }
+      &--tel {
+        align-items: center;
+        select{
+            width: 111px;
+        }
+        input{
+            width: 192px;
+        }
+      }
+  
+      &--address {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--spc16);
+
+      }
+  
+      &--email {
+        align-items: center;
+        input, select{
+            width: 356px;
+        }
+      }
+  
+      &--checks {
+        gap: 16px;
+        .form-check{
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spc8);
+            cursor: pointer;
+        input[type='checkbox'] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: var(--spc24);
+            height: var(--spc24);
+            margin: 0;
+            padding: 0;
+            border-radius: none;
+            border: 1px solid #000;
+            background-color: #fff;
+            display: inline-block;
+            position: relative;
+            cursor: pointer;    
+        }
+        input[type='checkbox']:checked {
+            background-color: #000; 
+            border-color: #000;
+            
+            /* 체크 이미지 경로만 너 프로젝트 경로에 맞게 바꿔주면 됨 */
+            background-image: url(/static/image/icon/ic_check.svg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: var(--spc16) var(--spc16);       // 아이콘 크기 조절
+        }
+
+        span{
+            font-size: var(--font16);
+            font-weight: 400;
+        }
+    }
+      }
+    }
+  
+    .signup-form__address-top {
+      display: flex;
+      gap: var(--spc16);
+      flex-wrap: wrap;
+      input{
+        width: 365px;
+        &:read-only{
+            border: 1px solid #d9d9d9;
+            background: #f7f7f7;
+        }
+      }
+    }
+  
+    .signup-form__address-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+  
+    .signup-form__dash,
+    .signup-form__at {
+      font-size: var(--font16);
+    }
+  
+    .form-help {
+      grid-column: 2;
+      margin-top: var(--spc16);
+      font-size: var(--font14);
+      color: #777;
+    }
+  
+    .form-error {
+      grid-column: 2;
+      margin-top:var(--spc16);
+      font-size: var(--font14);
+      color: #E35A10;
+      display: none;
+    }
+  
+    .signup-form__actions {
+    //   margin-top: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+  
+    /* 4단계: 완료 */
+    .signup-complete {
+      text-align: center;
+    }
+  
+    .signup-complete__message {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 200px 0 240px;
+        font-size: var(--font24);
+        font-weight: 700;
+        margin-bottom: var(--spc80);
+        border-top: 2px solid #000;
+        border-bottom: 2px solid #000;
+    }
+  
+    .signup-complete__actions {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+  
+    /* 버튼 공통 (회원가입 전용) */
+    .btn-primary,
+    .btn-outline,
+    .btn-formbk,
+    .btn-bk {
+      min-width: 200px;
+      height: 48px;
+      padding: 0 16px;
+      font-size: var(--font14);
+      font-weight: 700;
+      border-radius: 0;
+      cursor: pointer;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+  
+    .btn-primary {
+      border: none;
+      background: #E35A10;
+      color: #fff;
+    }
+  
+    .btn-outline {
+      border: 1px solid #e0e1e0;
+      background: #fff;
+      color: #666666;
+    }
+    .btn-formbk {
+      min-width: 136px;
+      border: none;
+      background: #000;
+      color: #fff;
+      font-size: var(--font16);
+      font-weight: 400;
+    }
+    .btn-bk {
+      border: none;
+      background: #000;
+      color: #fff;
+    }
+
+  
+    /* 반응형 */
+    @media (max-width: 1024px) {
+      .signup__inner {
+        max-width: 100%;
+      }
+      .signup-form__row {
+        grid-template-columns: 1fr;
+        row-gap: 8px;
+      }
+      .signup-form__field {
+        &--inline {
+          input{
+              flex: 1;
+          }
+        }
+        &--password{
+          input{
+              flex: 1;
+          }
+        }
+        &--name{
+          input{
+              flex: 1;
+          }
+        }
+        &--tel {
+          align-items: center;
+          select{
+              width: 30%;
+          }
+          input{
+            width: 30%;
+          }
+        }
+    
+        &--email {
+          input{
+                width: 45%;
+              flex:1;
+          }
+          select{
+            width: 100%;
+              flex: 1;
+          }
+        }
+    
+      }
+      .signup-form__address-top {
+        input{
+          flex: 1;
+        }
+      }
+      
+    }
+  
+    @media (max-width: 768px) {
+      .page-head {
+        padding: 40px 0 24px;
+      }
+  
+      .page-head__title {
+        font-size: 24px;
+      }
+  
+      .signup-steps {
+        width: 100%;
+      }
+      .signup-steps__list {
+        gap: 12px;
+      }
+      .terms-box__head{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .signup-steps__item {
+        font-size: 12px;
+        width: 25%;
+      }
+      .signup-steps__item + .signup-steps__item::before {
+        left: -30px;
+        background-size: 20px ;
+      }
+      
+      .signup-form__row > .form-label,
+      .signup-form__row > span.form-label,
+      .form-help,
+      .form-error {
+        grid-column: 1;
+      }
+      .signup-form__field {
+        &--inline {
+          input{
+              width: 100%;
+          }
+        }
+        &--password{
+          input{
+              width: 100%;
+          }
+        }
+        &--name{
+          input{
+              width: 100%;
+          }
+        }
+        &--tel {
+            align-items: center;
+            select{
+                flex: 1;
+                width: 25%;
+            }
+            input{
+                flex: 1;
+              width: 25%;
+            }
+          }
+    
+    
+      }
+      .signup-form__address-top {
+        input{
+            width: 100%;
+        }
+      }
+      .signup-form__field {
+        grid-column: 1;
+        flex-wrap: wrap;
+      }
+  
+      .signup-terms__actions,
+      .signup-form__actions,
+      .signup-complete__actions {
+        flex-direction: row;
+        justify-content: center;
+      }
+      .btn-primary,
+      .btn-outline,
+      .btn-formbk,
+      .btn-bk {
+        min-width: calc(50% - 4px);
+    
+      } 
+      .btn-formbk {
+        min-width: 100%;
+      }
+    }
+  }
+  
+  /* =========================
+   아이디 / 비밀번호 찾기
+   ========================= */
+.find-page {
+    background: #fff;
+  
+    &__body {
+      padding: 0 0 120px;
+    }
+  
+    .find-page__inner {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+  
+    .find-page__inner--result {
+      max-width: 720px;
+    }
+  
+    /* 공통 폼 */
+    .find-form {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+  
+    .find-form__row {
+      width: 100%;
+    }
+  
+    .find-form__row--email,
+    .find-form__row--tel {
+      margin-top: 8px;
+    }
+  
+    .find-form__email {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  
+    .find-form__tel {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  
+    .find-form__at,
+    .find-form__dash {
+      font-size: 14px;
+    }
+  
+    .find-form__email .form-input,
+    .find-form__tel .form-input,
+    .find-form__tel .form-input--select {
+      flex: 1;
+    }
+  
+    .find-form__tel .form-input--select {
+      max-width: 160px;
+    }
+  
+    /* 결과 공통 */
+    .find-result {
+      margin-top: 72px;
+      text-align: center;
+    }
+  
+    .find-result__message {
+      font-size: 14px;
+      color: #333;
+      margin: 40px 0;
+    }
+  
+    .find-result__line {
+      height: 1px;
+      background: #111;
+    }
+  
+    .find-result__actions {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+  
+    /* 아이디 찾기 결과용 테이블 */
+    .find-result__table {
+      margin-top: 40px;
+      font-size: 14px;
+      text-align: left;
+    }
+  
+    .find-result__line--top {
+      margin-bottom: 0;
+    }
+  
+    .find-result__line--bottom {
+      margin-top: 0;
+    }
+  
+    .find-result__row {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      padding: 16px 0;
+      border-bottom: 1px solid #eee;
+  
+      &:last-of-type {
+        border-bottom: none;
+      }
+    }
+  
+    .find-result__th {
+      font-weight: 500;
+    }
+  
+    .find-result__td {
+      color: #333;
+    }
+  
+    /* 버튼 정렬 */
+    .find-actions {
+      margin-top: 32px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+  
+    .find-actions__back {
+      min-width: 48px;
+      padding: 0;
+      font-size: 18px;
+      line-height: 1;
+    }
+  
+    .find-actions__submit {
+      min-width: 180px;
+    }
+  
+    /* 반응형 */
+    @media (max-width: 768px) {
+      &__body {
+        padding-bottom: 80px;
+      }
+  
+      .find-page__inner,
+      .find-page__inner--result {
+        max-width: 100%;
+      }
+  
+      .find-form {
+        margin-top: 32px;
+      }
+  
+      .find-result__row {
+        grid-template-columns: 90px minmax(0, 1fr);
+      }
+  
+      .find-result__message {
+        margin: 32px 0;
+      }
+    }
+  }
+  

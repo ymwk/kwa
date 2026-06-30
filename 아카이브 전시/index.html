@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <!-- <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button> -->
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="portal-container">
+        <section class="main-search">
+          <div class="portal-area">
+            <form method="get">
+              <div class="main-search-area">
+                <div class="main-search-wrap">
+                  <h2 class="main-search-tit">
+                    <span>KOREAN</span>
+                    <span>WAR</span>
+                    <span>ARCHIVES</span>
+                  </h2>
+                  <div class="main-search-box">
+                    <input type="search" class="main-search-form" name="" placeholder="검색어를 입력해주세요." />
+                    <div class="btns">
+                      <button type="button" class="btn-icon" onclick="location.href='search-detail.html'">
+                        <i class="ic-comm ic-search"></i>
+                        <span class="blind">검색</span>
+                      </button>
+                      <button type="button" class="btn-icon">
+                        <i class="ic-comm ic-camera"></i>
+                        <span class="blind">사진검색</span>
+                      </button>
+                    </div>
+                  </div>
+                  <!-- //main-search-box -->
+                  <div class="main-ditealsh-box">
+                    <div class="keyword-utils">
+                      <button type="button" class="btn-icon">
+                        <i class="ic-comm ic-multisearch"></i>
+                        상세검색
+                      </button>
+                    </div>
+                  </div>
+                  <div class="main-search-utils">
+                    <div class="main-search-keyword">
+                      <div class="swiper-nav">
+                        <button type="button" class="btn-icon keyword-btn-prev">
+                          <i class="ic-comm ic-gt--l"></i>
+                          <span class="blind">prev</span>
+                        </button>
+                        <button type="button" class="btn-icon keyword-btn-next">
+                          <i class="ic-comm ic-gt--r"></i>
+                          <span class="blind">next</span>
+                        </button>
+                      </div>
+                      <div class="keyword-swiper swiper">
+                        <div class="swiper-wrapper">
+                          <button type="button" class="btn swiper-slide">인천상륙작전</button>
+                          <button type="button" class="btn swiper-slide">아카이브웹진</button>
+                          <button type="button" class="btn swiper-slide">6·25전쟁</button>
+                          <button type="button" class="btn swiper-slide">유엔군</button>
+                          <button type="button" class="btn swiper-slide">전쟁기록</button>
+                          <button type="button" class="btn swiper-slide">구술영상</button>
+                          <button type="button" class="btn swiper-slide">타임라인</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- //main-search-utils -->
+                </div>
+              </div>
+              <!-- //main-search-wrap -->
+            </form>
+          </div>
+        </section>
+
+        <section class="main-section">
+          <div class="portal-area">
+            <div class="section-headline">
+              <h2 class="title-h1">6·25전쟁 컬렉션</h2>
+              <p class="desc-t1">6.25전쟁 자료를 세 가지 관점에서 탐색해보세요.</p>
+            </div>
+            <div class="main-tab-container tab-container">
+              <div class="main-tab-group">
+                <div class="main-tab-buttons">
+                  <button type="button" class="btn-icon tab-btn active">
+                    TIME
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <button type="button" class="btn-icon tab-btn">
+                    PLACE
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <button type="button" class="btn-icon tab-btn">
+                    PEOPLE
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                </div>
+                <div class="more-btn-group">
+                  <a href="#" class="btn-more">
+                    <span class="more-txt">더보기</span>
+                    <i class="ic-comm ic-more"></i>
+                  </a>
+                </div>
+              </div>
+              
+              <section class="tab-contents">
+                <h3 class="blind">Time</h3>
+                <div class="swiper-collection swiper">
+                  <ul class="main-collection-list swiper-wrapper">
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_collection_01.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>1950년</span>
+                        <span>6,543건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">물자를 수송하는 한국인들 사진(1951)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_collection_02.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>1951년</span>
+                        <span>3,812건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">물자를 수송하는 한국인들 사진(1951)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_collection_03.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>1952년</span>
+                        <span>2,176건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">물자를 수송하는 한국인들 사진(1951)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_collection_04.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>1953년</span>
+                        <span>1,095건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">물자를 수송하는 한국인들 사진(1951)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                  </ul>
+
+                  <button type="button" class="swiper-button-prev"></button>
+                  <button type="button" class="swiper-button-next"></button>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </section>
+              <!-- //tab-contents -->
+
+              <section class="tab-contents">
+                <h3 class="blind">Place</h3>
+                <div class="swiper-collection2 swiper">
+                  <ul class="main-collection-list swiper-wrapper">
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_place_01.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>강원도</span>
+                        <span>351건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">L751 - 6718 III, 여수 군사지도(1945)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_place_02.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>경기도</span>
+                        <span>812건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">L751 - 6718 III, 여수 군사지도(1945)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_place_03.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>경상도</span>
+                        <span>176건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">L751 - 6718 III, 여수 군사지도(1945)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_place_04.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>서울시</span>
+                        <span>1,095건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">L751 - 6718 III, 여수 군사지도(1945)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_place_05.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>전라도</span>
+                        <span>723건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit">L751 - 6718 III, 여수 군사지도(1945)</span>
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2023-A-PF-PA-03-01048</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                  </ul>
+
+                  <button type="button" class="swiper-button-prev"></button>
+                  <button type="button" class="swiper-button-next"></button>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </section>
+              <!-- //tab-contents -->
+
+              <section class="tab-contents active">
+                <h3 class="blind">People</h3>
+                <div class="swiper-collection3 swiper">
+                  <ul class="main-collection-list swiper-wrapper">
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_people_01.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>군 (Military)</span>
+                        <span>35,128건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit"
+                          >전술 상황을 논의하는 더글라서 맥아더 장군과 랄프 몽클라르 장군 사진(1951)</span
+                        >
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2024-US-02-PF-D-00615</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_people_02.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>정부(Government)</span>
+                        <span>6,452건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit"
+                          >전술 상황을 논의하는 더글라서 맥아더 장군과 랄프 몽클라르 장군 사진(1951)</span
+                        >
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2024-US-02-PF-D-00615</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap">
+                        <img src="static/image/tmp/tmp_people_03.png" alt="1950년" />
+                      </div>
+                      <div class="img-header">
+                        <span>민간 (Civilian)</span>
+                        <span>27,168건</span>
+                      </div>
+                      <div class="img-caption">
+                        <span class="tit"
+                          >전술 상황을 논의하는 더글라서 맥아더 장군과 랄프 몽클라르 장군 사진(1951)</span
+                        >
+                        <span class="label">아카이브 참조코드</span>
+                        <span class="code">2024-US-02-PF-D-00615</span>
+                        <a href="#" class="btn-more">
+                          <i class="ic-comm ic-more"></i>
+                          <span class="blind">자세히보기</span>
+                        </a>
+                      </div>
+                    </li>
+                  </ul>
+
+                  <button type="button" class="swiper-button-prev"></button>
+                  <button type="button" class="swiper-button-next"></button>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </section>
+              <!-- //tab-contents -->
+            </div>
+            <!-- //main-tab-container -->
+          </div>
+        </section>
+
+        <section class="main-section">
+          <div class="portal-area">
+            <div class="section-headline">
+              <h2 class="title-h1">아카이브 전시</h2>
+              <p class="desc-t1">아카이브 자료를 활용한 다양한 주제의 전시를 만나보세요.</p>
+            </div>
+
+            <div class="main-tab-container">
+              <div class="main-tab-group">
+                <div class="main-tab-buttons">
+                  <button type="button" class="btn-icon tab-btn active">
+                    아카이브 전시
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <button type="button" class="btn-icon tab-btn">
+                    구글 아트&컬쳐
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                </div>
+                <div class="more-btn-group">
+                  <a href="#" class="btn-more">
+                    <span class="more-txt">더보기</span>
+                    <i class="ic-comm ic-more"></i>
+                  </a>
+                </div>
+              </div>
+              <section class="tab-contents">
+                <h3 class="blind">아카이브 전시</h3>
+                <div class="main-tab-item">
+                  <div class="swiper-display swiper">
+                    <ul class="main-display-list swiper-wrapper">
+                      <li class="collection-item swiper-slide">
+                        <div class="img-wrap t--bg">
+                          <img src="static/image/tmp/tmp_display_01.png" alt="Google Arts & Culture" />
+                        </div>
+                      </li>
+                      <li class="collection-item swiper-slide"></li>
+                      <li class="collection-item swiper-slide"></li>
+                    </ul>
+
+                    <button type="button" class="swiper-button-prev"></button>
+                    <button type="button" class="swiper-button-next"></button>
+                  </div>
+                </div>
+              </section>
+              <!-- //tab-contents -->
+
+              <section class="tab-contents">
+                <h3 class="blind">구글 아트&컬쳐</h3>
+              </section>
+            </div>
+            <!-- //main-tab-container -->
+          </div>
+        </section>
+
+        <section class="main-section">
+          <div class="portal-area">
+            <div class="section-headline">
+              <h2 class="title-h1">소장자료 현황</h2>
+              <p class="desc-t1">플랫폼이 보유한 자료의 규모와 현황을 한눈에 보여드립니다.</p>
+            </div>
+
+            <div class="main-tab-container tab-container">
+              <div class="main-tab-group">
+                <div class="main-tab-buttons">
+                  <button type="button" class="btn-icon tab-btn active">
+                    수집국가
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <button type="button" class="btn-icon tab-btn">
+                    자료유형
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <button type="button" class="btn-icon tab-btn">
+                    이용조건
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                </div>
+              </div>
+
+              <section class="tab-contents active">
+                <h3 class="blind">수집국가</h3>
+                <div class="map">
+                  <!-- 국가 분포 지도 모듈 -->
+                  <section class="geo-map" aria-labelledby="geoMapTitle">
+                    <h2 id="geoMapTitle" class="sr-only">국가별 자료 분포</h2>
+
+                    <div class="geo-map__layout">
+                      <!-- 좌측: 국가 리스트 -->
+                      <aside class="geo-map__sidebar" aria-label="국가 목록">
+                        <ul class="country-list" role="tablist">
+                          <!-- 활성 항목: aria-selected="true" -->
+                          <li class="country-list__item">
+                            <button class="country" role="tab" aria-selected="true"
+                                    data-iso="KR" data-name="대한민국" data-x="405" data-y="335"
+                                    data-total="5598"
+                                    data-photo="4384" data-audio="9" data_general="1152" data_people="39" data_arch="14">
+                              <span class="country__code">KR</span>
+                              <span class="country__name">대한민국</span>
+                              <span class="country__count">5,598<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="US" data-name="미국" data-x="820" data-y="320"
+                                    data-total="4384"
+                                    data-photo="4102" data-audio="5" data_general="210" data_people="50" data_arch="17">
+                              <span class="country__code">US</span>
+                              <span class="country__name">미국</span>
+                              <span class="country__count">4,384<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="CN" data-name="중국" data-x="350" data-y="335"
+                                    data-total="3123"
+                                    data-photo="2800" data-audio="3" data_general="300" data_people="15" data_arch="5">
+                              <span class="country__code">CN</span>
+                              <span class="country__name">중국</span>
+                              <span class="country__count">3,123<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="HU" data-name="헝가리" data-x="105" data-y="295"
+                                    data-total="1152"
+                                    data-photo="980" data-audio="0" data_general="160" data_people="8" data_arch="4">
+                              <span class="country__code">HU</span>
+                              <span class="country__name">헝가리</span>
+                              <span class="country__count">1,152<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="SE" data-name="스웨덴" data-x="100" data-y="210"
+                                    data-total="758"
+                                    data-photo="640" data-audio="0" data_general="110" data_people="6" data_arch="2">
+                              <span class="country__code">SE</span>
+                              <span class="country__name">스웨덴</span>
+                              <span class="country__count">758<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="AU" data-name="호주" data-x="420" data-y="520"
+                                    data-total="980"
+                                    data-photo="860" data-audio="1" data_general="110" data_people="7" data_arch="2">
+                              <span class="country__code">AU</span>
+                              <span class="country__name">호주</span>
+                              <span class="country__count">980<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="RU" data-name="러시아" data-x="350" data-y="200"
+                                    data-total="1714"
+                                    data-photo="1500" data-audio="2" data_general="190" data_people="18" data_arch="4">
+                              <span class="country__code">RU</span>
+                              <span class="country__name">러시아</span>
+                              <span class="country__count">1,714<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="MX" data-name="멕시코" data-x="810" data-y="380"
+                                    data-total="2614"
+                                    data-photo="2300" data-audio="4" data_general="280" data_people="20" data_arch="10">
+                              <span class="country__code">MX</span>
+                              <span class="country__name">멕시코</span>
+                              <span class="country__count">2,614<span class="txt">건</span></span>
+                            </button>
+                          </li>
+
+                          <li class="country-list__item">
+                            <button class="country" role="tab"
+                                    data-iso="PL" data-name="폴란드"  data-x="105" data-y="275"
+                                    data-total="542"
+                                    data-photo="480" data-audio="0" data_general="58" data_people="3" data_arch="1">
+                              <span class="country__code">PL</span>
+                              <span class="country__name">폴란드</span>
+                              <span class="country__count">542<span class="txt">건</span></span>
+                            </button>
+                          </li>
+                        </ul>
+                      </aside>
+
+                      <!-- 우측: 세계지도 + 마커/카드 -->
+                      <div class="geo-map__stage" aria-label="세계지도">
+                        <figure class="worldmap">
+                          <img src="/static/image/tmp/new_map.svg" alt="세계지도" />
+                          <p class="legend__src">Boundary data source: United Nations(2022)</p>
+                        </figure>
+                        <!-- 주황색 마커 (위치는 JS로 갱신) -->
+                        <div class="map-marker" role="img" aria-label="선택된 국가 위치">
+                          <!-- SVG 핀 (예시) -->
+                          <svg viewBox="0 0 24 24" class="map-marker__icon" aria-hidden="true">
+                            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                          </svg>
+                        </div>
+
+                        <!-- 마커 옆 정보 카드 (콘텐츠는 JS로 교체) -->
+                        <output class="map-card" aria-live="polite">
+                          <div class="map-card__head">
+                            <span class="map-card__code">KR</span>
+                            <span class="map-card__name">대한민국</span>
+                          </div>
+                          <div class="map-card__total">5,598</div>
+                          <dl class="map-card__list">
+                            <div class="r"><dt>사진/필름류</dt><dd>4,384<span>건</span></dd></div>
+                            <div class="r"><dt>음성</dt><dd>9<span>건</span></dd></div>
+                            <div class="r"><dt>유물일반</dt><dd>1,152<span>건</span></dd></div>
+                            <div class="r"><dt>인물</dt><dd>39<span>건</span></dd></div>
+                            <div class="r"><dt>구술자료</dt><dd>14<span>건</span></dd></div>
+                          </dl>
+                        </output>
+
+                        <!-- 범례 -->
+                        <div class="geo-map__legend" aria-label="색상 범례">
+                          <ul class="legend">
+                            <li><span class="chip chip--0"></span> 0건</li>
+                            <li><span class="chip chip--1"></span> 1~999건</li>
+                            <li><span class="chip chip--2"></span> 1,000~1,999건</li>
+                            <li><span class="chip chip--3"></span> 2,000~2,999건</li>
+                            <li><span class="chip chip--4"></span> 3,000~3,999건</li>
+                            <li><span class="chip chip--5"></span> 4,000~4,999건</li>
+                            <li><span class="chip chip--6"></span> 5,000건~</li>
+                          </ul>
+                          
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+
+                </div>
+              </section>
+
+              <section class="tab-contents">
+                <h3 class="blind">자료유형</h3>
+                <ul class="main-lib-list">
+                  <li class="bg-doc">
+                    <span>공문서∙사문서</span>
+                    <span class="value">1,297</span>
+                  </li>
+                  <li class="bg-floor">
+                    <span>명부·도면·지도</span>
+                    <span class="value">543</span>
+                  </li>
+                  <li class="bg-book">
+                    <span>도서·간행물</span>
+                    <span class="value">2,061</span>
+                  </li>
+                  <li class="bg-pic">
+                    <span>이미지·소리</span>
+                    <span class="value">14,350</span>
+                  </li>
+                  <li class="bg-video">
+                    <span>제복·표지</span>
+                    <span class="value">612</span>
+                  </li>
+                  <li class="bg-tell">
+                    <span>훈장·메달</span>
+                    <span class="value">102</span>
+                  </li>
+                  <li class="bg-museum">
+                    <span>무기·장비·탄약</span>
+                    <span class="value">3,584</span>
+                  </li>
+                  <li class="bg-etc">
+                    <span>예술·홍보·기념</span>
+                    <span class="value">32,657</span>
+                  </li>
+                </ul>
+              </section>
+
+              <section class="tab-contents">
+                <h3 class="blind">이용조건</h3>
+                <ul class="main-leg-list">
+                  <li>
+                    <span class="label"><span class="tit">자유이용</span><span class="txt">저작자의 이용허락 없이<br/>자유롭게 이용할 수 있는 저작물</span></span>
+                    <span class="value">1,297</span>
+                  </li>
+                  <li>
+                    <span class="label"><span class="tit">제한이용</span><span class="txt">저작권 보호를 위해<br/>이용조건 확인이 필요한 저작물</span></span>
+                    <span class="value">543</span>
+                  </li>
+                  <li>
+                    <span class="label"><span class="tit">열람전용</span><span class="txt">저작권법에 근거하여<br/>저작자의 이용허락이 필요한 저작물</span></span>
+                    <span class="value">2,061</span>
+                  </li>
+                </ul>
+              </section>
+              <!-- //tab-contents -->
+            </div>
+            <!-- //main-tab-container -->
+          </div>
+        </section>
+
+        <section class="main-section main-short">
+          <div class="portal-area">
+            <h2 class="title-h1">알아보기</h2>
+            <ul class="main-short-list">
+              <li class="ic-guide">
+                <span class="tit">이용 가이드</span>
+                <p class="desc-t1">깊이 있는 탐색을 원한다면 <br />이용가이드를 참고하세요.</p>
+                <a href="#" class="btn">
+                  바로가기
+                  <i class="ic-comm ic-gt--r"></i>
+                </a>
+              </li>
+              <li class="ic-network">
+                <span class="tit">연계기관 현황</span>
+                <p class="desc-t1">국내·외 기관과의 연계를 통해 <br />자료를 확장하고 있습니다.</p>
+                <a href="#" class="btn">
+                  바로가기
+                  <i class="ic-comm ic-gt--r"></i>
+                </a>
+              </li>
+              <li class="ic-book">
+                <span class="tit">저작권 정책</span>
+                <p class="desc-t1">아카이브 자료의 안전한 활용을 <br />위해 저작권 정책을 안내합니다.</p>
+                <a href="#" class="btn">
+                  바로가기
+                  <i class="ic-comm ic-gt--r"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+      <!-- //portal-container -->
+
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script src="static/js/map.js"></script>
+    <script src="static/js/gsap.min.js"></script>
+    <script src="static/js/main.gsap.js"></script>
+    <script>
+      // 상세검색 키워드 swiper
+      const searchSwiper = new Swiper('.keyword-swiper.swiper', {
+        slidesPerView: 'auto',
+        spaceBetween: 8,
+        speed: 500,
+        navigation: {
+          nextEl: '.keyword-btn-next',
+          prevEl: '.keyword-btn-prev',
+        },
+        breakpoints: {
+          720: {
+            spaceBetween: 36,
+          },
+        },
+      });
+
+      // collectio swiper
+      const collectioSwiper = new Swiper('.swiper-collection.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        navigation: {
+          nextEl: '.swiper-collection.swiper .swiper-button-next',
+          prevEl: '.swiper-collection.swiper .swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-collection.swiper .swiper-pagination',
+          type: 'progressbar',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: '2',
+          },
+          1280: {
+            slidesPerView: '4',
+          },
+        },
+      });
+
+      const collectio2Swiper = new Swiper('.swiper-collection2.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        navigation: {
+          nextEl: '.swiper-collection2.swiper .swiper-button-next',
+          prevEl: '.swiper-collection2.swiper .swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-collection2.swiper .swiper-pagination',
+          type: 'progressbar',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: '2',
+          },
+          1280: {
+            slidesPerView: '5',
+          },
+        },
+      });
+
+      const collectio3Swiper = new Swiper('.swiper-collection3.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        navigation: {
+          nextEl: '.swiper-collection3.swiper .swiper-button-next',
+          prevEl: '.swiper-collection3.swiper .swiper-button-prev',
+        },
+        pagination: {
+          el: '.swiper-collection3.swiper .swiper-pagination',
+          type: 'progressbar',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: '2',
+          },
+          1280: {
+            slidesPerView: '3',
+          },
+        },
+      });
+
+      const displaySwiper = new Swiper('.swiper-display.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        loop: true,
+        navigation: {
+          nextEl: '.swiper-display.swiper .swiper-button-next',
+          prevEl: '.swiper-display.swiper .swiper-button-prev',
+        },
+      });
+    </script>
+  </body>
+</html>

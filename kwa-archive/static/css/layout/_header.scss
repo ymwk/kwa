@@ -1,0 +1,610 @@
+.header-wrap {
+  position: relative;
+}
+
+.header-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  height: var(--header-h);
+
+  .header-logo {
+    flex-shrink: 0;
+    width: 215px;
+    height: var(--ic-lg);
+    background: url(../image/logo/logo_header.png) no-repeat left center / contain;
+  }
+}
+
+.header-gnb {
+  margin: 0 auto;
+
+  @include tablet {
+    display: none;
+  }
+}
+
+.header-gnb-menu {
+  display: flex;
+  // gap: 35px;
+  font-size: 20px;
+  font-weight: 700;
+
+  .menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 40px;
+    & > a {
+      padding: 10px;
+      color: #000;
+    }
+  }
+}
+
+.header-utils {
+  display: flex;
+  gap: var(--spc40);
+  margin-left: auto;
+  @include tablet{
+    .btn-icon:nth-child(2){
+      display: none;
+    }
+  }
+}
+
+.sub{
+  .header-container {
+    .header-logo{
+      filter: invert(1);
+    } 
+  }
+  .header-gnb-menu {
+    .menu-item > a {
+  
+      color: #fff;
+    }
+  }
+  .header-utils{
+    i{
+      color: #fff;
+    }
+  }
+}
+/* =========================
+   GNB 하위메뉴 
+   ========================= */
+
+   .header-gnb-menu {
+    .menu-item {
+      position: relative;
+    }
+  
+    .menu-item--has-sub > .menu-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  
+  .gnb-sub {
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    margin-top: 8px;
+    transform: translateX(-50%);
+    width: 160px; 
+    background: #fff;
+    border: 1px solid #111;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+    padding: 24px 12px ;
+    opacity: 0; 
+    visibility: hidden;
+    pointer-events: none;
+    transition: 0.35s ease;
+    z-index: 50;
+    text-align: center;
+    
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: -8px;        // ✅ 위로 8px 올려서 "공백"을 덮음
+      height: 8px;      // ✅ hover 브릿지 높이
+      background: transparent;
+    }
+    &__list {
+      display: grid;
+      gap: 24px;
+    }
+  
+    &__item {
+      display: block;
+    }
+  
+    &__link {
+      display: block;
+      text-decoration: none;
+      color: #111;
+      line-height: 1.4;
+  
+      &--lv2 {
+        font-size: 16px;
+        font-weight: 700; 
+      }
+  
+      &--lv3 {
+        font-size: 14px;
+        font-weight: 500;
+        // padding-bottom: 8px;
+        color: rgba(0,0,0,0.6);
+          .out{
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background: url("/static/image/icon/ic_outlink.svg") no-repeat center center;
+            text-indent: -999px;
+            overflow: hidden;
+            margin: 0px 0px -3px 5px;
+            filter:invert(1);
+          }
+        
+      }
+  
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+  
+    /* 3수준 기본은 숨김 */
+    &__depth3 {
+      // display: none;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      pointer-events: none;
+      transition: max-height 0.4s ease, opacity 0.3s ease;
+      
+      li + li {
+        margin-top: 8px;
+      }
+    }
+  
+    /* 2수준(이용가이드/알림) hover/focus 시 3수준 펼침 */
+    &__item--has-children:hover > .gnb-sub__depth3,
+    &__item--has-children:focus-within > .gnb-sub__depth3 {
+      // display: block;
+      max-height: 240px; // 3뎁스 항목 늘어나면 더 크게
+      opacity: 1;
+      pointer-events: auto;
+      margin-top: 24px;
+    }
+  }
+
+  .menu-item--has-sub:hover .gnb-sub,
+  .menu-item--has-sub:focus-within .gnb-sub,
+  .gnb-sub:hover  {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  
+  /* =========================
+     전체메뉴 오버레이
+     기존 JS: .header-nav.open 토글 전제로 스타일링
+     ========================= */
+  
+  .header-nav {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at top, rgba(255, 255, 255, 0.06), rgba(0, 0, 0, 0.9) 70%),
+      #000;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: 0.2s ease;
+  
+    &.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  
+    &__inner {
+      height: 100%;
+      display: flex;
+      flex-direction: column; 
+      background: #000;
+      // padding-top: 28px;
+      // padding-bottom: 40px;
+    }
+  
+    &__top {
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;   
+      top: 0;
+      z-index: 2;
+      background: #000;  
+    }
+  
+    &__logo {
+      width: 215px;
+      height: var(--ic-lg);
+      background: url(../image/logo/logo_header.png) no-repeat left center / contain;
+      filter: invert(1);
+    }
+  
+    &__close {
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      @include tablet{
+        width: 24px;
+        height: 24px;
+      }
+  
+      i {
+        width: var(--spc40);
+        color: #fff;
+      }
+    }
+    .allmenu {
+      flex: 1 1 auto;
+      min-height: 0;             
+      background: #000;
+      overflow-y: auto;           
+      -webkit-overflow-scrolling: touch;
+
+      /* Firefox */
+      scrollbar-width: none;
+      
+      /* IE/Edge legacy */
+      -ms-overflow-style: none;
+
+      /* WebKit (Chrome/Safari/iOS) */
+      &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+        display: none;
+      }
+    }
+  }
+  
+  /* PC 전체메뉴 */
+  .allmenu--pc {
+    margin-top: 120px;
+    padding-bottom: 160px;
+  
+    .allmenu__cols {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0;
+    }
+  
+    .allmenu-col {
+      display: flex;
+      flex-direction: column;
+      gap: 80px;
+      padding: 0 12px;
+      min-height: 680px;
+      position: relative;
+      text-align: center;
+  
+      &:not(:first-child)::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 1px;
+        background: rgba(255, 255, 255, 12%);
+       
+      }
+  
+      &__title {
+        font-size: var(--font32);
+        font-weight: 700;
+        color: #fff;
+      }
+  
+      &__list {
+        display: grid;
+        gap: 24px;
+  
+        a {
+          color: rgba(255, 255, 255, 0.60);
+          text-decoration: none;
+          font-size: var(--font16);
+          font-weight: 500;
+          .out{
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background: url("/static/image/icon/ic_outlink.svg") no-repeat center center;
+            text-indent: -999px;
+            overflow: hidden;
+            margin: 0px 0px -2px 5px;
+          }
+          // &:hover{
+          //   color: #E35A10;
+          // }
+        }
+  
+        .is-strong > a {
+          color: #fff;
+          font-weight: 700;
+          font-size: var(--font20);
+          // &:hover{
+          //   color: #E35A10;
+          // }
+        }
+      }
+    }
+  
+    @include tablet {
+      display: none;
+    }
+  }
+  
+  /* 모바일 전체메뉴(아코디언) */
+  .allmenu--mo {
+    display: none;
+  
+    @include tablet {
+      display: block;
+    }
+  }
+  
+  .mo-acc {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  
+    &:first-child {
+      border-top: 0;
+    }
+    &:last-child {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+  
+    &__head {
+      list-style: none;
+      cursor: pointer;
+      padding: 24px 0;
+      font-size: 24px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+  
+      &::-webkit-details-marker {
+        display: none;
+      }
+  
+      &::after {
+        content: "";
+        width: 12px;
+        height: 12px;
+        border-right: 1px solid rgba(255, 255, 255, 0.8);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+        transform: rotate(45deg);
+        transition: 0.2s ease;
+        margin-right: 5px;
+      }
+      &.none{
+        &::after{
+          display: none;
+        }
+      }
+    }
+  
+    &[open] .mo-acc__head::after {
+      transform: rotate(-135deg);
+    }
+  
+    &__body {
+      padding: 0 0 24px;
+    }
+  
+    &__grid {
+      display: grid;
+      gap: 24px;
+      .group{
+        display: grid;
+        grid-template-columns: 128px 1fr;
+      }
+    }
+  
+    &__tit {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+  
+    &__link {
+      display: block;
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      font-size: 14px;
+      padding-bottom: 16px;
+      &:last-child{
+        padding-bottom: 0;
+      }
+      .out{
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        background: url("/static/image/icon/ic_outlink.svg") no-repeat center center;
+        text-indent: -999px;
+        overflow: hidden;
+        margin: 0px 0px -3px 5px;
+      }
+  
+      &--strong {
+        font-size: 16px;
+        font-weight: 700;
+        color: #fff;
+      }
+    }
+  }
+
+  /////////////////////////////////////// 로고 애니메이션
+$total-duration: 10s; // 전체 반복 주기 (조절 가능)
+
+.header-logo__animation {
+  display: flex;
+  align-items: flex-end;
+  perspective: 1000px;
+  color: #1a1a1a;
+
+  .bar {
+    height: 40px;
+    background-color: currentColor;
+    opacity: 0;
+    transform-style: preserve-3d;
+    animation: combinedPillarAnim $total-duration cubic-bezier(0.4, 0, 0.2, 1) infinite;
+
+    &:nth-child(1) {
+      width: 2px;
+      margin-right: 13px;
+      animation-delay: 0.1s;
+    }
+    &:nth-child(2) {
+      width: 7px;
+      margin-right: 11px;
+      animation-delay: 0.2s;
+    }
+    &:nth-child(3) {
+      width: 12px;
+      margin-right: 7px;
+      animation-delay: 0.3s;
+    }
+    &:nth-child(4) {
+      width: 15px;
+      margin-right: 3px;
+      animation-delay: 0.4s;
+    }
+    &:nth-child(5) {
+      width: 20px;
+      animation-delay: 0.5s;
+    }
+  }
+
+  .logo-text {
+    margin-top: auto;
+    margin-left: 5px;
+    font-size: 13.4px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.1;
+    transform: scaleX(0.93);
+    perspective: 1000px;
+
+    span {
+      display: inline-block;
+      opacity: 0;
+      transform-origin: top;
+      transform: rotateX(-90deg) translateY(-10px);
+      animation: textPillarIn $total-duration cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+    }
+    .line {
+      display: flex;
+    }
+
+    .line-1 span {
+      @for $i from 1 through 15 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{1.5 + ($i * 0.03)}s;
+        }
+      }
+    }
+    .line-2 {
+      span {
+        @for $i from 1 through 20 {
+          &:nth-child(#{$i}) {
+            animation-delay: #{1.7 + ($i * 0.03)}s;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes combinedPillarAnim {
+  0% {
+    opacity: 0;
+    transform: rotateY(-90deg);
+  }
+  5% {
+    opacity: 1;
+    transform: rotateY(0deg);
+    background-color: #1a1a1a;
+  }
+  8% {
+    background-color: #555;
+  }
+  11% {
+    opacity: 1;
+    transform: rotateY(-180deg);
+    background-color: #1a1a1a;
+  }
+  80% {
+    opacity: 1;
+    transform: rotateY(-180deg);
+  }
+  85% {
+    opacity: 0;
+    transform: rotateY(-180deg);
+  }
+  100% {
+    opacity: 0;
+    transform: rotateY(-90deg); // 처음 상태로 돌아감
+  }
+}
+
+@keyframes textPillarIn {
+  0% {
+    opacity: 0;
+    transform: rotateX(-90deg) translateY(-10px);
+  }
+  5% {
+    opacity: 1;
+    transform: rotateX(0deg) translateY(0);
+  }
+  70% {
+    opacity: 1;
+    transform: rotateX(0deg) translateY(0);
+  }
+  75% {
+    opacity: 0;
+    transform: rotateX(0deg) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: rotateX(-90deg) translateY(-10px); // 처음 상태로 돌아감
+  }
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

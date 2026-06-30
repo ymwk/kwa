@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+      <div id="search" class="item-detail" >
+        <!-- 상단 타이틀 & 툴바 -->
+        <section class="item-detail__head">
+          <div class="portal-area">
+            <div class="title-areas">
+
+              <div class="prev-btns">
+                <button type="button" class="btn-icon">
+                  <i class="ic-comm ic-gt--l"></i>
+                  <span class="blind">이전</span>
+                </button>
+              </div>
+              <div class="title-area">
+                <h2 class="item-detail__title">
+                  인천착륙작전
+                </h2>
+                <p class="item-detail__year">(1950)</p>
+              </div>
+              
+              <div class="item-detail__toolbar">
+                <form action="/print" method="get">
+                  <button type="submit" class="tool-btn" title="인쇄">
+                    <i class="ic-comm ic-printer"></i>
+                    <span class="sr-only">프린트</span>
+                  </button>
+                </form>
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="공유">
+                    <i class="ic-comm ic-share"></i>
+                    <span class="sr-only">공유</span>
+                  </button>
+                </form>
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="북마크">
+                    <i class="ic-comm ic-bookmark "></i>
+                    <span class="sr-only">북마크</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 메타 정보 + 이미지 -->
+        <section class="item-detail__meta no-detail">
+          <div class="portal-area">
+            <div class="grid-2col no-swiper">
+              <!-- 좌: 메타 정의표 -->
+              <div class="meta">
+                <dl class="meta__list">
+                  <div class="row">
+                    <dt>구분</dt>
+                    <dd>6.25전쟁</dd>
+                  </div>
+                  <div class="row">
+                    <dt>전투시기</dt>
+                    <dd>YYYY-MM-DD ~ YYYY-MM-DD</dd>
+                  </div>
+                  <div class="row">
+                    <dt>전투명칭</dt>
+                    <dd>인천상륙작전</dd>
+                  </div>
+                  <div class="row">
+                    <dt>다른명칭</dt>
+                    <dd>인천상륙작전</dd>
+                  </div>
+                  <div class="row">
+                    <dt>시계열분류</dt>
+                    <dd>6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전</dd>
+                  </div>
+                  <div class="row">
+                    <dt>공간계열분류</dt>
+                    <dd>경기도>인천시</dd>
+                  </div>
+                  <div class="row">
+                    <dt>참전부대분류</dt>
+                    <dd><p class="line">국군>공군>제1전투비행단</p><p class="line">북한군>해군>제1위수사령부</p></dd>
+                  </div>
+                  <div class="row">
+                    <dt>주제어</dt>
+                    <dd>주제어</dd>
+                  </div>
+                  <div class="row">
+                    <dt>인물정보</dt>
+                    <dd>인물정보</dd>
+                  </div>
+                </dl>
+              </div>
+  
+              <!-- 우: 이미지 뷰어 -->
+              <div class="viewer" aria-label="이미지 뷰어">
+                <div class="img-box">
+                  <img src="/static/image/sample/battle01.png" alt="인천착륙작전">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 관련자료 -->
+        <section class="item-detail__related" aria-labelledby="relatedTitle">
+          <div class="portal-area">
+            <h3 id="relatedTitle" class="related__title">관련자료</h3>
+
+            <ol class="related__list" aria-label="관련 자료 목록">
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle01.png"
+                          alt="샘플이미지1"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle02.png"
+                          alt="샘플이미지2"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle03.png"
+                          alt="샘플이미지3"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+
+              <!-- 필요 개수만큼 li 복제해서 사용 -->
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle01.png"
+                          alt="샘플이미지1"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle02.png"
+                          alt="샘플이미지2"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle03.png"
+                          alt="샘플이미지3"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle01.png"
+                          alt="샘플이미지1"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle02.png"
+                          alt="샘플이미지2"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+              <li class="related__item">
+                <a href="#" class="related-card">
+                  <figure class="related-card__thumb">
+                    <img src="static/image/sample/battle03.png"
+                          alt="샘플이미지3"
+                          loading="lazy" />
+                  </figure>
+                </a>
+              </li>
+            </ol>
+
+            <!-- 더보기 -->
+            <div class="line-group">
+              <div class="line"></div>
+              <form class="result-section__moreform">
+                <input type="hidden" name="" value="">
+                <button class="more-btn" type="submit">
+                  <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+                </button>
+              </form>
+              <div class="line"></div>
+            </div>
+          </div>
+        </section>
+      
+      </div>    
+      <!-- content end -->
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script>
+      const displaySwiper = new Swiper('.swiper-display.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        loop: true,
+        pagination: {
+          el: '.viewer__count',
+          type: 'fraction',
+          renderFraction: function (currentClass, totalClass) {
+            // 원하는 형식: 3 / 6
+            return '<span class="' + currentClass + '"></span>' +
+                  ' / ' +
+                  '<span class="' + totalClass + '"></span>';
+          },
+          formatFractionCurrent: num => num.toString(),
+          formatFractionTotal: num => num.toString(),
+        },
+        navigation: {
+          nextEl: '.swiper-display.swiper .swiper-button-next',
+          prevEl: '.swiper-display.swiper .swiper-button-prev',
+        },
+         breakpoints: {
+          0:   { spaceBetween: 8 },   // mobile ≤768
+          769: { spaceBetween: 16 },  // mobile-lg ~ tablet
+          1281:{ spaceBetween: 24 },  // desktop
+        }
+      });
+    </script>
+  </body>
+</html>

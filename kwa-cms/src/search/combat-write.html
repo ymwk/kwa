@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>6·25전쟁 아카이브 서비스</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../static/js/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../../static/css/index.css" />
+  </head>
+  <body>
+    <div class="root">
+      <header class="portal-header">
+        <h1 class="header-logo">
+          <a href="/">6·25전쟁 아카이브 서비스</a>
+        </h1>
+        <div class="header-global">
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-bell on"></i><span class="blind">알림</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-logout"></i><span class="blind">로그아웃</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="portal-container">
+        <nav class="portal-sidebar">
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="../main/index.html" class="sidebar-btn">메인 관리</a>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">회원 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../member/index.html" class="btn">CMS 회원관리</a>
+                </li>
+                <li class="item">
+                  <a href="../member/archive.html" class="btn">6·25 아카이브 회원 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">게시판 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../board/index.html" class="btn">공지사항 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/qna.html" class="btn">Q&A 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/donation.html" class="btn">기증 문의</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">참여</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../join/index.html" class="btn">나의 아카이브</a>
+                </li>
+                <li class="item">
+                  <a href="../join/original.html" class="btn">필사 원본 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/active.html" class="btn">필사 활동 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/ban.html" class="btn">필사 금지어 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item active">
+              <button type="button" class="sidebar-btn">검색</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../search/index.html" class="btn">상세검색</a>
+                </li>
+                <li class="item active">
+                  <a href="../search/combat.html" class="btn">전투정보검색</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">연구</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../study/index.html" class="btn">컬렉션</a>
+                </li>
+                <li class="item">
+                  <a href="../study/archive.html" class="btn">아카이브</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <a href="../media/index.html" class="sidebar-btn">미디어 아카이브</a>
+            </li>
+            <li class="sidebar-item">
+              <a href="/technical/index.html" class="sidebar-btn">전문 자료실</a>
+            </li>
+          </ul>
+          <!--//sidebar-menu-->
+        </nav>
+        <!-- //portal-sidebar -->
+
+        <div class="portal-content">
+          <div class="portal-content-inner">
+            <div class="breadcrumbs-wrap">
+              <h2 class="title">전투정보 등록</h2>
+              <div class="links">
+                <a href="/"><i class="icon-comm i-home"></i></a>
+                <a href="../search">참여</a>
+                <a href="../search/combat.html">전투정보검색</a>
+              </div>
+            </div>
+
+            <table class="table-rows">
+              <tbody>
+                <tr>
+                  <th>구분</th>
+                  <td>
+                    <div class="btns-form">
+                      <div class="select-comm">
+                        <select name="">
+                          <option>구분 1</option>
+                        </select>
+                      </div>
+                      <div class="btns-form">
+                        <input type="text" name="" class="textfield-comm" />
+                        <button type="button" class="btn-comm contained">생성</button>
+                      </div>
+                    </div>
+                  </td>
+                  <td colspan="2"></td>
+                </tr>
+                <tr>
+                  <th>전투명</th>
+                  <td><input type="text" name="" class="textfield-comm" /></td>
+                  <th>전투기간</th>
+                  <td>
+                    <div class="btns-form">
+                      <input type="date" name="" class="textfield-comm" />
+                      <span>~</span>
+                      <input type="date" name="" class="textfield-comm" />
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <th>다른명칭</th>
+                  <td><input type="text" name="" class="textfield-comm" /></td>
+                  <th>주제어</th>
+                  <td><input type="text" name="" class="textfield-comm" /></td>
+                </tr>
+
+                <tr>
+                  <th>인물정보</th>
+                  <td colspan="3"><input type="text" name="" class="textfield-comm" /></td>
+                </tr>
+
+                <tr>
+                  <th>
+                    시계열분류
+                    <button type="button" class="btn-add">
+                      <span class="blind">추가</span>
+                    </button>
+                  </th>
+                  <td colspan="3">
+                    <ul class="form-list">
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm outlined modal-open" data-target-id="category">
+                            추가
+                          </button>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm contained">삭제</button>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm contained">삭제</button>
+                        </div>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+
+                <tr>
+                  <th>공간계열분류</th>
+                  <td colspan="3">
+                    <ul class="form-list">
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm outlined">추가</button>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm contained">삭제</button>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="btns-form">
+                          <input
+                            type="text"
+                            class="textfield-comm"
+                            name=""
+                            value="6.25전쟁기>인천상륙작전과 반격작전>서울탈환작전"
+                            readonly
+                          />
+                          <button type="button" class="btn-comm contained">삭제</button>
+                        </div>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+
+                <tr>
+                  <th>이미지</th>
+                  <td colspan="3">
+                    <ul class="form-list">
+                      <li>
+                        <label class="filefield-root">
+                          <input type="file" class="file-input" />
+                          <div class="filefield-box">
+                            <span class="filefield-name">첨부할 파일을 선택해주세요.</span>
+                          </div>
+                          <span class="btn-comm secondary">파일찾기</span>
+                        </label>
+                        <button type="button" class="btn-comm outlined">추가</button>
+                      </li>
+                      <li>
+                        <label class="filefield-root">
+                          <input type="file" class="file-input" />
+                          <div class="filefield-box">
+                            <span class="filefield-name">첨부할 파일을 선택해주세요.</span>
+                          </div>
+                          <span class="btn-comm secondary">파일찾기</span>
+                        </label>
+                        <button type="button" class="btn-comm contained">삭제</button>
+                      </li>
+                      <li>
+                        <label class="filefield-root">
+                          <input type="file" class="file-input" />
+                          <div class="filefield-box">
+                            <span class="filefield-name">첨부할 파일을 선택해주세요.</span>
+                          </div>
+                          <span class="btn-comm secondary">파일찾기</span>
+                        </label>
+                        <button type="button" class="btn-comm contained">삭제</button>
+                      </li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="btns-footer">
+              <a href="original.html" class="btn-comm">취소</a>
+              <a href="original-edit.html" class="btn-comm contained">저장</a>
+              <button type="submit" class="btn-comm secondary al-r">삭제</button>
+            </div>
+          </div>
+          <!-- portal-content-inner -->
+        </div>
+        <!-- //portal-content -->
+      </div>
+      <!-- portal-container -->
+    </div>
+    <!-- root -->
+
+    <div class="modal-root s-xl" style="display: none" id="category">
+      <div class="modal-backdrop"></div>
+      <div class="modal-box">
+        <div class="modal-header">
+          <h2 class="title">분류 추가하기</h2>
+          <button class="modal-close-btn modal-close">
+            <i class="icon-comm i-close"></i>
+            <span class="blind">Close</span>
+          </button>
+        </div>
+
+        <div class="modal-container">
+          <div class="modal-contents">
+            <div class="category-wrapper">
+              <div class="tree-wrapper">
+                <div class="tree-cont">
+                  <ul class="tree-list">
+                    <li class="tree-item">
+                      <div class="tree-fn">
+                        <button type="button" class="btn-tree"></button>
+                        <span>공간분류계열</span>
+                      </div>
+                      <ul>
+                        <li class="tree-item">
+                          <div class="tree-fn">
+                            <button type="button" class="btn-tree"></button>
+                            <span>사계열 분류</span>
+                          </div>
+                          <ul>
+                            <li class="tree-item">
+                              <div class="tree-fn">
+                                <button type="button" class="btn-tree"></button>
+                                <span>6.25전쟁기</span>
+                              </div>
+                              <ul>
+                                <li class="tree-item">
+                                  <div class="tree-fn">
+                                    <button type="button" class="btn-tree"></button>
+                                    <span>인천상륙작전과 반격작전</span>
+                                  </div>
+                                  <ul>
+                                    <li class="tree-item">
+                                      <button type="button" class="btn-select">서울탈환작전</button>
+                                    </li>
+                                    <li class="tree-item">
+                                      <button type="button" class="btn-select">서울탈환작전 1</button>
+                                    </li>
+                                    <li class="tree-item">
+                                      <button type="button" class="btn-select">서울탈환작전 2</button>
+                                    </li>
+                                  </ul>
+                                </li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+
+                    <li class="tree-item">
+                      <div class="tree-fn">
+                        <button type="button" class="btn-tree"></button>
+                        <span>참전부대분류</span>
+                      </div>
+                      <ul>
+                        <li class="tree-item">
+                          <div class="tree-fn">
+                            <button type="button" class="btn-tree"></button>
+                            <span>사계열 분류</span>
+                          </div>
+                          <ul>
+                            <li class="tree-item">
+                              <button type="button" class="btn-select">서울탈환작전</button>
+                            </li>
+                            <li class="tree-item">
+                              <button type="button" class="btn-select">서울탈환작전 1</button>
+                            </li>
+                            <li class="tree-item">
+                              <button type="button" class="btn-select">서울탈환작전 2</button>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="tree-item">
+                          <div class="tree-fn">
+                            <button type="button" class="btn-tree"></button>
+                            <span>6.25전쟁기</span>
+                          </div>
+                          <ul>
+                            <li class="tree-item">
+                              <div class="tree-fn">
+                                <button type="button" class="btn-tree"></button>
+                                <span>인천상륙작전과 반격작전</span>
+                              </div>
+                              <ul>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전</button>
+                                </li>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전 1</button>
+                                </li>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전 2</button>
+                                </li>
+                              </ul>
+                            </li>
+                            <li class="tree-item">
+                              <div class="tree-fn">
+                                <button type="button" class="btn-tree"></button>
+                                <span>인천상륙작전과 반격작전</span>
+                              </div>
+                              <ul>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전</button>
+                                </li>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전 1</button>
+                                </li>
+                                <li class="tree-item">
+                                  <button type="button" class="btn-select">서울탈환작전 2</button>
+                                </li>
+                              </ul>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+                <!--// tree-cont -->
+              </div>
+              <!-- // tree-wrapper -->
+
+              <div class="category-cont">
+                <table class="table-modal">
+                  <tbody>
+                    <tr>
+                      <th>상위계열</th>
+                      <td>
+                        <input type="text" class="textfield-comm" value="인천상륙작전과 반격작전" readonly />
+                      </td>
+                    </tr>
+                    <tr>
+                      <th>타이틀명</th>
+                      <td>
+                        <input type="text" class="textfield-comm" />
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <div class="btns-footer">
+                  <button type="submit" class="btn-comm contained">하위계열 생성하기</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal-action">
+            <button type="submit" class="btn-comm contained">저장</button>
+            <button type="submit" class="btn-comm outlined modal-close">반영하기</button>
+            <button type="submit" class="btn-comm secondary al-r">삭제</button>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const treeRoot = document.querySelector('.tree-list');
+          if (!treeRoot) {
+            console.warn('.tree-list 요소 없음');
+            return;
+          }
+
+          const treeBtn = treeRoot.querySelectorAll('.btn-tree');
+          const treeSelect = treeRoot.querySelectorAll('.btn-select');
+
+          treeBtn.forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+              const parentItem = btn.closest('.tree-item');
+              if (parentItem) parentItem.classList.toggle('active');
+            });
+          });
+
+          treeSelect.forEach((btn) => {
+            btn.addEventListener('click', (e) => {
+              treeSelect.forEach((item) => {
+                if (item.classList.contains('active')) item.classList.remove('active');
+              });
+              btn.classList.add('active');
+            });
+          });
+        });
+      </script>
+    </div>
+    <!-- //modal-root -->
+  </body>
+
+  <!-- component js -->
+  <script src="../../static/js/common.js"></script>
+</html>

@@ -1,0 +1,221 @@
+/* =========================
+   마이페이지
+   ========================= */
+
+   .mypage {
+    margin-top: 120px;
+  
+    /* 공통 상단 타이틀 */
+    .page-head {
+      padding: var(--spc40) 0 var(--spc80);
+    }
+  
+    .page-head__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  
+    .page-head__title {
+      font-size: var(--font48);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+  
+    .page-head__btn {
+      min-width: 200px;
+      height: 48px;
+      padding: 0 16px;
+      background: #000;
+      color: #fff;
+      font-weight:600;
+      font-size: var(--font14);
+      cursor: pointer;
+    }
+  
+    /* 레이아웃 */
+    &__body {
+        padding: 0 0 120px;
+    }
+    
+    // 전체 레이아웃: 섹션들이 위에서 아래로 쌓임
+    .mypage-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spc80);
+        border-top: 2px solid #222;
+        border-bottom: 2px solid #222;
+        padding-top: var(--spc40);
+        padding-bottom: var(--spc80);
+    }
+  // 한 줄 = 왼쪽 제목 + 오른쪽 내용
+  .mypage-block {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr); // 왼쪽 라벨 폭은 필요시 조정
+    column-gap:  var(--spc80);
+    align-items: flex-start;
+  }
+
+
+  .mypage-block__title {
+    font-size: var(--font24);
+    font-weight: 700;
+    margin-bottom: var(--spc16);
+  }
+
+  .mypage-sidebar__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 200px;
+    height: 48px;
+    padding: 0 16px;
+    background: #E35A10;
+    color: #fff;
+    border: none;
+    font-size: var(--font14);
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .mypage-block__content {
+    // 기존 .mypage-main 역할
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .mypage-section__head { display: none; } // 오른쪽 제목은 sr-only로 처리했으니 head는 숨김
+
+   
+  
+ 
+    /* 리스트 1줄 */
+    .mypage-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      column-gap: 16px;
+      align-items: center;
+      font-size: var(--font20);
+      padding-bottom: var(--spc40);
+    }
+  
+    .mypage-row__title a {
+      display: inline-block;
+      text-decoration: none;
+      color: #222;
+    }
+  
+    .mypage-row__title a:hover,
+    .mypage-row__title a:focus-visible {
+      text-decoration: underline;
+    }
+    .mypage-row__meta{
+      display: flex;
+      .mypage-row__tit{
+        font-size: var(--font20);
+        color: #666;
+        font-weight: 700;
+        margin-right: var(--spc40);
+      }
+      .mypage-row__date {
+        white-space: nowrap;
+        font-size: var(--font20);
+        font-weight: 400;
+      }
+    }
+  
+    .mypage-row__state {
+      min-width: 52px;
+      text-align: center;
+    }
+  
+    .mypage-row__action {
+      min-width: 96px;
+      text-align: right;
+    }
+  
+    .mypage-row__icon {
+      min-width: 40px;
+      text-align: right;
+    }
+  
+    /* 상태 텍스트 */
+    .status {
+      font-size: var(--font20);
+      font-weight: 700;
+      color: #000;
+    }
+    .status--reject {
+      color: #9b9b9b;
+    }
+  
+    /* 칩 버튼 */
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 88px;
+      height: 35px;
+      padding: 0 12px;
+      border-radius: 17px;
+      border: none;
+      font-size: var(--font16);
+      cursor: pointer;
+      text-decoration: none;
+    }
+  
+    .chip-btn--primary {
+      background: #e25a1c;
+      color: #fff;
+    }
+  
+    .chip-btn--ghost {
+      background: #fff;
+      color: #000;
+      border: 1px solid #999;
+    }
+  
+    .chip-btn--ghost:disabled {
+      cursor: default;
+      opacity: 0.7;
+    }
+  
+    .icon-bookmark {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+    .mypage-empty{
+      font-size: var(--font20);
+      font-weight: 500;
+      color: #666;
+    }
+  
+    
+  // 반응형: 1024 이하에서 왼/오 위아래로
+  @media (max-width: 1024px) {
+    .mypage-block {
+      grid-template-columns: 1fr;
+      row-gap: 12px;
+    }
+
+    .mypage-block__label {
+      padding-top: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .mypage-layout {
+      gap: 32px;
+    }
+
+    .mypage-block__title {
+      font-size: 15px;
+    }
+  }
+  }
+  

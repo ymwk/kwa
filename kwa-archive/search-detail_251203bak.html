@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>전쟁기념관 아카이브</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="static/css/index.css" />
+</head>
+
+<body>
+  <div id="root">
+    <header class="portal-header">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item">
+              <a href="#">안내</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">검색</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연구</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">참여</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연계</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- content start -->
+    <div id="search" class="search-detail">
+      <div class="portal-area search-top">
+        <h1 id="" class="pageTitle">검색결과</h1>
+        <!-- 상단 검색바/옵션 영역 -->
+        <section class="search-detail__mast">
+          <div class="search-detail__mast-inner">
+            <form method="get">
+              <div class="main-search-box">
+                <input type="search" class="main-search-form" name="" placeholder="검색어를 입력해주세요." />
+                <div class="btns">
+                  <button type="button" class="btn-icon">
+                    <i class="ic-comm ic-search"></i>
+                    <span class="blind">검색</span>
+                  </button>
+                  <button type="button" class="btn-icon">
+                    <i class="ic-comm ic-camera"></i>
+                    <span class="blind">사진검색</span>
+                  </button>
+                </div>
+              </div>
+              <!-- //main-search-box -->
+              <div class="main-ditealsh-box">
+                <div class="keyword-utils">
+                  <button type="button" class="btn-icon" aria-expanded="false" aria-controls="detailPanel">
+                    <i class="ic-comm ic-multisearch"></i>
+                    상세검색
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+      <div class="ditealsh-contain">
+        <form action="">
+          <div class="sh-list-box">
+            <div class="list-table">
+              <div class="list-tr">
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      키워드
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">모든필드</option>
+                      </select>
+                      <input type="text" name="" id="" class="in-text" placeholder="키워드를 입력하세요.">
+                    </div>
+                    <div class="ex-txtbox">
+                      <p class="ex-tit">예시 :</p>
+                      <p class="ex-txt">정전협상</p>
+                      <p class="ex-txt">이승만</p>
+                      <p class="ex-txt">기록영상</p>
+                      <p class="ex-txt">국가보훈부</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      자료유형
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">자료유형을 선택하세요</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      계층
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">모든 레벨</option>
+                      </select>
+                      <div class="in">
+
+                        <select name="" id="" class="in-select">
+                          <option value="">선택</option>
+                        </select>
+                        <input type="text" name="" id="" class="in-text" placeholder="입력하세요.">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">                
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      생산/입수
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">생산기관 및 입수기관</option>
+                      </select>
+                      <div class="in">
+
+                        <input type="text" name="" id="" class="in-text" placeholder="입력하세요.">
+                        <button type="button" class="in-btn">
+                          <span>생산기관검색</span>
+                        </button>
+                      </div>
+                    </div>
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">생산기관 및 입수국가</option>
+                      </select>
+                      <div class="in">
+
+                        <input type="text" name="" id="" class="in-text" placeholder="입력하세요.">
+                        <button type="button" class="in-btn">
+                          <span>국가검색</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">                
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      시기
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">생산시기 및 입수시기</option>
+                      </select>
+                      <div class="in-box-line">
+                        <div class="date-box">
+                          <p class="txt">From</p>
+                          <select name="" id="" class="in-select year">
+                            <option value="">YYYY</option>
+                          </select>
+                          <select name="" id="" class="in-select month">
+                            <option value="">MM</option>
+                          </select>
+                          <select name="" id="" class="in-select date">
+                            <option value="">DD</option>
+                          </select>
+                          <button type="button" class="in-btn">
+                            <span>조건초기화</span>
+                          </button>
+                        </div>
+                        <div class="date-box">
+                          <p class="txt">To</p>
+                          <select name="" id="" class="in-select year">
+                            <option value="">YYYY</option>
+                          </select>
+                          <select name="" id="" class="in-select month">
+                            <option value="">MM</option>
+                          </select>
+                          <select name="" id="" class="in-select date">
+                            <option value="">DD</option>
+                          </select>
+                          <button type="button" class="in-btn">
+                            <span>조건초기화</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">                
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      이용 및 활용
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">아카이브 참조코드</option>
+                      </select>
+                      <input type="text" name="" id="" class="in-text" placeholder="키워드를 입력하세요.">
+                    </div>
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">이용조건</option>
+                      </select>
+                      <input type="text" name="" id="" class="in-text" placeholder="키워드를 입력하세요.">
+                    </div>
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">열람조건</option>
+                      </select>
+                      <input type="text" name="" id="" class="in-text" placeholder="키워드를 입력하세요.">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="list-tr">                
+                <div class="center-box">
+                  <div class="list-th">
+                    <div class="tit">
+                      보존장소
+                    </div>
+                  </div>
+                  <div class="in-group">
+                    <div class="in-box">
+                      <select name="" id="" class="in-select">
+                        <option value="">보존장소를 선택하세요.</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+        <div class="btn-area">
+          <form action="" class="btns">
+            <input type="hidden" name="">
+            <button class="diteal-btn resetbtn" name="" value="1" type="submit" aria-label="초기화">
+              <i class="ic-comm ic-reset-b"></i>
+            </button>
+            <button class="diteal-btn ditealbtn" name="" value="1" type="submit" aria-label="검색">
+              <span>검색</span>
+            </button>
+          </form>
+        </div>
+      </div>
+      <!-- 검색결과 헤더 -->
+      <div class="results-head">
+        <div class="portal-area">
+          <div class="flex-box sh-fin">
+
+            <div class="results-head__left">
+              <p class="results-head__count">
+                "한국전쟁"<span>검색결과</span><strong>10,349</strong>건
+              </p>
+
+            </div>
+            <div class="results-head__right">
+              <button type="button" class="btn-ico">
+                <i class="ic-comm ic-printer"></i>
+                <span class="sr-only">프린트</span>
+              </button>
+              <button type="button" class="btn-ico">
+                <i class="ic-comm ic-share"></i>
+                <span class="sr-only">공유</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="portal-area">
+        <div class="search-detail__layout">
+          <!-- 필터 사이드바 (모바일=상단 접힘, 데스크톱=좌측 고정) -->
+          <aside class="search-detail__filters" aria-label="필터">
+            <!-- JS 없이 동작하도록 details/summary 사용 -->
+            <form class="filters-form" action="/search" method="get">
+              <details class="filter" open>
+                <summary class="filter__summary">열람조건<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 전체공개 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 목록공개 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 관내열람 <span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__summary">이용조건<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 자유이용 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 제한이용 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 열람전용 <span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__summary">자료유형<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 공문서 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 사문서 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 도서·간행물 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 이미지·소리 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 제복·표지 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 훈장·메달 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 무기·장비 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 탄약 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 예술 <span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 횽보·기념 <span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+
+              <details class="filter">
+                <summary class="filter__summary">생산시기<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 1945<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1946<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1947<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1948<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1949<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1950<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1951<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1952<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1953<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1954<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1955<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1956<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1957<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1958<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 1959<span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">생산처/생산자<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 미 육군 통신대<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 육군<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 공보처<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 미 타임(TIME
+                    INC.)<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 미 공군<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 미 해군<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 미 국무부<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 소비에트 공산당<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 국가보훈부<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 국방부 정훈국(임인식)<span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">생산국가<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 대한민국<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 미국<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 튀르키예<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 러시아<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 폴란드<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 중국<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 태국<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 인도<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 벨기에<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 멕시코<span><em>10,349</em>건</span></label>
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">입수처<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name="">
+                    국립문서기록관리청(NARA)<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 육군기록정보관리단<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 국가기록원<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 속초시립박물관<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 수원박물관<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 국가보훈부<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> ATASE<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 청암사진연구소<span><em>10,349</em>건</span></label>
+
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">입수구분<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 수집<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 기증<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 구입<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 제작<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 기타<span><em>10,349</em>건</span></label>
+
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">보존장소<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> 해당없음<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 전시실<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 전문자료실<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 수장고<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 사무실<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> 기타<span><em>10,349</em>건</span></label>
+
+                </div>
+              </details>
+              <details class="filter">
+                <summary class="filter__summary">확장자<i class="ic-comm ic-gt--d"></i></summary>
+                <div class="filter__body">
+                  <label class="check"><input type="checkbox" name=""> Tiff<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Jpg<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Pdf<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> hwp<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Txt<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Raw<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Png<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Mov<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Mp3<span><em>10,349</em>건</span></label>
+                  <label class="check"><input type="checkbox" name=""> Mp4등<span><em>10,349</em>건</span></label>
+
+                </div>
+              </details>
+            </form>
+          </aside>
+          <!-- 결과 리스트 -->
+          <section class="search-detail__results" aria-live="polite">
+            <div class="details-tab-contain">
+              <div class="flex-box">
+
+                <!-- 카테고리 총계 탭 -->
+                <div class="search-detail__chips" role="tablist" aria-label="자료 유형">
+                  <a role="tab" aria-selected="true" href="?type=all" class="chip">전체 <b>10,349</b><i
+                      class="ic-comm ic-gt--r"></i></a>
+                  <a role="tab" href="#" class="chip">소장자료 <b>6,101</b><i class="ic-comm ic-gt--r"></i></a>
+                  <a role="tab" href="#" class="chip">일반도서 <b>234</b><i class="ic-comm ic-gt--r"></i></a>
+                  <a role="tab" href="#" class="chip">외부연계 <b>4,446</b><i class="ic-comm ic-gt--r"></i></a>
+                </div>
+                <form class="search-detail__tools" action="/search" method="get">
+                  <div class="search-detail_select01">
+                    <ul>
+                      <li class="on">
+                        <p class="txt">정확도순</p>
+                      </li>
+                      <li>
+                        <p class="txt">최신순</p>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="search-detail_select02">
+                    <select id="per_page" name="per_page">
+                      <option value="10">10개</option>
+                      <option value="20">20개</option>
+                      <option value="50">50개</option>
+                    </select>
+                  </div>
+                  <div class="viewbtn_contain">
+                    <button class="search-detail__viewbtn" name="view" value="grid" type="submit" title="그리드 보기">
+                      <i class="ic-comm ic-gridview"></i>
+                      <span class="sr-only">그리드 보기</span>
+                    </button>
+                    <button class="search-detail__viewbtn" name="view" value="list" type="submit" aria-pressed="true"
+                      title="리스트 보기">
+                      <i class="ic-comm ic-listview"></i>
+                      <span class="sr-only">리스트 보기</span>
+                    </button>
+                  </div>
+                </form>
+
+              </div>
+            </div>
+
+            <div class="results-tag-contain">
+              <form class="results-head__tags" action="/search" method="get" aria-label="적용된 필터">
+                <!-- 선택한 필터 토큰 형태로 송신 -->
+                <input type="hidden" name="" value="">
+                <div class="token">
+                  <span>사용 권한: 열람</span>
+                  <button type="submit" name="remove">
+                    <i class="ic-comm ic-close"></i>
+                    <span class="sr-only">삭제</span>
+                  </button>
+                </div>
+                <div class="token">
+                  <span>한국전쟁</span>
+                  <button type="submit" name="remove">
+                    <i class="ic-comm ic-close"></i>
+                    <span class="sr-only">삭제</span>
+                  </button>
+                </div>
+                <div class="reset-btn">
+                  <button type="submit" name="reset">
+                    <i class="ic-comm ic-reset"></i>
+                    <span class="txt">초기화</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- ======= 섹션: 소장자료 ======= -->
+            <section class="result-section">
+              <div class="result-section__head">
+                <h2 id="sec-archives" class="result-section__title">소장자료</h2>
+                <a href="" class="result-section__more sr-only">소장자료 더보기</a>
+              </div>
+
+              <ol class="result-list">
+                <!-- item -->
+                <li class="result-card">
+                  <a class="result-card__thumb" href="/detail-page.html" aria-hidden="true">
+                    <img src="/static/image/sample/sample01.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="/detail-page.html">
+                        <span>전투</span>당시 M1917A1기관총을 사격하는 국군 병사들 사진(1950.08)
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00206</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark-fill"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample02.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 휴식을 취하는 병사들 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00133</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample03.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 당시 교신 중인 통신병 사진(1950.08)
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00134</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample04.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 부상당한 병사와 동료 병사 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00139</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample05.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 포복하여 공격하는 병사들 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00079</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample06.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 포복한 병사들 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00083</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample07.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 바주카포를 조준하는 국군 병사들 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00084</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample08.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 진격하는 국군 병사들 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00086</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample09.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        동계 <span>전투</span>에서 박격포 부대의 공격 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00114</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample10.jpg" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">사진∙필름류(건)</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        <span>전투</span> 중 부상병을 살피는 국군 병사 2인 사진
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">아카이브 참조코드</span><span class="txt">2022-KR-03-PF-A-00011</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">생산기관/생산자</span><span class="txt">청암사진연구소</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">상위계층</span><span class="txt">구입 > 청암사진연구소 > 임인식 컬렉션 > 한국전쟁 ></span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+
+              <div class="line-group">
+                <div class="line"></div>
+                <form class="result-section__moreform">
+                  <input type="hidden" name="" value="">
+                  <button class="more-btn" type="submit">
+                    <span>더보기</span><i class="ic-comm ic-gt--d"></i>
+                  </button>
+                </form>
+                <div class="line"></div>
+              </div>
+            </section>
+
+            <!-- ======= 섹션: 일반도서 ======= -->
+            <section class="result-section">
+              <div class="result-section__head">
+                <h2 id="sec-books" class="result-section__title">일반도서</h2>
+              </div>
+
+              <ol class="result-list">
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample12.png" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">도서자료</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        (6·25 전쟁 발발 60주년을 맞이하여 돌이켜보는) 6·25전쟁 60대<span>전투</span>
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">청구기호</span><span class="txt">K3 392.1911-온82육</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">발행처/발행년</span><span class="txt">황금알 / 2010</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">소장처</span><span class="txt">전쟁기념관 도서자료실 / K03 : 6·25전쟁 : 민간의 기억</span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="/static/image/sample/sample13.png" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">도서자료</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        기다림의 조건 : 6·25의 진실과 백마고지 <span>전투</span>
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">청구기호</span><span class="txt">K3 813.7-최75기</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">발행처/발행년</span><span class="txt">역민사 / 2011</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">소장처</span><span class="txt">전쟁기념관 도서자료실 / K03 : 6·25전쟁 : 민간의 기억</span>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+              <div class="line-group">
+                <div class="line"></div>
+              </div>
+            </section>
+
+            <!-- ======= 섹션: 외부연계 ======= -->
+            <section class="result-section">
+              <div class="result-section__head">
+                <h2 id="sec-external" class="result-section__title">외부연계</h2>
+              </div>
+
+              <ol class="result-list">
+                <li class="result-card">
+                  <a class="result-card__thumb" href="#" aria-hidden="true">
+                    <img src="https://placehold.co/200x150" alt="" loading="lazy">
+                  </a>
+                  <div class="result-card__body">
+                    <div class="result-card__meta-top">
+                      <span class="badge">국립중앙도서관 해외기록물</span>
+                    </div>
+
+                    <h3 class="result-card__title">
+                      <a href="#">
+                        200346 <span>전투</span>통보(제4호), 마차령 문화부, 1950.7.3
+                      </a>
+                    </h3>
+
+                    <div class="result-card__meta">
+                      <p class="meta">
+                        <span class="tit">표제</span><span class="txt">200346 전투통보(제4호), 마차령 문화부, 1950.7.3</span>
+                      </p>
+                      <p class="meta">
+                        <span class="tit">저자사항</span><span class="txt">National Archives and Records
+                          Administration</span>
+                      </p>
+                      <p class="meta">
+                        <a href="#" class="link">원문 링크 이동</a>
+                      </p>
+                    </div>
+                    <div class="result-card__actions">
+                      <form>
+                        <input type="hidden">
+                        <button class="icon-btn" type="submit" title="북마크">
+                          <i class="ic-comm ic-bookmark"></i>
+                          <span class="sr-only">북마크</span>
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+              <div class="line-group">
+                <div class="line"></div>
+              </div>
+            </section>
+            <!-- 페이지네이션 -->
+            <div class="pagination-group">
+              <nav>
+                <form action="" class="page-btns">
+                  <input type="hidden" name="">
+                  <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                    <i class="ic-comm ic-prev"></i>
+                  </button>
+                  <button class="page-btn page-btn--next" name="page" value="1" type="submit" aria-label="이전 페이지">
+                    <span>다음</span>
+                  </button>
+                </form>
+              </nav>
+              <nav class="pagination" aria-label="페이지 탐색">
+                <form action="" class="pagination__inner">
+                  <input type="hidden" name="">
+                  <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                    <i class="ic-comm ic-gt--l"></i>
+                  </button>
+                  <button class="page-number is-current" name="page" value="2" type="submit"
+                    aria-current="page">2</button>
+                  <button class="page-btn page-btn--next" name="page" value="3" type="submit" aria-label="다음 페이지">
+                    <i class="ic-comm ic-gt--r"></i>
+                  </button>
+                  <span class="page-gap" aria-hidden="true">/ 900</span>
+                </form>
+              </nav>
+            </div>
+          </section>
+        </div>
+      </div>
+
+    </div>
+    <!-- content end -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk">
+              <span class="blind">전쟁기념관</span>
+            </span>
+            <span class="logo-open">
+              <span class="blind">공공누리 공공저작물 자유이용허락</span>
+            </span>
+          </div>
+        </div>
+        <!-- //footer-cont -->
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+            <a href="#이용약관">이용약관</a>
+            <a href="#찾아오시는길">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#" target="_blank">
+              <i class="ic-instagram"></i>
+              <span class="blind">instagram</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-facebook"></i>
+              <span class="blind">facebook</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-youtube"></i>
+              <span class="blind">youtube</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-blog"></i>
+              <span class="blind">blog</span>
+            </a>
+          </div>
+
+          <div class="footer-dropdown">
+            <button type="button" class="dropdown-btn">
+              관련 사이트
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <ul class="dropdown-list">
+              <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- footer-container -->
+    </footer>
+  </div>
+
+  <script src="static/js/custom.js"></script>
+  <script src="static/js/swiper-bundle.min.js"></script>
+  <script>
+
+  </script>
+</body>
+
+</html>

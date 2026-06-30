@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>전쟁기념관 아카이브</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="static/css/index.css" />
+  </head>
+  <body>
+    <div id="root">
+      <header class="portal-header">
+        <div class="portal-area header-container">
+          <h1 class="header-logo">
+            <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+          </h1>
+
+          <nav class="header-gnb">
+            <ul class="header-gnb-menu">
+              <li class="menu-item">
+                <a href="#">안내</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">검색</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연구</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">참여</a>
+              </li>
+              <li class="menu-item">
+                <a href="#">연계</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header-utils">
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-user"></i>
+              <span class="blind">마이페이지</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-menusearch"></i>
+              <span class="blind">메뉴검색</span>
+            </button>
+            <button type="button" class="btn-icon">
+              <i class="ic-comm ic-hamburger"></i>
+              <span class="blind">전체메뉴보기</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- content start -->
+      <div id="search" class="item-detail" >
+        <!-- 상단 타이틀 & 툴바 -->
+        <section class="item-detail__head">
+          <div class="portal-area">
+            <div class="title-areas">
+
+              <div class="prev-btns">
+                <button type="button" class="btn-icon">
+                  <i class="ic-comm ic-gt--l"></i>
+                  <span class="blind">이전</span>
+                </button>
+              </div>
+              <div class="title-area">
+                <p class="item-detail__kind">아카이브 자료</p>
+                <h2 class="item-detail__title">
+                  전투 당시 M1917A1기관총을 사격하는 국군 병사들 사진
+                </h2>
+                <p class="item-detail__year">(1950.08)</p>
+              </div>
+              
+              <div class="item-detail__toolbar">
+                <form action="/print" method="get">
+                  <button type="submit" class="tool-btn" title="인쇄">
+                    <i class="ic-comm ic-printer"></i>
+                    <span class="sr-only">프린트</span>
+                  </button>
+                </form>
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="공유">
+                    <i class="ic-comm ic-share"></i>
+                    <span class="sr-only">공유</span>
+                  </button>
+                </form>
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="다운로드">
+                    <i class="ic-comm ic-download"></i>
+                    <span class="sr-only">다운로드</span>
+                  </button>
+                </form>
+                <form action="/share" method="post">
+                  <button type="submit" class="tool-btn" title="북마크">
+                    <i class="ic-comm ic-bookmark "></i>
+                    <span class="sr-only">북마크</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="item-detail__breadcrumb">
+            <div class="portal-area">
+              <nav aria-label="경로">
+                <ol class="breadcrumb">
+                  <li><p class="tit">상위계층</p></li>
+                  <li><a href="#">구입</a></li>
+                  <li><a href="#">청암사진연구소</a></li>
+                  <li><a href="#">임인식 컬렉션</a></li>
+                  <li><a href="#">한국전쟁</a></li>
+                  <li><p class="txt">현재위치</p></li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </section>
+
+        <!-- 메타 정보 + 이미지 -->
+        <section class="item-detail__meta">
+          <div class="portal-area">
+            <div class="grid-2col">
+              <!-- 좌: 메타 정의표 -->
+              <div class="meta">
+                <dl class="meta__list">
+                  <div class="row">
+                    <dt>아카이브 참조코드</dt>
+                    <dd>2022-KR-03-PF-A-00206</dd>
+                  </div>
+                  <div class="row">
+                    <dt>자료유형</dt>
+                    <dd>이미지·소리>사진>인화사진</dd>
+                  </div>
+                  <div class="row">
+                    <dt>생산처/생산자</dt>
+                    <dd>국방부/임인식</dd>
+                  </div>
+                  <div class="row">
+                    <dt>생산시기</dt>
+                    <dd>1950-08-001950-08-00</dd>
+                  </div>
+                  <div class="row">
+                    <dt>입수처</dt>
+                    <dd>청암사진연구</dd>
+                  </div>
+                  <div class="row">
+                    <dt>입수처 링크</dt>
+                    <dd>
+                      <a class="link" href="#"></a>
+                    </dd>
+                  </div>
+                  <!-- <div class="row">
+                    <dt>이용조건</dt>
+                    <dd>전체열람(원문+목록)</dd>
+                  </div>
+                  <div class="row">
+                    <dt>공공누리</dt>
+                    <dd>보류</dd>
+                  </div> -->
+                </dl>
+              </div>
+  
+              <!-- 우: 이미지 뷰어 -->
+              <div class="viewer" aria-label="이미지 뷰어">
+                <!-- Swiper Container -->
+                <div class="swiper-display swiper">
+                  <ul class="main-display-list swiper-wrapper">
+                    <li class="collection-item swiper-slide">
+                      <div class="img-wrap t--bg">
+                        <img src="static/image/sample/sample01.jpg" alt="" />
+                      </div>
+                    </li>
+                  </ul>
+                  <div class="viewer__count swiper-pagination"></div>
+                  <button type="button" class="swiper-button-prev"></button>
+                  <button type="button" class="swiper-button-next"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 아코디언 섹션들 -->
+        <section class="item-detail__accordions">
+          <div class="portal-area">
+            <!-- 내용과 구조 -->
+            <details class="acc" open>
+              <summary class="acc__sum">
+                <span>내용과 구조</span>
+                <i class="ic-comm ic-gt--d chev "></i>
+              </summary>
+              <div class="acc__panel">
+                <div class="acc__table">
+                  <div class="r"><div class="th">자료내용</div><div class="td">6·25전쟁 당시 육군 사진대장으로 참전했던 임인식이 촬영한 사진으로, 1950년 8월 전투 당시 M1917A1 기관총을 조준, 사격하고 있는 국군 병사들의 모습이다.</div></div>
+                  <div class="r"><div class="th">자료연대</div><div class="td">1050년대</div></div>
+                  <div class="r"><div class="th">자료시기</div><div class="td">1950-08-001950-08-00</div></div>
+                  <div class="r">
+                    <div class="th">분류체계</div>
+                    <div class="td">
+                      <ul class="acc__chips" role="list">
+                        <li>시계열분류 > 6·25전쟁기 > 북한군의 남침과 방어작전(1950.06.25. ~ 1950.09.14.) > 낙동강선 방어작전(1950.08.01. ~ 1950.09.14.)</li>
+                        <li>공간계열분류 > 지역미상</li>
+                        <li>자료유형구분 > 이미지·소리(Image·Sound) > 사진(Photograph) > 작전·전투·훈련(Operations·Combat·Training)</li>
+                        <li>전투정보분류 > 육군</li>
+                        <li>참전부대분류 > 국군</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <!-- 식별영역 -->
+            <details class="acc">
+              <summary class="acc__sum">
+                <span>식별영역</span>
+                <i class="ic-comm ic-gt--d chev "></i>
+              </summary>
+              <div class="acc__panel">
+                <div class="acc__table">
+                  <div class="r"><div class="th">원어명칭</div><div class="td"></div></div>
+                  <div class="r"><div class="th">영문명칭</div><div class="td"></div></div>
+                  <div class="r"><div class="th">자료유형</div><div class="td">사진</div></div>
+                </div>
+              </div>
+            </details>
+
+            <!-- 배경영역 -->
+            <details class="acc">
+              <summary class="acc__sum">
+                <span>배경영역</span>
+                <i class="ic-comm ic-gt--d chev "></i>
+              </summary>
+              <div class="acc__panel">
+                <div class="acc__table">
+                  <div class="r"><div class="th">생산자</div><div class="td">임인식</div></div>
+                  <div class="r"><div class="th">생산처</div><div class="td">국방부</div></div>
+                  <div class="r"><div class="th">생산시기</div><div class="td">1950-08-001950-08-00</div></div>
+                  <div class="r"><div class="th">생산국가</div><div class="td">아시아 > 대한민국</div></div>
+                  <div class="r"><div class="th">입수처</div><div class="td">청암사진연구소</div></div>
+                </div>
+              </div>
+            </details>
+
+            <!-- 열람과 이용 -->
+            <details class="acc">
+              <summary class="acc__sum">
+                <span>열람과 이용</span>
+                <i class="ic-comm ic-gt--d chev "></i>
+              </summary>
+              <div class="acc__panel">
+                <div class="acc__table">
+                  <div class="r"><div class="th">열람조건</div><div class="td"></div></div>
+                  <div class="r"><div class="th">이용조건</div><div class="td">전체열람(원문+목록)</div></div>
+                  <div class="r"><div class="th">공공누리</div><div class="td">보류</div></div>
+                  <div class="r"><div class="th">저작권 여부</div><div class="td">Y</div></div>
+                  <div class="r"><div class="th">개인정보 여부</div><div class="td">N</div></div>
+                  <div class="r"><div class="th">보존공간</div><div class="td">수장고 > 제4수장고  > KW-14-01</div></div>
+                </div>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>    
+      <!-- content end -->
+      <footer class="portal-footer">
+        <div class="portal-area footer-container">
+          <div class="footer-cont">
+            <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+            <div class="footer-items">
+              <span>Tel : 02-709-3115-4</span>
+              <span>Fax : 02-709-3110</span>
+            </div>
+            <div class="footer-items">
+              <span>법인명 : 전쟁기념사업회</span>
+              <span>대표 : 백승주</span>
+              <span>등록번호 : 106-82-30943</span>
+            </div>
+
+            <div class="footer-logo">
+              <span class="logo-wmk">
+                <span class="blind">전쟁기념관</span>
+              </span>
+              <span class="logo-open">
+                <span class="blind">공공누리 공공저작물 자유이용허락</span>
+              </span>
+            </div>
+          </div>
+          <!-- //footer-cont -->
+          <div class="footer-utils">
+            <div class="footer-items">
+              <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+              <a href="#이용약관">이용약관</a>
+              <a href="#찾아오시는길">찾아오시는길</a>
+            </div>
+
+            <div class="footer-sns">
+              <a href="#" target="_blank">
+                <i class="ic-instagram"></i>
+                <span class="blind">instagram</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-facebook"></i>
+                <span class="blind">facebook</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-youtube"></i>
+                <span class="blind">youtube</span>
+              </a>
+              <a href="#" target="_blank">
+                <i class="ic-blog"></i>
+                <span class="blind">blog</span>
+              </a>
+            </div>
+
+            <div class="footer-dropdown">
+              <button type="button" class="dropdown-btn">
+                관련 사이트
+                <i class="ic-comm ic-gt--d"></i>
+              </button>
+              <ul class="dropdown-list">
+                <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+                <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer-container -->
+      </footer>
+    </div>
+
+    <script src="static/js/custom.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script>
+      const displaySwiper = new Swiper('.swiper-display.swiper', {
+        slidesPerView: '1',
+        spaceBetween: 24,
+        speed: 500,
+        loop: true,
+        pagination: {
+          el: '.viewer__count',
+          type: 'fraction',
+          renderFraction: function (currentClass, totalClass) {
+            // 원하는 형식: 3 / 6
+            return '<span class="' + currentClass + '"></span>' +
+                  ' / ' +
+                  '<span class="' + totalClass + '"></span>';
+          },
+          formatFractionCurrent: num => num.toString(),
+          formatFractionTotal: num => num.toString(),
+        },
+        navigation: {
+          nextEl: '.swiper-display.swiper .swiper-button-next',
+          prevEl: '.swiper-display.swiper .swiper-button-prev',
+        },
+         breakpoints: {
+          0:   { spaceBetween: 8 },   // mobile ≤768
+          769: { spaceBetween: 16 },  // mobile-lg ~ tablet
+          1281:{ spaceBetween: 24 },  // desktop
+        }
+      });
+    </script>
+  </body>
+</html>

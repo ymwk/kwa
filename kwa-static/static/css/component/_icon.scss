@@ -1,0 +1,106 @@
+.ic-comm {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ic-md);
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  font-style: normal;
+}
+
+.ic-gt--d,
+.ic-gt--r,
+.ic-gt--l {
+  aspect-ratio: unset;
+  height: 24px;
+  &::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    border-radius: 1px;
+  }
+
+  @include mobile {
+    width: 10px;
+    &::after {
+      width: 8px;
+      height: 8px;
+      border-right-width: 1px;
+      border-bottom-width: 1px;
+      border-radius: 0;
+    }
+  }
+}
+
+.ic-gt--d::after {
+  transform: rotate(45deg);
+  margin-top: -5px;
+}
+.ic-gt--r::after {
+  transform: rotate(-45deg);
+}
+.ic-gt--l::after {
+  transform: rotate(135deg);
+}
+
+.ic-more {
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 30px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: currentColor;
+  }
+
+  &::before {
+    transform: translate(-50%, -50%);
+  }
+
+  &::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  @include tablet {
+    &::before,
+    &::after {
+      width: 18px;
+      height: 2px
+    }
+  }
+}
+
+.ic-hamburger {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_hamburger.svg) no-repeat center center / contain;
+}
+
+.ic-menusearch {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_menusearch.svg) no-repeat center center / contain;
+}
+
+.ic-user {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_user.svg) no-repeat center center / contain;
+}
+
+.ic-camera {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_camera.svg) no-repeat center center / contain;
+}
+
+.ic-search {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_search.svg) no-repeat center center / contain;
+}
+
+.ic-multisearch {
+  background: url(../image/icon/ic_multisearch.svg) no-repeat center center / contain;
+}

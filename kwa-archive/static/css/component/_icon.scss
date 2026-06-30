@@ -1,0 +1,194 @@
+.ic-comm {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ic-md);
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  font-style: normal;
+}
+
+.ic-gt--d,
+.ic-gt--r,
+.ic-gt--l {
+  aspect-ratio: unset;
+  height: 24px;
+  &::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    border-radius: 1px;
+  }
+
+  @include mobile {
+    width: 10px;
+    &::after {
+      width: 8px;
+      height: 8px;
+      border-right-width: 1px;
+      border-bottom-width: 1px;
+      border-radius: 0;
+    }
+  }
+}
+
+.ic-gt--d::after {
+  transform: rotate(45deg);
+  margin-top: -5px;
+}
+.ic-gt--u::after {
+  transform: rotate(225deg);
+}
+.ic-gt--r::after {
+  transform: rotate(-45deg);
+}
+.ic-gt--l::after {
+  transform: rotate(135deg);
+}
+
+.ic-more {
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 30px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: currentColor;
+  }
+
+  &::before {
+    transform: translate(-50%, -50%);
+  }
+
+  &::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  @include tablet {
+    &::before,
+    &::after {
+      width: 18px;
+      height: 2px
+    }
+  }
+}
+
+.ic-hamburger {
+  width: var(--ic-lg);
+  -webkit-mask: url(../image/icon/ic_hamburger.svg) no-repeat center/contain;
+  // background: url(../image/icon/ic_hamburger.svg) no-repeat center center / contain;
+  mask: url(../image/icon/ic_hamburger.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+
+.ic-menusearch {
+  width: var(--ic-lg);
+  // background: url(../image/icon/ic_menusearch.svg) no-repeat center center / contain;
+  -webkit-mask: url(../image/icon/ic_menusearch.svg) no-repeat center/contain;
+  mask: url(../image/icon/ic_menusearch.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+
+.ic-user {
+  width: var(--ic-lg);
+  // background: url(../image/icon/ic_user.svg) no-repeat center center / contain;
+  -webkit-mask: url(../image/icon/ic_user.svg) no-repeat center/contain;
+  mask: url(../image/icon/ic_user.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+
+.ic-camera {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_camera.svg) no-repeat center center / contain;
+}
+
+.ic-search {
+  width: var(--ic-lg);
+  background: url(../image/icon/ic_search.svg) no-repeat center center / contain;
+}
+
+.ic-multisearch {
+  background: url(../image/icon/ic_multisearch.svg) no-repeat center center / contain;
+}
+.ic-gridview {
+  -webkit-mask: url(../image/icon/ic_gridview.svg) no-repeat center/contain;
+  mask: url(../image/icon/ic_gridview.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+.ic-listview {
+  -webkit-mask: url(../image/icon/ic_listview.svg) no-repeat center/contain;
+  mask: url(../image/icon/ic_listview.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+.ic-printer {
+  background: url(../image/icon/ic_printer.svg) no-repeat center center / contain;
+}
+.ic-share {
+  background: url(../image/icon/ic_share.svg) no-repeat center center / contain;
+}
+.ic-close {
+  background: url(../image/icon/ic_close.svg) no-repeat center center / contain;
+}
+.ic-closepop{
+  -webkit-mask: url(../image/icon/ic_closepop.svg) no-repeat center/contain;
+  mask: url(../image/icon/ic_closepop.svg) no-repeat center/contain;
+  background-color: currentColor; // color값으로 색이 바뀜
+}
+.ic-reset {
+  background: url(../image/icon/ic_reset.svg) no-repeat center center / contain;
+}
+.ic-reset-b {
+  background: url(../image/icon/ic_reset_b.svg) no-repeat center center / contain;
+}
+.ic-bookmark {
+  background: url(../image/icon/ic_bookmark.svg) no-repeat center center / contain;
+  &-fill{
+    background: url(../image/icon/ic_bookmark_fill.svg) no-repeat center center / contain;
+  }
+}
+.ic-prev {
+  background: url(../image/icon/ic_prev.svg) no-repeat center center / contain;
+}
+.ic-download {
+  background: url(../image/icon/ic_download.svg) no-repeat center center / contain;
+}
+.ic-kakao {
+  background: url(../image/icon/ic_kakao.svg) no-repeat center center / contain;
+  width: 18px;
+}
+.ic-naver {
+  background: url(../image/icon/ic_naver.svg) no-repeat center center / contain;
+  width: 18px;
+}
+.ic-google {
+  background: url(../image/icon/ic_google.svg) no-repeat center center / contain;
+  width: 24px;
+}
+.ic-heart {
+  background: url(../image/icon/ic_heart.svg) no-repeat center center / contain;
+  width: 24px;
+}
+.ic-shdel {
+  background: url(../image/icon/ic_shclose.svg) no-repeat center center / contain;
+}
+.ic-calendar {
+  background: url(../image/icon/ic_calendar.svg) no-repeat center center / contain;
+}
+.ic-attach {
+  background: url(../image/icon/ic_attach.svg) no-repeat center center / contain;
+}
+.ic-warning {
+  background: url(../image/icon/ic_warning.svg) no-repeat center center / contain;
+}
+.ic-marker-bk {
+  background: url(../image/icon/ic_marker_bk.svg) no-repeat center center / contain;
+}
+.ic-goarrow{
+  background: url(../image/icon/ic_shortcut.svg) no-repeat center center / contain;
+}

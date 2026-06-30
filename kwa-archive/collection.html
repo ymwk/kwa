@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>전쟁기념관 아카이브</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="static/css/index.css" />
+</head>
+
+<body>
+  <div id="root">
+    <header class="portal-header collection-625 sub">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item">
+              <a href="#">안내</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">검색</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연구</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">참여</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연계</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- content start -->
+    <section class="collection">
+
+      <!-- HERO -->
+      <section class="collection-hero">
+        <div class="portal-area">
+          <h1 class="collection-hero__title">6.25전쟁 컬렉션</h1>
+          <p class="collection-hero__desc">
+            6.25전쟁을 세 가지 관점에서 탐색해 보세요
+          </p>
+        </div>
+      </section>
+    
+      <!-- FILTER -->
+      <section class="collection-filter">
+        <div class="portal-area">
+          <!-- 정렬 옵션 -->
+          <div class="collection-sort">
+            <button type="button" class="collection-sort__btn is-active">
+              가나다순
+            </button>
+            <span class="collection-sort__divider"></span>
+            <button type="button" class="collection-sort__btn">
+              오름차순
+            </button>
+            <span class="collection-sort__divider"></span>
+            <button type="button" class="collection-sort__btn">
+              내림차순
+            </button>
+          </div>
+          <!-- 탭 -->
+          <div class="collection-filter__tabs">
+            <button class="tab "  data-target="time">
+              <div class="text_box">
+                <p class="tit">TIME</p>
+                <p class="txt">생산시기 기준</p>
+              </div>
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <button class="tab"  data-target="place">
+              <div class="text_box">
+                <p class="tit">PLACE</p>
+                <p class="txt">생산국가: 생산국가명</p>
+              </div>
+              <i class="ic-comm ic-gt--d"></i>
+              
+            </button>
+            <button class="tab"  data-target="people">
+              <div class="text_box">
+                <p class="tit">PEOPLE</p>
+                <p class="txt">인물정보: 군, 관, 민</p>
+              </div>
+              <i class="ic-comm ic-gt--d"></i>
+              
+            </button>
+          </div>
+    
+          <!-- TIME -->
+          <div class="collection-filter__panel " data-panel="time">
+            <ul class="filter-list">
+              <li><label><input type="checkbox"> 1945년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1946년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1947년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1948년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1949년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1950년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1951년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1952년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1953년 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1960년대 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1970년대 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 1980년대 <span class="total">(11)</span></label></li>
+            </ul>
+            <div class="filter-actions">
+              <button
+              type="button"
+              class="btn-outline"
+              aria-label="초기화"
+            >
+            <i class="ic-comm ic-reset"></i>
+            </button>
+            <button type="submit" class="btn-primary">
+              적용
+            </button>
+            </div>
+          </div>
+    
+          <!-- PLACE -->
+          <div class="collection-filter__panel" data-panel="place">
+            <ul class="filter-list">
+              <li><label><input type="checkbox"> 지역전체 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 경상도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 제주도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 함경도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 강원도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 서울특별시 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 충청도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 황해도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 경기도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 전라도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 평안도 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 지역미상 <span class="total">(11)</span></label></li>
+            </ul>
+            <div class="filter-actions">
+              <button
+              type="button"
+              class="btn-outline"
+              aria-label="초기화"
+            >
+            <i class="ic-comm ic-reset"></i>
+            </button>
+            <button type="submit" class="btn-primary">
+              적용
+            </button>
+            </div>
+          </div>
+    
+          <!-- PEOPLE -->
+          <div class="collection-filter__panel" data-panel="people">
+            <ul class="filter-list">
+              <li><label><input type="checkbox"> 군 관계자 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 정부 관계자 <span class="total">(11)</span></label></li>
+              <li><label><input type="checkbox"> 민간 관계자 <span class="total">(11)</span></label></li>
+            </ul>
+            <div class="filter-actions">
+              <button
+              type="button"
+              class="btn-outline"
+              aria-label="초기화"
+            >
+            <i class="ic-comm ic-reset"></i>
+            </button>
+            <button type="submit" class="btn-primary">
+              적용
+            </button>
+            </div>
+          </div>
+    
+        </div>
+      </section>
+    
+      <!-- RESULT -->
+      <section class="collection-result">
+        <div class="portal-area">
+    
+          <ul class="collection-grid">
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <li class="collection-card">
+              <img src="/static/image/sample/battle01.png" alt="">
+              <div class="collection-card__info">
+                <strong>자료 제목</strong>
+                <p class="row">
+                  <span class="tit">생산시기</span>
+                  <span class="txt">1950</span>
+                </p>
+                <p class="row">
+                  <span class="tit">입수처</span>
+                  <span class="txt">입수처</span>
+
+                </p>
+              </div>
+            </li>
+            <!-- 반복 -->
+          </ul>
+    
+           <!-- 페이지네이션 -->
+           <div class="pagination-group">
+            <nav>
+              <form action="" class="page-btns">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-prev"></i>
+                </button>
+                <button class="page-btn page-btn--next" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <span>다음</span>
+                </button>
+              </form>
+            </nav>
+            <nav class="pagination" aria-label="페이지 탐색">
+              <form action="" class="pagination__inner">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-gt--l"></i>
+                </button>
+                <input type="text" name="page" id="" aria-current="page"class="page-number is-current" value="2">
+                <button class="page-btn page-btn--next" name="page" value="3" type="submit" aria-label="다음 페이지">
+                  <i class="ic-comm ic-gt--r"></i>
+                </button>
+                <span class="page-gap" aria-hidden="true">/ 900</span>
+              </form>
+            </nav>
+          </div>
+        </div>
+      </section>
+    
+    </section>
+    
+    <!-- content end -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk">
+              <span class="blind">전쟁기념관</span>
+            </span>
+            <span class="logo-open">
+              <span class="blind">공공누리 공공저작물 자유이용허락</span>
+            </span>
+          </div>
+        </div>
+        <!-- //footer-cont -->
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+            <a href="#이용약관">이용약관</a>
+            <a href="#찾아오시는길">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#" target="_blank">
+              <i class="ic-instagram"></i>
+              <span class="blind">instagram</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-facebook"></i>
+              <span class="blind">facebook</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-youtube"></i>
+              <span class="blind">youtube</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-blog"></i>
+              <span class="blind">blog</span>
+            </a>
+          </div>
+
+          <div class="footer-dropdown">
+            <button type="button" class="dropdown-btn">
+              관련 사이트
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <ul class="dropdown-list">
+              <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- footer-container -->
+    </footer>
+  </div>
+
+  <script src="static/js/custom.js"></script>
+  <script src="static/js/swiper-bundle.min.js"></script>
+  <script>
+   document.addEventListener('DOMContentLoaded', () => {
+    const tabs = document.querySelectorAll('.collection-filter__tabs .tab');
+    const panels = document.querySelectorAll('.collection-filter__panel');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.target;
+        const panel = document.querySelector(`.collection-filter__panel[data-panel="${target}"]`);
+        const isActive = tab.classList.contains('is-active');
+
+        // 전체 초기화
+        tabs.forEach(t => t.classList.remove('is-active'));
+        panels.forEach(p => p.classList.remove('is-open'));
+
+        // 이미 열려있던 탭이면 닫기만
+        if (isActive) return;
+
+        // 새로 열기
+        tab.classList.add('is-active');
+        if (panel) panel.classList.add('is-open');
+      });
+    });
+  });
+  </script>
+</body>
+
+</html>

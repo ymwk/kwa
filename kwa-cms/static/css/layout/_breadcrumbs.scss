@@ -1,0 +1,43 @@
+.breadcrumbs-wrap {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  margin-bottom: 45px;
+  border-bottom: 1px solid #ddd;
+
+  a {
+    text-decoration: none;
+  }
+
+  .title {
+    font-size: 20px;
+    color: #0f172a;
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #555;
+    font-size: 12px;
+
+    & > * {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+
+      &:not(:last-child) {
+        &::after {
+          content: '';
+          display: inline-block;
+          width: 8px;
+          height: 8px;
+          border-right: 1px solid currentColor;
+          border-bottom: 1px solid currentColor;
+          border-radius: 2px;
+          transform: rotate(-45deg);
+        }
+      }
+    }
+  }
+}

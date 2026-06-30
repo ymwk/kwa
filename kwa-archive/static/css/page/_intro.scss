@@ -1,0 +1,469 @@
+/* =========================
+   소개(소개/온라인/오프라인) 공통
+   file: _intro.scss
+   ========================= */
+
+.intro {
+  padding-top: 120px;
+  padding-bottom: var(--spc80);
+
+  .page-head {
+    padding: var(--spc60) 0 var(--spc24);
+
+    &__inner {
+      display: block;
+    }
+  }
+}
+
+/* 1) 소개 메인 */
+.intro-hero {
+  padding: var(--spc80) 0 var(--spc40);
+
+  &__illust {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 var(--spc80);
+
+    img {
+      width: min(360px, 70vw);
+      height: auto;
+      display: block;
+    }
+  }
+
+  &__actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spc16);
+  }
+
+  .img {
+    position: relative;
+    width: 350px;
+    height: 480px;
+
+    .bird {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 358px;
+      height: 147px;
+      transform: translateX(-55%);
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+      }
+
+      &::before {
+        background: url(/static/image/content/introduce_bird_1.png) no-repeat center center;
+        animation: blink1 1s steps(1, end) infinite;
+      }
+
+      &::after {
+        background: url(/static/image/content/introduce_bird_2.png) no-repeat center center;
+        animation: blink2 1s steps(1, end) infinite;
+      }
+    }
+
+    .ball {
+      position: absolute;
+      top: 138px;
+      left: 50%;
+      margin-left: -155px;
+      width: 300px;
+      height: 300px;
+      border: 6px solid #000;
+      border-radius: 50%;
+      overflow: hidden;
+      background: url(/static/image/content/introduce_earth2.png) no-repeat center center / 350px;
+      animation: ball 5s linear infinite;
+    }
+  }
+}
+
+@keyframes ball {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes blink1 {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes blink2 {
+  0%, 49% { opacity: 0; }
+  50%, 100% { opacity: 1; }
+}
+
+.header-logo:has(.header-logo__animation) {
+  background: none;
+}
+
+.intro-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 96px;
+  padding: 20px 24px;
+  text-decoration: none;
+  border: 1px solid #111;
+  transition:
+    transform 0.12s ease,
+    opacity 0.12s ease;
+
+  &--black {
+    background: #111;
+    color: #fff;
+  }
+
+  &__title {
+    font-size: var(--font20);
+    font-weight: 700;
+  }
+
+  &__sub {
+    margin-top: 6px;
+    font-size: var(--font20);
+    opacity: 0.6;
+    font-weight: 300;
+  }
+}
+
+/* 2) 온라인 워크플로우 */
+.intro-flow {
+  margin-top: var(--spc80);
+  &-cont {
+    background: #f2f4f7;
+    padding: var(--spc40) 0;
+    margin-top: var(--spc40);
+  }
+}
+
+.flow-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 40px 1fr 40px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.flow-step {
+  &__box {
+    background: #fff;
+    border: 1px solid #000;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spc40);
+    text-align: center;
+  }
+
+  &__icon {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 7px;
+  }
+
+  &__kr {
+    display: block;
+    font-size: var(--font24);
+    font-weight: 700;
+    color: #111;
+  }
+
+  &__en {
+    display: block;
+    margin-top: 16px;
+    font-size: var(--font20);
+    opacity: 0.6;
+  }
+
+  &--arrow {
+    width: 32px;
+    height: 40px;
+    justify-self: center;
+    background: url('/static/image/icon/ic_signuparrow.svg') no-repeat center center;
+  }
+}
+
+/* 공통 블록 */
+.intro-blocks {
+  padding: 0 0 var(--spc40);
+}
+
+.intro-block {
+  margin-top: var(--spc80);
+
+  &__head {
+    margin-bottom: var(--spc20);
+  }
+
+  &__title {
+    font-size: var(--font40);
+    font-weight: 700;
+
+    .intro-block__en {
+      font-size: var(--font24);
+      font-weight: 700;
+      margin-left: 5px;
+      opacity: 0.38;
+    }
+  }
+
+  &__desc {
+    margin-top: var(--spc24);
+    font-size: var(--font20);
+    line-height: 28px;
+    color: #000;
+  }
+  &__media {
+    margin-top: var(--spc40);
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    &--frame {
+      border: 1px solid #000;
+    }
+  }
+  &__list {
+    margin-top: var(--spc24);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spc16);
+    li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      &::before {
+        content: '';
+        display: block;
+        width: 8px;
+        height: 8px;
+        background: #e5e5e5;
+        flex-shrink: 0;
+      }
+      p {
+        font-size: var(--font20);
+      }
+    }
+  }
+}
+
+/* 오프라인 상단 */
+.intro-offline-top {
+  margin-top: var(--spc80);
+  &__map {
+    margin-top: var(--spc40);
+    border: 1px solid #000;
+    background: #fff;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+}
+
+/* 오프라인 swiper */
+.intro-swiper {
+  margin-top: var(--spc40);
+  background: #fff;
+
+  .swiper-slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .swiper-pagination {
+    bottom: 40px !important;
+  }
+  .swiper-pagination-bullet {
+    width: 16px;
+    height: 16px;
+    opacity: 0.38;
+    background: #fff;
+    margin: 0 8px !important;
+  }
+
+  .swiper-pagination-bullet-active {
+    opacity: 1;
+  }
+}
+
+.intro-kv {
+  margin-top: var(--spc40);
+  padding-bottom: var(--spc80);
+  border-bottom: 1px solid #000;
+  &:last-child {
+    padding-bottom: 0;
+  }
+  &.no-line {
+    border-bottom: 0;
+  }
+  &__title {
+    font-size: var(--font24);
+    font-weight: 700;
+    margin-bottom: var(--spc24);
+  }
+
+  &__list {
+    font-size: var(--font20);
+    margin-bottom: var(--spc40);
+    li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      &::before {
+        content: '';
+        display: block;
+        width: 8px;
+        height: 8px;
+        background: #e5e5e5;
+        flex-shrink: 0;
+      }
+      &.no-list {
+        &::before {
+          display: none;
+        }
+      }
+      & + li {
+        margin-top: 16px;
+      }
+    }
+  }
+}
+.intro-depth2 {
+  margin-top: 16px;
+  margin-left: 16px;
+  li {
+    &::before {
+      border-radius: 4px;
+    }
+  }
+}
+.import {
+  color: #e35a10;
+}
+/* 하단 버튼 3개 */
+.intro-bottom-nav {
+  display: flex;
+  gap: 8px;
+
+  &__btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    padding: 0 16px;
+    height: 48px;
+    background: #000;
+    color: #fff;
+    font-size: var(--font14);
+    font-weight: 700;
+  }
+}
+
+/* =========================
+     Responsive
+     ========================= */
+@media (max-width: 1024px) {
+  .flow-steps {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .flow-step--arrow {
+    rotate: 90deg;
+  }
+
+  .intro-kv {
+    grid-template-columns: 1fr;
+    gap: var(--spc24);
+  }
+}
+
+@media (max-width: 768px) {
+  .intro-hero__actions {
+    grid-template-columns: 1fr;
+  }
+  .flow-step__box {
+    height: auto;
+  }
+  .flow-step__icon {
+    width: 60px;
+    height: 60px;
+  }
+  .intro-bottom-nav {
+    flex-direction: column;
+    &__btn {
+      width: 100%;
+    }
+  }
+}
+
+/* =========================
+   Intro Table (grid)
+   - row 안 col 개수에 따라 자동 n등분
+   - 2열5행 / 4열2행 등 공통 사용
+   ========================= */
+
+.intro-table {
+  width: 100%;
+  border: 1px solid #000;
+
+  .row {
+    display: grid;
+    grid-auto-flow: column; // col들을 가로로 흐르게
+    grid-auto-columns: minmax(0, 1fr); // col 개수만큼 n등분
+  }
+
+  .row + .row {
+    border-top: 1px solid #000;
+  }
+
+  .col {
+    padding: var(--spc16);
+    font-size: var(--font20);
+    text-align: center;
+    color: #000;
+    min-width: 0;
+    word-break: break-word;
+  }
+
+  .col + .col {
+    border-left: 1px solid #000;
+  }
+
+  .th {
+    font-weight: 700;
+    background: #000;
+    color: #fff;
+  }
+
+  .td {
+    display: flex;
+    font-weight: 500;
+    background: #fff;
+    flex-direction: column;
+    justify-content: center;
+  }
+}

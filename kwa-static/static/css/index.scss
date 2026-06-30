@@ -1,0 +1,23 @@
+@charset "UTF-8";
+
+// common
+@import '../font/pretendard/pretendardvariable.css';
+@import './base/normalize';
+@import './base/default';
+@import './base/common';
+@import './base/variable';
+
+// vendor
+@import './vendors/swiper.min';
+
+// coomponent
+@import './component/icon';
+@import './component/component';
+@import './component/button';
+
+// layout
+@import './layout/header';
+@import './layout/footer';
+
+// page
+@import './page/main';

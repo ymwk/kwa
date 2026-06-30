@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>전쟁기념관 아카이브</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="static/css/index.css" />
+</head>
+
+<body>
+  <div id="root">
+    <header class="portal-header">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item">
+              <a href="#">안내</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">검색</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연구</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">참여</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연계</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- content start -->
+    <div class="archive-page">
+
+      <!-- 상단 타이틀 + 버튼 -->
+      <section class="page-head">
+        <div class="portal-area">
+          <div class="page-head__inner page-head__inner--has-cta">
+            <div class="page-head__texts">
+              <h2 class="page-head__title">필사</h2>
+              <p class="page-head__desc">
+                필사는 전쟁기념관의 국내외 6·25전쟁 소장 자료 중 온라인상에서 읽기가 어려운 텍스트를 직접 입력해 볼 수 있는 참여형 서비스입니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 진행 단계 안내 -->
+      <section class="archive-steps">
+        <div class="portal-area">
+          <ol class="archive-steps__list">
+            <li class="archive-step">
+              <strong class="archive-step__title">자료선택</strong>
+              <p class="archive-step__desc">
+                필사 대상 자료 중<br/>
+                원하는 자료를 선택합니다.<br/>
+                (로그인 후 참여 가능)
+              </p>
+            </li>
+            <li class="archive-step">
+              <strong class="archive-step__title">작성</strong>
+              <p class="archive-step__desc">
+                이미지를 확인하고 필사 내용을<br/>
+                작성합니다. 작성완료 후 관리자에게<br/>
+                승인을 요청합니다.
+              </p>
+            </li>
+            <li class="archive-step">
+              <strong class="archive-step__title">이관/검토</strong>
+              <p class="archive-step__desc">
+                관리자가 승인/반려한 필사는<br/>
+                마이페이지에서 확인하실 수<br/>
+                있습니다.
+              </p>
+            </li>
+            <li class="archive-step"> 
+              <strong class="archive-step__title">게시</strong>
+              <p class="archive-step__desc">
+                관리자가 승인한 필사는<br/>
+                목록에 게시됩니다.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 검색 / 필터 -->
+      <section class="archive-filters">
+        <div class="portal-area">
+          <form class="archive-filters__form" action="" method="get">
+            <div class="archive-filters__left">
+              <label class="blind" for="archiveCategory">분류 선택</label>
+              <select id="archiveCategory" name="category" class="archive-select">
+                <option value="">전체</option>
+                <option value="my">내 아카이브</option>
+                <option value="favorite">즐겨찾기</option>
+              </select>
+            </div>
+
+            <div class="archive-filters__center">
+              <label class="blind" for="archiveKeyword">검색어 입력</label>
+              <div class="archive-search">
+                <input
+                  type="text"
+                  id="archiveKeyword"
+                  name="q"
+                  class="archive-search__input"
+                  placeholder="검색어를 입력해주세요"
+                >
+                <button type="" class="archive-del__btn" aria-label="삭제">
+                  <i class="ic-comm ic-shdel"></i>
+                </button>
+                <button type="" class="archive-search__btn" aria-label="검색">
+                  <i class="ic-comm ic-menusearch"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <p class="archive-results__count">
+            총 게시물 <strong>21</strong><span>건</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- 리스트 영역 -->
+      <section class="archive-results">
+        <div class="portal-area">
+          <div class="archive-grid">
+            <article class="archive-card">
+              <a href="/transcription-not.html" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state ing">진행</span>진행률 30%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="/transcription-fin.html" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state fin">완료</span>진행률 100%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="/transcription-not.html" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state not">미진행</span>진행률 0%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state ing">진행</span>진행률 30%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state fin">완료</span>진행률 100%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state not">미진행</span>진행률 0%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state ing">진행</span>진행률 30%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state fin">완료</span>진행률 100%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="스웨덴 적십자">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    스웨덴 적십자 
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>진행</dt>
+                    <dd><span class="state not">미진행</span>진행률 0%</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>난이도</dt>
+                    <dd>★ ★ ☆</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여인원</dt>
+                    <dd>7</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>참여기간</dt>
+                    <dd>2025-10-15 ~ 2025-10-31</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- 페이지네이션 -->
+          <div class="pagination-group">
+            <nav>
+              <form action="" class="page-btns">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-prev"></i>
+                </button>
+                <button class="page-btn page-btn--next" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <span>다음</span>
+                </button>
+              </form>
+            </nav>
+            <nav class="pagination" aria-label="페이지 탐색">
+              <form action="" class="pagination__inner">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-gt--l"></i>
+                </button>
+                <button class="page-number is-current" name="page" value="2" type="submit"
+                  aria-current="page">2</button>
+                <button class="page-btn page-btn--next" name="page" value="3" type="submit" aria-label="다음 페이지">
+                  <i class="ic-comm ic-gt--r"></i>
+                </button>
+                <span class="page-gap" aria-hidden="true">/ 900</span>
+              </form>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- content end -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk">
+              <span class="blind">전쟁기념관</span>
+            </span>
+            <span class="logo-open">
+              <span class="blind">공공누리 공공저작물 자유이용허락</span>
+            </span>
+          </div>
+        </div>
+        <!-- //footer-cont -->
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+            <a href="#이용약관">이용약관</a>
+            <a href="#찾아오시는길">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#" target="_blank">
+              <i class="ic-instagram"></i>
+              <span class="blind">instagram</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-facebook"></i>
+              <span class="blind">facebook</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-youtube"></i>
+              <span class="blind">youtube</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-blog"></i>
+              <span class="blind">blog</span>
+            </a>
+          </div>
+
+          <div class="footer-dropdown">
+            <button type="button" class="dropdown-btn">
+              관련 사이트
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <ul class="dropdown-list">
+              <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- footer-container -->
+    </footer>
+  </div>
+
+  <script src="static/js/custom.js"></script>
+  <script src="static/js/swiper-bundle.min.js"></script>
+  <script>
+
+  </script>
+</body>
+
+</html>

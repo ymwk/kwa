@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>6·25전쟁 아카이브 서비스</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../static/css/index.css" />
+  </head>
+  <body>
+    <div class="root">
+      <header class="portal-header">
+        <h1 class="header-logo">
+          <a href="/">6·25전쟁 아카이브 서비스</a>
+        </h1>
+        <div class="header-global">
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-bell on"></i><span class="blind">알림</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="icon-comm i-logout"></i><span class="blind">로그아웃</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="portal-container">
+        <nav class="portal-sidebar">
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="../main/index.html" class="sidebar-btn">메인 관리</a>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">회원 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../member/index.html" class="btn">CMS 회원관리</a>
+                </li>
+                <li class="item">
+                  <a href="../member/archive.html" class="btn">6·25 아카이브 회원 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item active">
+              <button type="button" class="sidebar-btn">게시판 관리</button>
+              <ul class="sidebar-submenu">
+                <li class="item active">
+                  <a href="../board/index.html" class="btn">공지사항 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/qna.html" class="btn">Q&A 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../board/donation.html" class="btn">기증 문의</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">참여</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../join/index.html" class="btn">나의 아카이브</a>
+                </li>
+                <li class="item">
+                  <a href="../join/original.html" class="btn">필사 원본 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/active.html" class="btn">필사 활동 관리</a>
+                </li>
+                <li class="item">
+                  <a href="../join/ban.html" class="btn">필사 금지어 관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">검색</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../search/index.html" class="btn">상세검색</a>
+                </li>
+                <li class="item">
+                  <a href="../search/combat.html" class="btn">전투정보검색</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <button type="button" class="sidebar-btn">연구</button>
+              <ul class="sidebar-submenu">
+                <li class="item">
+                  <a href="../study/index.html" class="btn">컬렉션</a>
+                </li>
+                <li class="item">
+                  <a href="../study/archive.html" class="btn">아카이브</a>
+                </li>
+              </ul>
+            </li>
+            <li class="sidebar-item">
+              <a href="../media/index.html" class="sidebar-btn">미디어 아카이브</a>
+            </li>
+            <li class="sidebar-item">
+              <a href="/technical/index.html" class="sidebar-btn">전문 자료실</a>
+            </li>
+          </ul>
+          <!--//sidebar-menu-->
+        </nav>
+        <!-- //portal-sidebar -->
+
+        <div class="portal-content">
+          <div class="portal-content-inner">
+            <div class="breadcrumbs-wrap">
+              <h2 class="title">공지사항 등록</h2>
+              <div class="links">
+                <a href="/"><i class="icon-comm i-home"></i></a>
+                <a href="../board">게시판 관리</a>
+                <a href="../board/index.html">공지사항 관리</a>
+              </div>
+            </div>
+
+            <form>
+              <table class="table-rows">
+                <tbody>
+                  <tr>
+                    <th>제목</th>
+                    <td>
+                      <div class="btns-form">
+                        <input type="text" class="textfield-comm" name="" />
+                        <label class="input-label">
+                          <input type="checkbox" name="" class="chk-comm" />
+                          <span>상단고정</span>
+                        </label>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <th>내용</th>
+                    <td>
+                      <div style="height: 500px">editor here</div>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <th>첨부파일</th>
+                    <td>
+                      <label class="filefield-root">
+                        <input type="file" class="file-input" />
+                        <div class="filefield-box">
+                          <span class="filefield-name">첨부할 파일을 선택해주세요.</span>
+                        </div>
+                        <span class="btn-comm secondary">파일찾기</span>
+                      </label>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="btns-footer">
+                <button type="submit" class="btn-comm contained">저장</button>
+                <button type="button" class="btn-comm">취소</button>
+              </div>
+            </form>
+          </div>
+          <!-- portal-content-inner -->
+        </div>
+        <!-- //portal-content -->
+      </div>
+      <!-- portal-container -->
+    </div>
+    <!-- root -->
+  </body>
+
+  <!-- component js -->
+  <script src="../../static/js/common.js"></script>
+</html>

@@ -1,0 +1,267 @@
+/* ===============================
+   Media Archive (공통)
+=============================== */
+
+.media-archive,
+.media-archive-page {
+  padding-top: var(--spc120);
+  padding-bottom: var(--spc120);
+}
+
+.media-archive__title,
+.media-page-title {
+ font-size: var(--font48);
+  font-weight: 700;
+  margin-top: var(--spc40);
+  margin-bottom: var(--spc80);
+}
+
+/* ===============================
+   메인 (카테고리)
+=============================== */
+
+.media-archive{
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spc24);
+      }
+    &__item {
+        position: relative;
+        overflow: hidden;
+        transition: all .5s ;
+        a{
+            display: block;
+            position: relative;
+            width: 382px;
+            height: 663px;
+        }
+        img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        }
+
+        &:hover {
+            top: -40px;
+            transition: all .5s ;
+        }
+        &:hover .media-archive__overlay {
+            background: rgba(227, 90, 16,80%);
+            align-items: center;
+            transition: all .5s ;
+        }
+    }
+
+  &__overlay {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        font-size: var(--font40);
+        font-weight: 700;
+        padding: 40px 0;
+        color: #fff;
+        transition: all .5s ;
+    }
+
+}
+
+/* ===============================
+   공통 레이아웃
+=============================== */
+
+.media-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--spc40);
+}
+
+/* ===============================
+   리스트
+=============================== */
+.breadcrumb{
+    &.marker{
+        li{
+            &:first-child{
+                margin-right: 0;
+            }
+        }
+        .marker{
+            i{
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+}
+.search-detail__filters {
+    &.media{
+        .filter__body{
+            gap: var(--spc24);
+        }
+
+    }
+    .filter-group__title {
+      font-size: var(--font16);
+      font-weight: 700;
+      color: #000;
+      margin-bottom: var(--spc16);
+    }
+  
+    .filter-group__list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spc16);
+      padding-left: 16px;
+      border-left: 2px solid #dadbdc;
+        
+    }
+  
+  }
+.media-list{
+    padding-top: var(--spc40);
+    flex: 0 0 calc(100% - 247px - var(--spc40));
+}
+.media-list__title {
+  font-size: var(--font24);
+  font-weight: 700;
+  margin-bottom: var(--spc24);
+}
+
+.media-list__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spc80) var(--spc24);
+  margin-bottom: var(--spc80);
+}
+
+.media-card {
+  .img_box{
+    width: 100%;
+    height: 207px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: #f7f7f7;
+    margin-bottom: var(--spc40);
+    img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: contain;
+      object-fit: contain;
+      display: block;
+    }
+
+  }
+
+  &__title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;       // 최대 2줄
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    font-size: var(--font24);
+    font-weight: 700;
+    line-height: 1.2;
+    max-height: calc(1.4em * 2); // 안전장치 (2줄 높이)
+    color: #000;
+
+  }
+}
+
+/* ===============================
+   상세
+=============================== */
+.media-detail__top {
+    display: grid;
+    grid-template-columns: 1fr 780px;
+    gap: var(--spc40);
+    align-items: start;
+    padding: var(--spc80) 0;
+  }
+.media-detail__viewer {
+  img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+  }
+  video{
+    width: 100%;
+    max-height: 440px;
+    object-fit: contain;
+    display: block;
+  }
+}
+
+.media-detail__meta {
+  display: grid;
+  gap: var(--spc40);
+  margin-bottom: var(--spc40);
+  div{
+    display: flex;
+    align-items: flex-start;
+    
+  }
+
+  dt {
+    flex: 0 0 120px; 
+    font-size: var(--font20);
+    font-weight: 700;
+    color: #9e9e9e;
+  }
+
+  dd {
+    font-size: var(--font20);
+    font-weight: 400;
+    color: #000;
+    &.tit{
+        font-weight: 700;
+    }
+  }
+}
+.media-detail__bottom {
+    padding-top: var(--spc80);
+    border-top: 1px solid #000;
+  }
+.media-related__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spc80) var(--spc24);
+
+  img {
+    width: 100%;
+    display: block;
+    margin-bottom: var(--spc40);
+  }
+    p{
+        font-size: var(--font24);
+        font-weight: 700;
+    }
+}
+
+/* ===============================
+   최소 반응형 안전선
+=============================== */
+
+@include tablet {
+  .media-layout {
+    grid-template-columns: 240px 1fr;
+  }
+}
+
+@include mobile {
+  .media-layout {
+    grid-template-columns: 1fr;
+  }
+  .media-archive__grid,
+  .media-list__grid,
+  .media-related__grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .media-detail__top {
+    grid-template-columns: 1fr;
+  }
+}

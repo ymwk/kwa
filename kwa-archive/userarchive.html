@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>전쟁기념관 아카이브</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="static/css/index.css" />
+</head>
+
+<body>
+  <div id="root">
+    <header class="portal-header">
+      <div class="portal-area header-container">
+        <h1 class="header-logo">
+          <span class="blind">KOREA WAR ARCHIVE CENTER</span>
+        </h1>
+
+        <nav class="header-gnb">
+          <ul class="header-gnb-menu">
+            <li class="menu-item">
+              <a href="#">안내</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">검색</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연구</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">참여</a>
+            </li>
+            <li class="menu-item">
+              <a href="#">연계</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-utils">
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-user"></i>
+            <span class="blind">마이페이지</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-menusearch"></i>
+            <span class="blind">메뉴검색</span>
+          </button>
+          <button type="button" class="btn-icon">
+            <i class="ic-comm ic-hamburger"></i>
+            <span class="blind">전체메뉴보기</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- content start -->
+    <div class="archive-page">
+
+      <!-- 상단 타이틀 + 버튼 -->
+      <section class="page-head">
+        <div class="portal-area">
+          <div class="page-head__inner page-head__inner--has-cta">
+            <div class="page-head__texts">
+              <h2 class="page-head__title">사용자 아카이브</h2>
+              <p class="page-head__desc">
+                전쟁기념관을 이용하는 분들이 직접 참여하여 자신만의 이야기를 만들고 다른 사람과 공유할 수 있는 참여형 콘텐츠입니다.
+              </p>
+            </div>
+
+            <button type="button" class="btn-primary archive-head__cta">
+              아카이브 만들기
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 진행 단계 안내 -->
+      <section class="archive-steps">
+        <div class="portal-area">
+          <ol class="archive-steps__list">
+            <li class="archive-step">
+              <span class="archive-step__stage">1단계</span>
+              <strong class="archive-step__title">회원가입과 로그인</strong>
+              <p class="archive-step__desc">
+                회원가입을 진행해주세요.<br/>
+                로그인 후 아카이브 서비스를<br/>
+                이용하실 수 있습니다.
+              </p>
+            </li>
+            <li class="archive-step">
+              <span class="archive-step__stage">2단계</span>
+              <strong class="archive-step__title">아카이브 자료 담기</strong>
+              <p class="archive-step__desc">
+                관심 있는 아카이브 자료를<br/>
+                찾아 살펴보고, 원하는 자료를<br/>
+                자유롭게 담을 수 있습니다.
+              </p>
+            </li>
+            <li class="archive-step">
+              <span class="archive-step__stage">3단계</span>
+              <strong class="archive-step__title">마이페이지에서 자료 선택</strong>
+              <p class="archive-step__desc">
+                마이페이지의 '나의 아카이브 만들기'<br/>
+                메뉴로 이동해 선택한 자료를 추가하세요.<br/>
+                나만의 아카이브를 구성할 수 있습니다.
+              </p>
+            </li>
+            <li class="archive-step">
+              <span class="archive-step__stage">4단계</span>
+              <strong class="archive-step__title">제목과 소개글 입력</strong>
+              <p class="archive-step__desc">
+                마지막으로 제목과 소개글을 입력하면,<br/>
+                나만의 아카이브가 완성됩니다.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 검색 / 필터 -->
+      <section class="archive-filters">
+        <div class="portal-area">
+          <form class="archive-filters__form" action="" method="get">
+            <div class="archive-filters__left">
+              <label class="blind" for="archiveCategory">분류 선택</label>
+              <select id="archiveCategory" name="category" class="archive-select">
+                <option value="">전체</option>
+                <option value="my">내 아카이브</option>
+                <option value="favorite">즐겨찾기</option>
+              </select>
+            </div>
+
+            <div class="archive-filters__center">
+              <label class="blind" for="archiveKeyword">검색어 입력</label>
+              <div class="archive-search">
+                <input
+                  type="text"
+                  id="archiveKeyword"
+                  name="q"
+                  class="archive-search__input"
+                  placeholder="검색어를 입력해주세요"
+                >
+                <button type="" class="archive-del__btn" aria-label="삭제">
+                  <i class="ic-comm ic-shdel"></i>
+                </button>
+                <button type="" class="archive-search__btn" aria-label="검색">
+                  <i class="ic-comm ic-menusearch"></i>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <p class="archive-results__count">
+            총 게시물 <strong>21</strong><span>건</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- 리스트 영역 -->
+      <section class="archive-results">
+        <div class="portal-area">
+          <div class="archive-grid">
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">
+                    사용자 아카이브 제목<span class="subject">작성주제</span>    
+                  </h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="archive-card">
+              <a href="#" class="archive-card__thumb-link">
+                <figure class="archive-card__thumb">
+                  <img src="static/image/sample/archive01.png" alt="사용자 아카이브 제목">
+                </figure>
+              </a>
+              <div class="archive-card__body">
+                <div class="archive-card__head">
+                  <h3 class="archive-card__title">사용자 아카이브 제목 <span class="subject">작성주제</span></h3>
+                  <button type="button" class="archive-card__like" aria-label="좋아요">
+                    <i class="ic-comm ic-heart"></i>
+                    <span class="archive-card__like-count">9</span>
+                  </button>
+                </div>
+                <dl class="archive-card__meta">
+                  <div class="archive-card__meta-row">
+                    <dt>작성자</dt>
+                    <dd>이상현</dd>
+                  </div>
+                  <div class="archive-card__meta-row">
+                    <dt>게시일자</dt>
+                    <dd>2025-10-15</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- 페이지네이션 -->
+          <div class="pagination-group">
+            <nav>
+              <form action="" class="page-btns">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-prev"></i>
+                </button>
+                <button class="page-btn page-btn--next" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <span>다음</span>
+                </button>
+              </form>
+            </nav>
+            <nav class="pagination" aria-label="페이지 탐색">
+              <form action="" class="pagination__inner">
+                <input type="hidden" name="">
+                <button class="page-btn page-btn--prev" name="page" value="1" type="submit" aria-label="이전 페이지">
+                  <i class="ic-comm ic-gt--l"></i>
+                </button>
+                <button class="page-number is-current" name="page" value="2" type="submit"
+                  aria-current="page">2</button>
+                <button class="page-btn page-btn--next" name="page" value="3" type="submit" aria-label="다음 페이지">
+                  <i class="ic-comm ic-gt--r"></i>
+                </button>
+                <span class="page-gap" aria-hidden="true">/ 900</span>
+              </form>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- content end -->
+    <footer class="portal-footer">
+      <div class="portal-area footer-container">
+        <div class="footer-cont">
+          <div class="footer-items">(04353) 서울특별시 용산구 이태원로 29(용산동 1가 9번지)</div>
+          <div class="footer-items">
+            <span>Tel : 02-709-3115-4</span>
+            <span>Fax : 02-709-3110</span>
+          </div>
+          <div class="footer-items">
+            <span>법인명 : 전쟁기념사업회</span>
+            <span>대표 : 백승주</span>
+            <span>등록번호 : 106-82-30943</span>
+          </div>
+
+          <div class="footer-logo">
+            <span class="logo-wmk">
+              <span class="blind">전쟁기념관</span>
+            </span>
+            <span class="logo-open">
+              <span class="blind">공공누리 공공저작물 자유이용허락</span>
+            </span>
+          </div>
+        </div>
+        <!-- //footer-cont -->
+        <div class="footer-utils">
+          <div class="footer-items">
+            <a href="#개인정보처리방침"><em>개인정보처리방침</em></a>
+            <a href="#이용약관">이용약관</a>
+            <a href="#찾아오시는길">찾아오시는길</a>
+          </div>
+
+          <div class="footer-sns">
+            <a href="#" target="_blank">
+              <i class="ic-instagram"></i>
+              <span class="blind">instagram</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-facebook"></i>
+              <span class="blind">facebook</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-youtube"></i>
+              <span class="blind">youtube</span>
+            </a>
+            <a href="#" target="_blank">
+              <i class="ic-blog"></i>
+              <span class="blind">blog</span>
+            </a>
+          </div>
+
+          <div class="footer-dropdown">
+            <button type="button" class="dropdown-btn">
+              관련 사이트
+              <i class="ic-comm ic-gt--d"></i>
+            </button>
+            <ul class="dropdown-list">
+              <li><a href="#" target="_blank">패밀리사이트 1</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 2</a></li>
+              <li><a href="#" target="_blank">패밀리사이트 3</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- footer-container -->
+    </footer>
+  </div>
+
+  <script src="static/js/custom.js"></script>
+  <script src="static/js/swiper-bundle.min.js"></script>
+  <script>
+
+  </script>
+</body>
+
+</html>

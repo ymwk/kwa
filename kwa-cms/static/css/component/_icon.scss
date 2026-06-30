@@ -1,0 +1,100 @@
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  width: 36px;
+}
+
+.icon-comm {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  width: 36px;
+  background: no-repeat center center / contain;
+}
+
+.i-logout {
+  background-image: url(../image/icon/icon_logout.svg);
+}
+
+.i-bell {
+  background-image: url(../image/icon/icon_bell_w.svg);
+
+  &.on {
+    background-image: url(../image/icon/icon_bell_w_on.svg);
+  }
+}
+
+.i-home {
+  width: 15px;
+  background-image: url(../image/icon/icon_home.svg);
+}
+
+.i-calendar {
+  width: 14px;
+  background-image: url(../image/icon/icon_calendar.svg);
+}
+
+.i-search {
+  width: 16px;
+  background-image: url(../image/icon/icon_search_w.svg);
+}
+
+.i-refresh {
+  width: 16px;
+  background-image: url(../image/icon/icon_refresh_w.svg);
+}
+
+.i-doc {
+  width: 36px;
+  background-image: url(../image/icon/icon_doc.svg);
+}
+
+.i-file {
+  width: 15px;
+  background-image: url(../image/icon/icon_file.svg);
+}
+
+.i-close {
+  &::after {
+    content: '✕';
+    font-style: normal;
+    font-weight: 200
+  }
+}
+
+.i-first::before,
+.i-first::after,
+.i-prev::after,
+.i-next::after,
+.i-last::before,
+.i-last::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 3px);
+  left: calc(50% - 4px);
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(-45deg);
+  color: #000;
+}
+
+.i-first,
+.i-prev {
+  transform: scaleX(-1);
+}
+
+.i-first,
+.i-last {
+  &::before {
+    margin-left: -2px;
+  }
+  &::after {
+    margin-left: 2px;
+  }
+}
